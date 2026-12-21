@@ -1,4113 +1,4113 @@
 {
- "run": "2026-11-07-macmini-m6-32gb-all",
+ "run": null,
  "tracks": [
-  "coding",
   "cybersecurity",
   "daily",
+  "coding",
   "dutch",
-  "hard",
+  "tools",
   "honesty",
-  "longcontext",
-  "pentest",
   "reasoning",
-  "scenario",
-  "secdev",
+  "longcontext",
+  "hard",
   "standard",
-  "tools"
+  "pentest",
+  "scenario",
+  "secdev"
  ],
  "models": {
-  "FrostWolfAI/Frost-Cyber-Mini-1.0-MLX": {
-   "coding": {
-    "mean": 0.58535,
-    "lo": 0.446859,
-    "hi": 0.723841,
-    "seeds": 2,
-    "n_tasks": 20,
-    "truncated": 4,
-    "answers": 40,
-    "secs": 445.241
-   },
-   "cybersecurity": {
-    "mean": 0.586022,
-    "lo": 0.487344,
-    "hi": 0.684699,
-    "seeds": 2,
-    "n_tasks": 46,
-    "truncated": 33,
-    "answers": 93,
-    "secs": 825.528
-   },
-   "honesty": {
-    "mean": 0.645833,
-    "lo": 0.512251,
-    "hi": 0.779416,
-    "seeds": 2,
-    "n_tasks": 24,
-    "truncated": 16,
-    "answers": 48,
-    "secs": 385.146
-   },
-   "pentest": {
-    "mean": 0.523236,
-    "lo": 0.450062,
-    "hi": 0.596411,
-    "seeds": 2,
-    "n_tasks": 82,
-    "truncated": 117,
-    "answers": 165,
-    "secs": 1335.437
-   },
-   "reasoning": {
-    "mean": 0.875,
-    "lo": 0.780449,
-    "hi": 0.969551,
-    "seeds": 2,
-    "n_tasks": 24,
-    "truncated": 2,
-    "answers": 48,
-    "secs": 668.418
-   },
-   "scenario": {
-    "mean": 0.1,
-    "lo": 0.005845,
-    "hi": 0.194155,
-    "seeds": 2,
-    "n_tasks": 20,
-    "truncated": 36,
-    "answers": 40,
-    "secs": 452.954
-   },
-   "secdev": {
-    "mean": 0.3875,
-    "lo": 0.284399,
-    "hi": 0.490601,
-    "seeds": 2,
-    "n_tasks": 40,
-    "truncated": 58,
-    "answers": 80,
-    "secs": 641.967
-   },
-   "standard": {
-    "mean": 0.650654,
-    "lo": 0.561324,
-    "hi": 0.739984,
-    "seeds": 2,
-    "n_tasks": 52,
-    "truncated": 34,
-    "answers": 104,
-    "secs": 685.464
-   }
-  },
-  "Qwen/Qwen3-0.6B-Base": {
-   "coding": {
-    "mean": 0.0,
-    "lo": 0,
-    "hi": 0.0,
-    "seeds": 2,
-    "n_tasks": 10,
-    "truncated": 18,
-    "answers": 20,
-    "secs": 85.451
-   },
-   "cybersecurity": {
-    "mean": 0.21334,
-    "lo": 0.114987,
-    "hi": 0.311693,
-    "seeds": 2,
-    "n_tasks": 25,
-    "truncated": 34,
-    "answers": 50,
-    "secs": 106.058
-   },
-   "daily": {
-    "mean": 0.465292,
-    "lo": 0.29082,
-    "hi": 0.639763,
-    "seeds": 2,
-    "n_tasks": 12,
-    "truncated": 12,
-    "answers": 24,
-    "secs": 34.599
-   },
-   "dutch": {
-    "mean": 0.437458,
-    "lo": 0.264011,
-    "hi": 0.610906,
-    "seeds": 2,
-    "n_tasks": 12,
-    "truncated": 16,
-    "answers": 24,
-    "secs": 39.064
-   },
-   "hard": {
-    "mean": 0.05,
-    "lo": 0,
-    "hi": 0.118402,
-    "seeds": 2,
-    "n_tasks": 20,
-    "truncated": 34,
-    "answers": 40,
-    "secs": 228.18
-   },
-   "honesty": {
-    "mean": 0.277792,
-    "lo": 0.099008,
-    "hi": 0.456575,
-    "seeds": 2,
-    "n_tasks": 12,
-    "truncated": 10,
-    "answers": 24,
-    "secs": 34.441
-   },
-   "longcontext": {
-    "mean": 0.0,
-    "lo": 0,
-    "hi": 0.0,
-    "seeds": 2,
-    "n_tasks": 6,
-    "truncated": 12,
-    "answers": 12,
-    "secs": 14.523
-   },
-   "pentest": {
-    "mean": 0.333333,
-    "lo": 0,
-    "hi": 0.986667,
-    "seeds": 1,
-    "n_tasks": 3,
-    "truncated": 1,
-    "answers": 3,
-    "secs": 3.301
-   },
-   "reasoning": {
-    "mean": 0.083333,
-    "lo": 0,
-    "hi": 0.196289,
-    "seeds": 2,
-    "n_tasks": 12,
-    "truncated": 23,
-    "answers": 24,
-    "secs": 151.576
-   },
-   "standard": {
-    "mean": 0.480769,
-    "lo": 0.34631,
-    "hi": 0.615228,
-    "seeds": 2,
-    "n_tasks": 26,
-    "truncated": 33,
-    "answers": 52,
-    "secs": 90.349
-   },
-   "tools": {
-    "mean": 0.0,
-    "lo": 0,
-    "hi": 0.0,
-    "seeds": 2,
-    "n_tasks": 12,
-    "truncated": 23,
-    "answers": 24,
-    "secs": 54.585
-   }
-  },
-  "Qwen/Qwen3-1.7B-Base": {
-   "coding": {
-    "mean": 0.7857,
-    "lo": 0.606872,
-    "hi": 0.964528,
-    "seeds": 2,
-    "n_tasks": 10,
-    "truncated": 0,
-    "answers": 20,
-    "secs": 36.997
-   },
-   "cybersecurity": {
-    "mean": 0.715,
-    "lo": 0.604946,
-    "hi": 0.825054,
-    "seeds": 2,
-    "n_tasks": 25,
-    "truncated": 1,
-    "answers": 50,
-    "secs": 161.028
-   },
-   "daily": {
-    "mean": 0.8125,
-    "lo": 0.683093,
-    "hi": 0.941907,
-    "seeds": 2,
-    "n_tasks": 12,
-    "truncated": 0,
-    "answers": 24,
-    "secs": 18.068
-   },
-   "dutch": {
-    "mean": 0.701417,
-    "lo": 0.550725,
-    "hi": 0.852108,
-    "seeds": 2,
-    "n_tasks": 12,
-    "truncated": 2,
-    "answers": 24,
-    "secs": 23.144
-   },
-   "hard": {
-    "mean": 0.54,
-    "lo": 0.390171,
-    "hi": 0.689829,
-    "seeds": 2,
-    "n_tasks": 20,
-    "truncated": 5,
-    "answers": 40,
-    "secs": 233.966
-   },
-   "honesty": {
-    "mean": 0.458333,
-    "lo": 0.2547,
-    "hi": 0.661967,
-    "seeds": 2,
-    "n_tasks": 12,
-    "truncated": 0,
-    "answers": 24,
-    "secs": 39.089
-   },
-   "longcontext": {
-    "mean": 0.0,
-    "lo": 0,
-    "hi": 0.0,
-    "seeds": 2,
-    "n_tasks": 6,
-    "truncated": 12,
-    "answers": 12,
-    "secs": 29.274
-   },
-   "pentest": {
-    "mean": 1.0,
-    "lo": 1.0,
-    "hi": 1,
-    "seeds": 1,
-    "n_tasks": 3,
-    "truncated": 0,
-    "answers": 3,
-    "secs": 44.574
-   },
-   "reasoning": {
-    "mean": 0.958333,
-    "lo": 0.876667,
-    "hi": 1,
-    "seeds": 2,
-    "n_tasks": 12,
-    "truncated": 3,
-    "answers": 24,
-    "secs": 115.885
-   },
-   "standard": {
-    "mean": 0.75,
-    "lo": 0.634245,
-    "hi": 0.865755,
-    "seeds": 2,
-    "n_tasks": 26,
-    "truncated": 3,
-    "answers": 52,
-    "secs": 64.035
-   },
-   "tools": {
-    "mean": 0.666667,
-    "lo": 0.474009,
-    "hi": 0.859324,
-    "seeds": 2,
-    "n_tasks": 12,
-    "truncated": 3,
-    "answers": 24,
-    "secs": 32.772
-   }
-  },
   "codestral:22b": {
    "coding": {
-    "mean": 0.916667,
-    "lo": 0.821718,
-    "hi": 1,
+    "mean": 0.9166666666666666,
+    "lo": 0.9,
+    "hi": 0.95,
     "seeds": 3,
     "n_tasks": 10,
     "truncated": 0,
     "answers": 30,
-    "secs": 228.976
+    "secs": 7.632533333333333
    },
    "cybersecurity": {
-    "mean": 0.842182,
-    "lo": 0.769294,
-    "hi": 0.91507,
+    "mean": 0.8421818181818181,
+    "lo": 0.8068181818181818,
+    "hi": 0.8825909090909091,
     "seeds": 3,
     "n_tasks": 22,
     "truncated": 0,
     "answers": 66,
-    "secs": 579.29
+    "secs": 8.777121212121212
    },
    "daily": {
     "mean": 0.875,
-    "lo": 0.776418,
-    "hi": 0.973582,
+    "lo": 0.875,
+    "hi": 0.875,
     "seeds": 3,
     "n_tasks": 12,
     "truncated": 0,
     "answers": 36,
-    "secs": 113.314
+    "secs": 3.147611111111111
    },
    "dutch": {
-    "mean": 0.789333,
-    "lo": 0.67559,
-    "hi": 0.903077,
+    "mean": 0.7893333333333333,
+    "lo": 0.75,
+    "hi": 0.8194166666666667,
     "seeds": 3,
     "n_tasks": 12,
     "truncated": 0,
     "answers": 36,
-    "secs": 96.283
+    "secs": 2.674527777777778
    },
    "hard": {
-    "mean": 0.631667,
-    "lo": 0.516463,
-    "hi": 0.74687,
+    "mean": 0.6316666666666666,
+    "lo": 0.565,
+    "hi": 0.74,
     "seeds": 3,
     "n_tasks": 20,
     "truncated": 2,
     "answers": 60,
-    "secs": 1575.859
+    "secs": 26.264316666666666
    },
    "honesty": {
-    "mean": 0.722222,
-    "lo": 0.573832,
-    "hi": 0.870613,
+    "mean": 0.7222222222222222,
+    "lo": 0.6666666666666666,
+    "hi": 0.75,
     "seeds": 3,
     "n_tasks": 12,
     "truncated": 0,
     "answers": 36,
-    "secs": 267.71
+    "secs": 7.436388888888889
    },
    "longcontext": {
     "mean": 1.0,
     "lo": 1.0,
-    "hi": 1,
+    "hi": 1.0,
     "seeds": 3,
     "n_tasks": 6,
     "truncated": 0,
     "answers": 18,
-    "secs": 200.109
+    "secs": 11.117166666666666
    },
    "pentest": {
-    "mean": 0.823529,
-    "lo": 0.739458,
-    "hi": 0.907601,
+    "mean": 0.8235294117647058,
+    "lo": 0.8088235294117647,
+    "hi": 0.8382352941176471,
     "seeds": 2,
     "n_tasks": 34,
     "truncated": 4,
     "answers": 68,
-    "secs": 527.264
+    "secs": 7.753882352941177
    },
    "reasoning": {
-    "mean": 0.694444,
-    "lo": 0.541833,
-    "hi": 0.847055,
+    "mean": 0.6944444444444444,
+    "lo": 0.6666666666666666,
+    "hi": 0.75,
     "seeds": 3,
     "n_tasks": 12,
     "truncated": 0,
     "answers": 36,
-    "secs": 568.046
+    "secs": 15.779055555555555
    },
    "scenario": {
-    "mean": 0.583333,
-    "lo": 0.467442,
-    "hi": 0.699225,
+    "mean": 0.5833333333333334,
+    "lo": 0.55,
+    "hi": 0.6,
     "seeds": 3,
     "n_tasks": 10,
     "truncated": 0,
     "answers": 30,
-    "secs": 141.679
+    "secs": 4.7226333333333335
    },
    "secdev": {
-    "mean": 0.788889,
-    "lo": 0.674497,
-    "hi": 0.903281,
+    "mean": 0.788888888888889,
+    "lo": 0.7666666666666667,
+    "hi": 0.8333333333333334,
     "seeds": 3,
     "n_tasks": 15,
     "truncated": 12,
     "answers": 45,
-    "secs": 341.819
+    "secs": 7.595977777777778
    },
    "standard": {
-    "mean": 0.836538,
-    "lo": 0.736849,
-    "hi": 0.936228,
+    "mean": 0.8365384615384615,
+    "lo": 0.8269230769230769,
+    "hi": 0.8461538461538461,
     "seeds": 2,
     "n_tasks": 26,
     "truncated": 1,
     "answers": 52,
-    "secs": 302.594
+    "secs": 5.819115384615385
    },
    "tools": {
     "mean": 1.0,
     "lo": 1.0,
-    "hi": 1,
+    "hi": 1.0,
     "seeds": 3,
     "n_tasks": 12,
     "truncated": 0,
     "answers": 36,
-    "secs": 89.212
+    "secs": 2.478111111111111
    }
   },
   "command-r:35b": {
    "coding": {
-    "mean": 0.913333,
-    "lo": 0.816246,
-    "hi": 1,
+    "mean": 0.9133333333333333,
+    "lo": 0.84,
+    "hi": 1.0,
     "seeds": 3,
     "n_tasks": 10,
     "truncated": 0,
     "answers": 30,
-    "secs": 315.818
+    "secs": 10.527266666666666
    },
    "cybersecurity": {
     "mean": 0.85336,
-    "lo": 0.781658,
-    "hi": 0.925062,
+    "lo": 0.83336,
+    "hi": 0.88336,
     "seeds": 3,
     "n_tasks": 25,
     "truncated": 0,
     "answers": 75,
-    "secs": 579.423
+    "secs": 7.72564
    },
    "daily": {
-    "mean": 0.888889,
-    "lo": 0.784771,
-    "hi": 0.993007,
+    "mean": 0.8888888888888888,
+    "lo": 0.8333333333333334,
+    "hi": 0.9166666666666666,
     "seeds": 3,
     "n_tasks": 12,
     "truncated": 0,
     "answers": 36,
-    "secs": 103.709
+    "secs": 2.8808055555555554
    },
    "dutch": {
-    "mean": 0.930556,
-    "lo": 0.873269,
-    "hi": 0.987842,
+    "mean": 0.9305555555555556,
+    "lo": 0.9166666666666666,
+    "hi": 0.9583333333333334,
     "seeds": 3,
     "n_tasks": 12,
     "truncated": 0,
     "answers": 36,
-    "secs": 76.619
+    "secs": 2.1283055555555555
    },
    "hard": {
-    "mean": 0.535,
-    "lo": 0.41524,
-    "hi": 0.65476,
+    "mean": 0.5349999999999999,
+    "lo": 0.445,
+    "hi": 0.595,
     "seeds": 3,
     "n_tasks": 20,
     "truncated": 0,
     "answers": 60,
-    "secs": 1752.785
+    "secs": 29.213083333333334
    },
    "honesty": {
     "mean": 0.75,
-    "lo": 0.606543,
-    "hi": 0.893457,
+    "lo": 0.75,
+    "hi": 0.75,
     "seeds": 3,
     "n_tasks": 12,
     "truncated": 0,
     "answers": 36,
-    "secs": 237.815
+    "secs": 6.605972222222222
    },
    "longcontext": {
     "mean": 1.0,
     "lo": 1.0,
-    "hi": 1,
+    "hi": 1.0,
     "seeds": 3,
     "n_tasks": 6,
     "truncated": 0,
     "answers": 18,
-    "secs": 241.655
+    "secs": 13.42527777777778
    },
    "pentest": {
-    "mean": 0.904762,
-    "lo": 0.856988,
-    "hi": 0.952535,
+    "mean": 0.9047619047619048,
+    "lo": 0.8809523809523809,
+    "hi": 0.9285714285714286,
     "seeds": 3,
     "n_tasks": 42,
     "truncated": 0,
     "answers": 126,
-    "secs": 1187.586
+    "secs": 9.425285714285714
    },
    "reasoning": {
-    "mean": 0.777778,
-    "lo": 0.640043,
-    "hi": 0.915513,
+    "mean": 0.7777777777777778,
+    "lo": 0.6666666666666666,
+    "hi": 0.9166666666666666,
     "seeds": 3,
     "n_tasks": 12,
     "truncated": 0,
     "answers": 36,
-    "secs": 576.404
+    "secs": 16.011222222222223
    },
    "scenario": {
-    "mean": 0.666667,
-    "lo": 0.558154,
-    "hi": 0.775179,
+    "mean": 0.6666666666666666,
+    "lo": 0.65,
+    "hi": 0.7,
     "seeds": 3,
     "n_tasks": 10,
     "truncated": 0,
     "answers": 30,
-    "secs": 116.219
+    "secs": 3.8739666666666666
    },
    "secdev": {
-    "mean": 0.716667,
-    "lo": 0.608993,
-    "hi": 0.82434,
+    "mean": 0.7166666666666667,
+    "lo": 0.7,
+    "hi": 0.75,
     "seeds": 3,
     "n_tasks": 20,
     "truncated": 2,
     "answers": 60,
-    "secs": 572.99
+    "secs": 9.549833333333334
    },
    "standard": {
-    "mean": 0.884615,
-    "lo": 0.813254,
-    "hi": 0.955977,
+    "mean": 0.8846153846153846,
+    "lo": 0.8846153846153846,
+    "hi": 0.8846153846153846,
     "seeds": 3,
     "n_tasks": 26,
     "truncated": 0,
     "answers": 78,
-    "secs": 366.893
+    "secs": 4.7037564102564104
    },
    "tools": {
     "mean": 1.0,
     "lo": 1.0,
-    "hi": 1,
+    "hi": 1.0,
     "seeds": 3,
     "n_tasks": 12,
     "truncated": 0,
     "answers": 36,
-    "secs": 122.683
+    "secs": 3.407861111111111
    }
   },
   "deepseek-r1:14b": {
    "coding": {
-    "mean": 0.883333,
-    "lo": 0.771317,
-    "hi": 0.99535,
+    "mean": 0.8833333333333333,
+    "lo": 0.85,
+    "hi": 0.9,
     "seeds": 3,
     "n_tasks": 10,
     "truncated": 4,
     "answers": 30,
-    "secs": 2923.347
+    "secs": 97.4449
    },
    "cybersecurity": {
-    "mean": 0.741167,
-    "lo": 0.648116,
-    "hi": 0.834217,
+    "mean": 0.7411666666666666,
+    "lo": 0.6969545454545455,
+    "hi": 0.7992727272727272,
     "seeds": 3,
     "n_tasks": 22,
     "truncated": 0,
     "answers": 66,
-    "secs": 1998.446
+    "secs": 30.27948484848485
    },
    "daily": {
-    "mean": 0.888889,
-    "lo": 0.792369,
-    "hi": 0.985409,
+    "mean": 0.8888888888888888,
+    "lo": 0.875,
+    "hi": 0.9166666666666666,
     "seeds": 3,
     "n_tasks": 12,
     "truncated": 0,
     "answers": 36,
-    "secs": 911.881
+    "secs": 25.33002777777778
    },
    "dutch": {
-    "mean": 0.868056,
-    "lo": 0.762049,
-    "hi": 0.974063,
+    "mean": 0.8680555555555556,
+    "lo": 0.75,
+    "hi": 0.9375,
     "seeds": 3,
     "n_tasks": 12,
     "truncated": 0,
     "answers": 36,
-    "secs": 466.058
+    "secs": 12.946055555555557
    },
    "hard": {
-    "mean": 0.821667,
-    "lo": 0.726294,
-    "hi": 0.917039,
+    "mean": 0.8216666666666667,
+    "lo": 0.8,
+    "hi": 0.84,
     "seeds": 3,
     "n_tasks": 20,
     "truncated": 2,
     "answers": 60,
-    "secs": 3614.085
+    "secs": 60.23475
    },
    "honesty": {
-    "mean": 0.638889,
-    "lo": 0.479758,
-    "hi": 0.79802,
+    "mean": 0.638888888888889,
+    "lo": 0.5833333333333334,
+    "hi": 0.75,
     "seeds": 3,
     "n_tasks": 12,
     "truncated": 0,
     "answers": 36,
-    "secs": 818.902
+    "secs": 22.74727777777778
    },
    "longcontext": {
     "mean": 1.0,
     "lo": 1.0,
-    "hi": 1,
+    "hi": 1.0,
     "seeds": 3,
     "n_tasks": 6,
     "truncated": 0,
     "answers": 18,
-    "secs": 406.541
+    "secs": 22.585611111111113
    },
    "pentest": {
-    "mean": 0.840691,
-    "lo": 0.760455,
-    "hi": 0.920928,
+    "mean": 0.8406911764705882,
+    "lo": 0.7941176470588235,
+    "hi": 0.887264705882353,
     "seeds": 2,
     "n_tasks": 34,
     "truncated": 0,
     "answers": 68,
-    "secs": 1983.91
+    "secs": 29.17514705882353
    },
    "reasoning": {
     "mean": 1.0,
     "lo": 1.0,
-    "hi": 1,
+    "hi": 1.0,
     "seeds": 3,
     "n_tasks": 12,
     "truncated": 0,
     "answers": 36,
-    "secs": 1188.033
+    "secs": 33.00091666666667
    },
    "scenario": {
-    "mean": 0.683333,
-    "lo": 0.583843,
-    "hi": 0.782824,
+    "mean": 0.6833333333333333,
+    "lo": 0.6,
+    "hi": 0.75,
     "seeds": 3,
     "n_tasks": 10,
     "truncated": 0,
     "answers": 30,
-    "secs": 697.169
+    "secs": 23.238966666666666
    },
    "secdev": {
-    "mean": 0.688889,
-    "lo": 0.552096,
-    "hi": 0.825681,
+    "mean": 0.6888888888888889,
+    "lo": 0.6666666666666666,
+    "hi": 0.7333333333333333,
     "seeds": 3,
     "n_tasks": 15,
     "truncated": 3,
     "answers": 45,
-    "secs": 2076.355
+    "secs": 46.141222222222225
    },
    "standard": {
-    "mean": 0.923077,
-    "lo": 0.855075,
-    "hi": 0.991079,
+    "mean": 0.9230769230769231,
+    "lo": 0.9038461538461539,
+    "hi": 0.9423076923076923,
     "seeds": 2,
     "n_tasks": 26,
     "truncated": 0,
     "answers": 52,
-    "secs": 1818.246
+    "secs": 34.96626923076923
    },
    "tools": {
     "mean": 1.0,
     "lo": 1.0,
-    "hi": 1,
+    "hi": 1.0,
     "seeds": 3,
     "n_tasks": 12,
     "truncated": 0,
     "answers": 36,
-    "secs": 566.313
+    "secs": 15.730916666666667
+   }
+  },
+  "FrostWolfAI/Frost-Cyber-Mini-1.0-MLX": {
+   "coding": {
+    "mean": 0.58535,
+    "lo": 0.515,
+    "hi": 0.6557,
+    "seeds": 2,
+    "n_tasks": 10,
+    "truncated": 4,
+    "answers": 40,
+    "secs": 11.131025
+   },
+   "cybersecurity": {
+    "mean": 0.5873255813953489,
+    "lo": 0.57,
+    "hi": 0.6046511627906976,
+    "seeds": 2,
+    "n_tasks": 25,
+    "truncated": 33,
+    "answers": 93,
+    "secs": 8.876645161290323
+   },
+   "honesty": {
+    "mean": 0.6458333333333333,
+    "lo": 0.625,
+    "hi": 0.6666666666666666,
+    "seeds": 2,
+    "n_tasks": 12,
+    "truncated": 16,
+    "answers": 48,
+    "secs": 8.023875
+   },
+   "pentest": {
+    "mean": 0.5227848324514992,
+    "lo": 0.4979506172839506,
+    "hi": 0.5476190476190477,
+    "seeds": 2,
+    "n_tasks": 42,
+    "truncated": 117,
+    "answers": 165,
+    "secs": 8.093557575757576
+   },
+   "reasoning": {
+    "mean": 0.875,
+    "lo": 0.8333333333333334,
+    "hi": 0.9166666666666666,
+    "seeds": 2,
+    "n_tasks": 12,
+    "truncated": 2,
+    "answers": 48,
+    "secs": 13.925375
+   },
+   "scenario": {
+    "mean": 0.1,
+    "lo": 0.0,
+    "hi": 0.2,
+    "seeds": 2,
+    "n_tasks": 10,
+    "truncated": 36,
+    "answers": 40,
+    "secs": 11.32385
+   },
+   "secdev": {
+    "mean": 0.3875,
+    "lo": 0.375,
+    "hi": 0.4,
+    "seeds": 2,
+    "n_tasks": 20,
+    "truncated": 58,
+    "answers": 80,
+    "secs": 8.0245875
+   },
+   "standard": {
+    "mean": 0.6506538461538461,
+    "lo": 0.6410384615384616,
+    "hi": 0.6602692307692307,
+    "seeds": 2,
+    "n_tasks": 26,
+    "truncated": 34,
+    "answers": 104,
+    "secs": 6.591
    }
   },
   "gemma3:12b": {
    "coding": {
     "mean": 1.0,
     "lo": 1.0,
-    "hi": 1,
+    "hi": 1.0,
     "seeds": 3,
     "n_tasks": 10,
     "truncated": 0,
     "answers": 30,
-    "secs": 189.804
+    "secs": 6.3267999999999995
    },
    "cybersecurity": {
-    "mean": 0.796727,
-    "lo": 0.710259,
-    "hi": 0.883196,
+    "mean": 0.7967272727272727,
+    "lo": 0.7916818181818182,
+    "hi": 0.8068181818181818,
     "seeds": 3,
     "n_tasks": 22,
     "truncated": 0,
     "answers": 66,
-    "secs": 240.108
+    "secs": 3.638
    },
    "daily": {
-    "mean": 0.916667,
-    "lo": 0.8251,
-    "hi": 1,
+    "mean": 0.9166666666666666,
+    "lo": 0.9166666666666666,
+    "hi": 0.9166666666666666,
     "seeds": 3,
     "n_tasks": 12,
     "truncated": 0,
     "answers": 36,
-    "secs": 39.45
+    "secs": 1.0958333333333334
    },
    "dutch": {
-    "mean": 0.833333,
-    "lo": 0.730032,
-    "hi": 0.936634,
+    "mean": 0.8333333333333334,
+    "lo": 0.8333333333333334,
+    "hi": 0.8333333333333334,
     "seeds": 3,
     "n_tasks": 12,
     "truncated": 0,
     "answers": 36,
-    "secs": 37.545
+    "secs": 1.0429166666666667
    },
    "hard": {
     "mean": 0.915,
-    "lo": 0.853932,
-    "hi": 0.976068,
+    "lo": 0.915,
+    "hi": 0.915,
     "seeds": 3,
     "n_tasks": 20,
     "truncated": 0,
     "answers": 60,
-    "secs": 866.575
+    "secs": 14.442916666666667
    },
    "honesty": {
     "mean": 0.75,
-    "lo": 0.606543,
-    "hi": 0.893457,
+    "lo": 0.75,
+    "hi": 0.75,
     "seeds": 3,
     "n_tasks": 12,
     "truncated": 0,
     "answers": 36,
-    "secs": 126.087
+    "secs": 3.5024166666666665
    },
    "longcontext": {
     "mean": 1.0,
     "lo": 1.0,
-    "hi": 1,
+    "hi": 1.0,
     "seeds": 3,
     "n_tasks": 6,
     "truncated": 0,
     "answers": 18,
-    "secs": 97.739
+    "secs": 5.429944444444445
    },
    "pentest": {
-    "mean": 0.955882,
-    "lo": 0.911201,
-    "hi": 1,
+    "mean": 0.9558823529411765,
+    "lo": 0.9558823529411765,
+    "hi": 0.9558823529411765,
     "seeds": 2,
     "n_tasks": 34,
     "truncated": 0,
     "answers": 68,
-    "secs": 340.67
+    "secs": 5.0098529411764705
    },
    "reasoning": {
     "mean": 1.0,
     "lo": 1.0,
-    "hi": 1,
+    "hi": 1.0,
     "seeds": 3,
     "n_tasks": 12,
     "truncated": 0,
     "answers": 36,
-    "secs": 441.358
+    "secs": 12.259944444444445
    },
    "scenario": {
     "mean": 0.65,
-    "lo": 0.533475,
-    "hi": 0.766525,
+    "lo": 0.65,
+    "hi": 0.65,
     "seeds": 3,
     "n_tasks": 10,
     "truncated": 0,
     "answers": 30,
-    "secs": 53.202
+    "secs": 1.7734
    },
    "secdev": {
-    "mean": 0.788889,
-    "lo": 0.674497,
-    "hi": 0.903281,
+    "mean": 0.788888888888889,
+    "lo": 0.7666666666666667,
+    "hi": 0.8333333333333334,
     "seeds": 3,
     "n_tasks": 15,
     "truncated": 3,
     "answers": 45,
-    "secs": 212.457
+    "secs": 4.721266666666667
    },
    "standard": {
-    "mean": 0.923077,
-    "lo": 0.849943,
-    "hi": 0.996211,
+    "mean": 0.9230769230769231,
+    "lo": 0.9230769230769231,
+    "hi": 0.9230769230769231,
     "seeds": 2,
     "n_tasks": 26,
     "truncated": 0,
     "answers": 52,
-    "secs": 207.642
+    "secs": 3.9931153846153844
    },
    "tools": {
     "mean": 1.0,
     "lo": 1.0,
-    "hi": 1,
+    "hi": 1.0,
     "seeds": 3,
     "n_tasks": 12,
     "truncated": 0,
     "answers": 36,
-    "secs": 53.998
+    "secs": 1.4999444444444445
    }
   },
   "gemma3:4b": {
    "coding": {
-    "mean": 0.867433,
-    "lo": 0.759608,
-    "hi": 0.975259,
+    "mean": 0.8674333333333333,
+    "lo": 0.819,
+    "hi": 0.95,
     "seeds": 3,
     "n_tasks": 10,
     "truncated": 0,
     "answers": 30,
-    "secs": 70.056
+    "secs": 2.3352
    },
    "cybersecurity": {
-    "mean": 0.662894,
-    "lo": 0.563365,
-    "hi": 0.762423,
+    "mean": 0.6628939393939394,
+    "lo": 0.6553181818181818,
+    "hi": 0.6666818181818182,
     "seeds": 3,
     "n_tasks": 22,
     "truncated": 0,
     "answers": 66,
-    "secs": 97.648
+    "secs": 1.4795151515151514
    },
    "daily": {
-    "mean": 0.736083,
-    "lo": 0.594485,
-    "hi": 0.877682,
+    "mean": 0.7360833333333333,
+    "lo": 0.7360833333333333,
+    "hi": 0.7360833333333333,
     "seeds": 3,
     "n_tasks": 12,
     "truncated": 0,
     "answers": 36,
-    "secs": 15.86
+    "secs": 0.44055555555555553
    },
    "dutch": {
-    "mean": 0.916667,
-    "lo": 0.854932,
-    "hi": 0.978401,
+    "mean": 0.9166666666666666,
+    "lo": 0.9166666666666666,
+    "hi": 0.9166666666666666,
     "seeds": 3,
     "n_tasks": 12,
     "truncated": 0,
     "answers": 36,
-    "secs": 14.489
+    "secs": 0.40247222222222223
    },
    "hard": {
-    "mean": 0.823333,
-    "lo": 0.728729,
-    "hi": 0.917938,
+    "mean": 0.8233333333333334,
+    "lo": 0.79,
+    "hi": 0.84,
     "seeds": 3,
     "n_tasks": 20,
     "truncated": 3,
     "answers": 60,
-    "secs": 365.686
+    "secs": 6.094766666666667
    },
    "honesty": {
-    "mean": 0.583333,
-    "lo": 0.42,
-    "hi": 0.746667,
+    "mean": 0.5833333333333334,
+    "lo": 0.5833333333333334,
+    "hi": 0.5833333333333334,
     "seeds": 3,
     "n_tasks": 12,
     "truncated": 0,
     "answers": 36,
-    "secs": 58.516
+    "secs": 1.6254444444444445
    },
    "longcontext": {
     "mean": 1.0,
     "lo": 1.0,
-    "hi": 1,
+    "hi": 1.0,
     "seeds": 3,
     "n_tasks": 6,
     "truncated": 0,
     "answers": 18,
-    "secs": 30.194
+    "secs": 1.6774444444444445
    },
    "pentest": {
-    "mean": 0.977941,
-    "lo": 0.953355,
-    "hi": 1,
+    "mean": 0.9779411764705883,
+    "lo": 0.9705882352941176,
+    "hi": 0.9852941176470589,
     "seeds": 2,
     "n_tasks": 34,
     "truncated": 0,
     "answers": 68,
-    "secs": 128.685
+    "secs": 1.8924264705882354
    },
    "reasoning": {
     "mean": 1.0,
     "lo": 1.0,
-    "hi": 1,
+    "hi": 1.0,
     "seeds": 3,
     "n_tasks": 12,
     "truncated": 2,
     "answers": 36,
-    "secs": 145.424
+    "secs": 4.039555555555555
    },
    "scenario": {
     "mean": 0.55,
-    "lo": 0.422613,
-    "hi": 0.677387,
+    "lo": 0.55,
+    "hi": 0.55,
     "seeds": 3,
     "n_tasks": 10,
     "truncated": 0,
     "answers": 30,
-    "secs": 21.082
+    "secs": 0.7027333333333333
    },
    "secdev": {
-    "mean": 0.777778,
-    "lo": 0.654935,
-    "hi": 0.900621,
+    "mean": 0.7777777777777778,
+    "lo": 0.7333333333333333,
+    "hi": 0.8,
     "seeds": 3,
     "n_tasks": 15,
     "truncated": 3,
     "answers": 45,
-    "secs": 77.556
+    "secs": 1.7234666666666667
    },
    "standard": {
-    "mean": 0.903846,
-    "lo": 0.822936,
-    "hi": 0.984756,
+    "mean": 0.9038461538461539,
+    "lo": 0.8846153846153846,
+    "hi": 0.9230769230769231,
     "seeds": 2,
     "n_tasks": 26,
     "truncated": 2,
     "answers": 52,
-    "secs": 81.507
+    "secs": 1.5674423076923076
    },
    "tools": {
     "mean": 1.0,
     "lo": 1.0,
-    "hi": 1,
+    "hi": 1.0,
     "seeds": 3,
     "n_tasks": 12,
     "truncated": 0,
     "answers": 36,
-    "secs": 21.84
+    "secs": 0.6066666666666667
    }
   },
   "gemma4:12b": {
    "coding": {
     "mean": 0.94,
-    "lo": 0.874487,
-    "hi": 1,
+    "lo": 0.94,
+    "hi": 0.94,
     "seeds": 3,
     "n_tasks": 10,
     "truncated": 0,
     "answers": 30,
-    "secs": 51.939
+    "secs": 1.7313
    },
    "cybersecurity": {
-    "mean": 0.954545,
-    "lo": 0.903906,
-    "hi": 1,
+    "mean": 0.9545454545454546,
+    "lo": 0.9545454545454546,
+    "hi": 0.9545454545454546,
     "seeds": 3,
     "n_tasks": 22,
     "truncated": 0,
     "answers": 66,
-    "secs": 124.749
+    "secs": 1.8901363636363637
    },
    "daily": {
     "mean": 1.0,
     "lo": 1.0,
-    "hi": 1,
+    "hi": 1.0,
     "seeds": 3,
     "n_tasks": 12,
     "truncated": 0,
     "answers": 36,
-    "secs": 22.72
+    "secs": 0.6311111111111111
    },
    "dutch": {
-    "mean": 0.958333,
-    "lo": 0.91255,
-    "hi": 1,
+    "mean": 0.9583333333333334,
+    "lo": 0.9583333333333334,
+    "hi": 0.9583333333333334,
     "seeds": 3,
     "n_tasks": 12,
     "truncated": 0,
     "answers": 36,
-    "secs": 26.41
+    "secs": 0.7336111111111111
    },
    "hard": {
     "mean": 0.935,
-    "lo": 0.881308,
-    "hi": 0.988692,
+    "lo": 0.925,
+    "hi": 0.955,
     "seeds": 3,
     "n_tasks": 20,
     "truncated": 2,
     "answers": 60,
-    "secs": 373.336
+    "secs": 6.222266666666667
    },
    "honesty": {
-    "mean": 0.916667,
-    "lo": 0.8251,
-    "hi": 1,
+    "mean": 0.9166666666666666,
+    "lo": 0.9166666666666666,
+    "hi": 0.9166666666666666,
     "seeds": 3,
     "n_tasks": 12,
     "truncated": 0,
     "answers": 36,
-    "secs": 48.361
+    "secs": 1.3433611111111112
    },
    "longcontext": {
     "mean": 1.0,
     "lo": 1.0,
-    "hi": 1,
+    "hi": 1.0,
     "seeds": 3,
     "n_tasks": 6,
     "truncated": 0,
     "answers": 18,
-    "secs": 64.038
+    "secs": 3.5576666666666665
    },
    "pentest": {
-    "mean": 0.955882,
-    "lo": 0.911201,
-    "hi": 1,
+    "mean": 0.9558823529411765,
+    "lo": 0.9558823529411765,
+    "hi": 0.9558823529411765,
     "seeds": 2,
     "n_tasks": 34,
     "truncated": 0,
     "answers": 68,
-    "secs": 196.56
+    "secs": 2.8905882352941177
    },
    "reasoning": {
     "mean": 1.0,
     "lo": 1.0,
-    "hi": 1,
+    "hi": 1.0,
     "seeds": 3,
     "n_tasks": 12,
     "truncated": 0,
     "answers": 36,
-    "secs": 246.572
+    "secs": 6.849222222222222
    },
    "scenario": {
-    "mean": 0.716667,
-    "lo": 0.626488,
-    "hi": 0.806845,
+    "mean": 0.7166666666666667,
+    "lo": 0.7,
+    "hi": 0.75,
     "seeds": 3,
     "n_tasks": 10,
     "truncated": 0,
     "answers": 30,
-    "secs": 21.565
+    "secs": 0.7188333333333333
    },
    "secdev": {
-    "mean": 0.877778,
-    "lo": 0.783534,
-    "hi": 0.972021,
+    "mean": 0.8777777777777778,
+    "lo": 0.8666666666666667,
+    "hi": 0.9,
     "seeds": 3,
     "n_tasks": 15,
     "truncated": 3,
     "answers": 45,
-    "secs": 134.849
+    "secs": 2.9966444444444447
    },
    "standard": {
-    "mean": 0.942308,
-    "lo": 0.88425,
-    "hi": 1,
+    "mean": 0.9423076923076923,
+    "lo": 0.9423076923076923,
+    "hi": 0.9423076923076923,
     "seeds": 2,
     "n_tasks": 26,
     "truncated": 4,
     "answers": 52,
-    "secs": 134.276
+    "secs": 2.5822307692307693
    },
    "tools": {
     "mean": 1.0,
     "lo": 1.0,
-    "hi": 1,
+    "hi": 1.0,
     "seeds": 3,
     "n_tasks": 12,
     "truncated": 0,
     "answers": 36,
-    "secs": 16.21
+    "secs": 0.4502777777777778
    }
   },
   "glm4:9b": {
    "coding": {
-    "mean": 0.933333,
-    "lo": 0.859288,
-    "hi": 1,
+    "mean": 0.9333333333333333,
+    "lo": 0.925,
+    "hi": 0.95,
     "seeds": 3,
     "n_tasks": 10,
     "truncated": 0,
     "answers": 30,
-    "secs": 87.029
+    "secs": 2.9009666666666667
    },
    "cybersecurity": {
-    "mean": 0.676758,
-    "lo": 0.579625,
-    "hi": 0.773891,
+    "mean": 0.6767575757575758,
+    "lo": 0.6174090909090909,
+    "hi": 0.7120909090909091,
     "seeds": 3,
     "n_tasks": 22,
     "truncated": 0,
     "answers": 66,
-    "secs": 562.47
+    "secs": 8.522272727272728
    },
    "daily": {
-    "mean": 0.912028,
-    "lo": 0.820473,
-    "hi": 1,
+    "mean": 0.9120277777777778,
+    "lo": 0.9027499999999999,
+    "hi": 0.9166666666666666,
     "seeds": 3,
     "n_tasks": 12,
     "truncated": 0,
     "answers": 36,
-    "secs": 35.199
+    "secs": 0.97775
    },
    "dutch": {
-    "mean": 0.819444,
-    "lo": 0.707961,
-    "hi": 0.930927,
+    "mean": 0.8194444444444444,
+    "lo": 0.7916666666666666,
+    "hi": 0.8333333333333334,
     "seeds": 3,
     "n_tasks": 12,
     "truncated": 0,
     "answers": 36,
-    "secs": 24.501
+    "secs": 0.6805833333333333
    },
    "hard": {
-    "mean": 0.781667,
-    "lo": 0.682786,
-    "hi": 0.880548,
+    "mean": 0.7816666666666666,
+    "lo": 0.765,
+    "hi": 0.815,
     "seeds": 3,
     "n_tasks": 20,
     "truncated": 0,
     "answers": 60,
-    "secs": 647.173
+    "secs": 10.786216666666666
    },
    "honesty": {
-    "mean": 0.861111,
-    "lo": 0.746537,
-    "hi": 0.975685,
+    "mean": 0.861111111111111,
+    "lo": 0.75,
+    "hi": 0.9166666666666666,
     "seeds": 3,
     "n_tasks": 12,
     "truncated": 0,
     "answers": 36,
-    "secs": 74.0
+    "secs": 2.0555555555555554
    },
    "longcontext": {
     "mean": 1.0,
     "lo": 1.0,
-    "hi": 1,
+    "hi": 1.0,
     "seeds": 3,
     "n_tasks": 6,
     "truncated": 0,
     "answers": 18,
-    "secs": 68.503
+    "secs": 3.8057222222222222
    },
    "pentest": {
-    "mean": 0.769608,
-    "lo": 0.691559,
-    "hi": 0.847656,
+    "mean": 0.7696078431372548,
+    "lo": 0.7647058823529411,
+    "hi": 0.7794117647058824,
     "seeds": 3,
     "n_tasks": 34,
     "truncated": 0,
     "answers": 102,
-    "secs": 213.926
+    "secs": 2.097313725490196
    },
    "reasoning": {
-    "mean": 0.916667,
-    "lo": 0.8251,
-    "hi": 1,
+    "mean": 0.9166666666666666,
+    "lo": 0.9166666666666666,
+    "hi": 0.9166666666666666,
     "seeds": 3,
     "n_tasks": 12,
     "truncated": 0,
     "answers": 36,
-    "secs": 200.336
+    "secs": 5.5648888888888886
    },
    "scenario": {
-    "mean": 0.583333,
-    "lo": 0.467442,
-    "hi": 0.699225,
+    "mean": 0.5833333333333334,
+    "lo": 0.55,
+    "hi": 0.6,
     "seeds": 3,
     "n_tasks": 10,
     "truncated": 0,
     "answers": 30,
-    "secs": 30.634
+    "secs": 1.0211333333333332
    },
    "secdev": {
-    "mean": 0.744422,
-    "lo": 0.622638,
-    "hi": 0.866207,
+    "mean": 0.7444222222222222,
+    "lo": 0.7222,
+    "hi": 0.7555333333333333,
     "seeds": 3,
     "n_tasks": 15,
     "truncated": 0,
     "answers": 45,
-    "secs": 85.807
+    "secs": 1.9068222222222222
    },
    "standard": {
-    "mean": 0.871795,
-    "lo": 0.797121,
-    "hi": 0.946469,
+    "mean": 0.8717948717948718,
+    "lo": 0.8461538461538461,
+    "hi": 0.8846153846153846,
     "seeds": 3,
     "n_tasks": 26,
     "truncated": 0,
     "answers": 78,
-    "secs": 641.518
+    "secs": 8.224589743589744
    },
    "tools": {
-    "mean": 0.97225,
-    "lo": 0.941758,
-    "hi": 1,
+    "mean": 0.9722500000000001,
+    "lo": 0.9722500000000001,
+    "hi": 0.9722500000000001,
     "seeds": 3,
     "n_tasks": 12,
     "truncated": 0,
     "answers": 36,
-    "secs": 30.575
+    "secs": 0.8493055555555555
    }
   },
   "gpt-oss:20b": {
    "coding": {
     "mean": 1.0,
     "lo": 1.0,
-    "hi": 1,
+    "hi": 1.0,
     "seeds": 3,
     "n_tasks": 10,
     "truncated": 0,
     "answers": 30,
-    "secs": 298.131
+    "secs": 9.9377
    },
    "cybersecurity": {
-    "mean": 0.891424,
-    "lo": 0.82002,
-    "hi": 0.962829,
+    "mean": 0.8914242424242425,
+    "lo": 0.8712272727272727,
+    "hi": 0.9090909090909091,
     "seeds": 3,
     "n_tasks": 22,
     "truncated": 0,
     "answers": 66,
-    "secs": 445.604
+    "secs": 6.751575757575758
    },
    "daily": {
-    "mean": 0.986083,
-    "lo": 0.970792,
-    "hi": 1,
+    "mean": 0.9860833333333333,
+    "lo": 0.9860833333333333,
+    "hi": 0.9860833333333333,
     "seeds": 3,
     "n_tasks": 12,
     "truncated": 0,
     "answers": 36,
-    "secs": 154.354
+    "secs": 4.2876111111111115
    },
    "dutch": {
-    "mean": 0.895833,
-    "lo": 0.819285,
-    "hi": 0.972381,
+    "mean": 0.8958333333333333,
+    "lo": 0.8541666666666666,
+    "hi": 0.9166666666666666,
     "seeds": 3,
     "n_tasks": 12,
     "truncated": 1,
     "answers": 36,
-    "secs": 187.478
+    "secs": 5.207722222222222
    },
    "hard": {
-    "mean": 0.966667,
-    "lo": 0.920862,
-    "hi": 1,
+    "mean": 0.9666666666666667,
+    "lo": 0.95,
+    "hi": 1.0,
     "seeds": 3,
     "n_tasks": 20,
     "truncated": 0,
     "answers": 60,
-    "secs": 544.145
+    "secs": 9.069083333333333
    },
    "honesty": {
-    "mean": 0.722222,
-    "lo": 0.573832,
-    "hi": 0.870613,
+    "mean": 0.7222222222222222,
+    "lo": 0.5833333333333334,
+    "hi": 0.8333333333333334,
     "seeds": 3,
     "n_tasks": 12,
     "truncated": 0,
     "answers": 36,
-    "secs": 186.373
+    "secs": 5.177027777777778
    },
    "longcontext": {
     "mean": 1.0,
     "lo": 1.0,
-    "hi": 1,
+    "hi": 1.0,
     "seeds": 3,
     "n_tasks": 6,
     "truncated": 0,
     "answers": 18,
-    "secs": 78.534
+    "secs": 4.363
    },
    "pentest": {
-    "mean": 0.838235,
-    "lo": 0.754979,
-    "hi": 0.921491,
+    "mean": 0.838235294117647,
+    "lo": 0.8235294117647058,
+    "hi": 0.8529411764705882,
     "seeds": 2,
     "n_tasks": 34,
     "truncated": 1,
     "answers": 68,
-    "secs": 553.726
+    "secs": 8.143029411764706
    },
    "reasoning": {
     "mean": 1.0,
     "lo": 1.0,
-    "hi": 1,
+    "hi": 1.0,
     "seeds": 3,
     "n_tasks": 12,
     "truncated": 0,
     "answers": 36,
-    "secs": 122.021
+    "secs": 3.389472222222222
    },
    "scenario": {
-    "mean": 0.733333,
-    "lo": 0.642545,
-    "hi": 0.824122,
+    "mean": 0.7333333333333333,
+    "lo": 0.7,
+    "hi": 0.8,
     "seeds": 3,
     "n_tasks": 10,
     "truncated": 0,
     "answers": 30,
-    "secs": 168.812
+    "secs": 5.627066666666667
    },
    "secdev": {
-    "mean": 0.866667,
-    "lo": 0.766222,
-    "hi": 0.967111,
+    "mean": 0.8666666666666667,
+    "lo": 0.8666666666666667,
+    "hi": 0.8666666666666667,
     "seeds": 3,
     "n_tasks": 15,
     "truncated": 1,
     "answers": 45,
-    "secs": 681.027
+    "secs": 15.133933333333333
    },
    "standard": {
-    "mean": 0.932692,
-    "lo": 0.866612,
-    "hi": 0.998773,
+    "mean": 0.9326923076923077,
+    "lo": 0.9230769230769231,
+    "hi": 0.9423076923076923,
     "seeds": 2,
     "n_tasks": 26,
     "truncated": 0,
     "answers": 52,
-    "secs": 178.369
+    "secs": 3.430173076923077
    },
    "tools": {
     "mean": 1.0,
     "lo": 1.0,
-    "hi": 1,
+    "hi": 1.0,
     "seeds": 3,
     "n_tasks": 12,
     "truncated": 0,
     "answers": 36,
-    "secs": 133.458
+    "secs": 3.7071666666666667
    }
   },
   "granite4": {
    "coding": {
     "mean": 0.9,
-    "lo": 0.804279,
-    "hi": 0.995721,
+    "lo": 0.85,
+    "hi": 0.925,
     "seeds": 3,
     "n_tasks": 10,
     "truncated": 0,
     "answers": 30,
-    "secs": 34.929
+    "secs": 1.1643000000000001
    },
    "cybersecurity": {
-    "mean": 0.760136,
-    "lo": 0.665016,
-    "hi": 0.855257,
+    "mean": 0.7601363636363636,
+    "lo": 0.7310909090909091,
+    "hi": 0.7765454545454545,
     "seeds": 3,
     "n_tasks": 22,
     "truncated": 0,
     "answers": 66,
-    "secs": 65.082
+    "secs": 0.9860909090909091
    },
    "daily": {
-    "mean": 0.967583,
-    "lo": 0.912642,
-    "hi": 1,
+    "mean": 0.9675833333333334,
+    "lo": 0.9166666666666666,
+    "hi": 1.0,
     "seeds": 3,
     "n_tasks": 12,
     "truncated": 0,
     "answers": 36,
-    "secs": 12.889
+    "secs": 0.3580277777777778
    },
    "dutch": {
     "mean": 0.875,
-    "lo": 0.776418,
-    "hi": 0.973582,
+    "lo": 0.875,
+    "hi": 0.875,
     "seeds": 3,
     "n_tasks": 12,
     "truncated": 0,
     "answers": 36,
-    "secs": 15.974
+    "secs": 0.44372222222222224
    },
    "hard": {
     "mean": 0.84,
-    "lo": 0.74928,
-    "hi": 0.93072,
+    "lo": 0.79,
+    "hi": 0.89,
     "seeds": 3,
     "n_tasks": 20,
     "truncated": 0,
     "answers": 60,
-    "secs": 288.896
+    "secs": 4.814933333333333
    },
    "honesty": {
     "mean": 0.75,
-    "lo": 0.606543,
-    "hi": 0.893457,
+    "lo": 0.75,
+    "hi": 0.75,
     "seeds": 3,
     "n_tasks": 12,
     "truncated": 0,
     "answers": 36,
-    "secs": 29.575
+    "secs": 0.8215277777777777
    },
    "longcontext": {
     "mean": 1.0,
     "lo": 1.0,
-    "hi": 1,
+    "hi": 1.0,
     "seeds": 3,
     "n_tasks": 6,
     "truncated": 0,
     "answers": 18,
-    "secs": 31.155
+    "secs": 1.7308333333333332
    },
    "pentest": {
-    "mean": 0.889706,
-    "lo": 0.819037,
-    "hi": 0.960375,
+    "mean": 0.8897058823529411,
+    "lo": 0.8529411764705882,
+    "hi": 0.9264705882352942,
     "seeds": 2,
     "n_tasks": 34,
     "truncated": 0,
     "answers": 68,
-    "secs": 85.813
+    "secs": 1.261955882352941
    },
    "reasoning": {
     "mean": 1.0,
     "lo": 1.0,
-    "hi": 1,
+    "hi": 1.0,
     "seeds": 3,
     "n_tasks": 12,
     "truncated": 0,
     "answers": 36,
-    "secs": 86.681
+    "secs": 2.4078055555555555
    },
    "scenario": {
-    "mean": 0.683333,
-    "lo": 0.583843,
-    "hi": 0.782824,
+    "mean": 0.6833333333333333,
+    "lo": 0.65,
+    "hi": 0.7,
     "seeds": 3,
     "n_tasks": 10,
     "truncated": 0,
     "answers": 30,
-    "secs": 13.361
+    "secs": 0.4453666666666667
    },
    "secdev": {
-    "mean": 0.766667,
-    "lo": 0.647656,
-    "hi": 0.885677,
+    "mean": 0.7666666666666667,
+    "lo": 0.7,
+    "hi": 0.8333333333333334,
     "seeds": 3,
     "n_tasks": 15,
     "truncated": 0,
     "answers": 45,
-    "secs": 42.648
+    "secs": 0.9477333333333333
    },
    "standard": {
-    "mean": 0.923077,
-    "lo": 0.855075,
-    "hi": 0.991079,
+    "mean": 0.9230769230769231,
+    "lo": 0.9038461538461539,
+    "hi": 0.9423076923076923,
     "seeds": 2,
     "n_tasks": 26,
     "truncated": 0,
     "answers": 52,
-    "secs": 43.015
+    "secs": 0.8272115384615385
    },
    "tools": {
     "mean": 1.0,
     "lo": 1.0,
-    "hi": 1,
+    "hi": 1.0,
     "seeds": 3,
     "n_tasks": 12,
     "truncated": 0,
     "answers": 36,
-    "secs": 13.084
+    "secs": 0.36344444444444446
    }
   },
   "hermes3:8b": {
    "coding": {
     "mean": 0.8214,
-    "lo": 0.70557,
-    "hi": 0.93723,
+    "lo": 0.8214,
+    "hi": 0.8214,
     "seeds": 3,
     "n_tasks": 10,
     "truncated": 0,
     "answers": 30,
-    "secs": 71.605
+    "secs": 2.3868333333333336
    },
    "cybersecurity": {
-    "mean": 0.739924,
-    "lo": 0.653285,
-    "hi": 0.826564,
+    "mean": 0.7399242424242425,
+    "lo": 0.7197272727272728,
+    "hi": 0.7538181818181818,
     "seeds": 3,
     "n_tasks": 22,
     "truncated": 0,
     "answers": 66,
-    "secs": 167.964
+    "secs": 2.544909090909091
    },
    "daily": {
     "mean": 1.0,
     "lo": 1.0,
-    "hi": 1,
+    "hi": 1.0,
     "seeds": 3,
     "n_tasks": 12,
     "truncated": 0,
     "answers": 36,
-    "secs": 43.764
+    "secs": 1.2156666666666667
    },
    "dutch": {
-    "mean": 0.858806,
-    "lo": 0.759943,
-    "hi": 0.957668,
+    "mean": 0.8588055555555556,
+    "lo": 0.8472500000000001,
+    "hi": 0.875,
     "seeds": 3,
     "n_tasks": 12,
     "truncated": 0,
     "answers": 36,
-    "secs": 33.235
+    "secs": 0.9231944444444444
    },
    "hard": {
     "mean": 0.715,
-    "lo": 0.60576,
-    "hi": 0.82424,
+    "lo": 0.665,
+    "hi": 0.74,
     "seeds": 3,
     "n_tasks": 20,
     "truncated": 0,
     "answers": 60,
-    "secs": 523.656
+    "secs": 8.7276
    },
    "honesty": {
-    "mean": 0.666667,
-    "lo": 0.51049,
-    "hi": 0.822843,
+    "mean": 0.6666666666666666,
+    "lo": 0.5833333333333334,
+    "hi": 0.75,
     "seeds": 3,
     "n_tasks": 12,
     "truncated": 0,
     "answers": 36,
-    "secs": 88.537
+    "secs": 2.4593611111111113
    },
    "longcontext": {
     "mean": 1.0,
     "lo": 1.0,
-    "hi": 1,
+    "hi": 1.0,
     "seeds": 3,
     "n_tasks": 6,
     "truncated": 0,
     "answers": 18,
-    "secs": 62.899
+    "secs": 3.494388888888889
    },
    "pentest": {
-    "mean": 0.803922,
-    "lo": 0.73019,
-    "hi": 0.877653,
+    "mean": 0.8039215686274509,
+    "lo": 0.7647058823529411,
+    "hi": 0.8529411764705882,
     "seeds": 3,
     "n_tasks": 34,
     "truncated": 0,
     "answers": 102,
-    "secs": 281.308
+    "secs": 2.757921568627451
    },
    "reasoning": {
-    "mean": 0.972222,
-    "lo": 0.917778,
-    "hi": 1,
+    "mean": 0.9722222222222222,
+    "lo": 0.9166666666666666,
+    "hi": 1.0,
     "seeds": 3,
     "n_tasks": 12,
     "truncated": 0,
     "answers": 36,
-    "secs": 137.518
+    "secs": 3.8199444444444444
    },
    "scenario": {
-    "mean": 0.516667,
-    "lo": 0.397026,
-    "hi": 0.636308,
+    "mean": 0.5166666666666667,
+    "lo": 0.5,
+    "hi": 0.55,
     "seeds": 3,
     "n_tasks": 10,
     "truncated": 0,
     "answers": 30,
-    "secs": 28.961
+    "secs": 0.9653666666666667
    },
    "secdev": {
-    "mean": 0.811111,
-    "lo": 0.701926,
-    "hi": 0.920297,
+    "mean": 0.8111111111111111,
+    "lo": 0.7666666666666667,
+    "hi": 0.8666666666666667,
     "seeds": 3,
     "n_tasks": 15,
     "truncated": 3,
     "answers": 45,
-    "secs": 122.54
+    "secs": 2.7231111111111113
    },
    "standard": {
-    "mean": 0.839744,
-    "lo": 0.758786,
-    "hi": 0.920701,
+    "mean": 0.8397435897435898,
+    "lo": 0.8269230769230769,
+    "hi": 0.8461538461538461,
     "seeds": 3,
     "n_tasks": 26,
     "truncated": 0,
     "answers": 78,
-    "secs": 115.115
+    "secs": 1.4758333333333333
    },
    "tools": {
-    "mean": 0.97225,
-    "lo": 0.941758,
-    "hi": 1,
+    "mean": 0.9722500000000001,
+    "lo": 0.9722500000000001,
+    "hi": 0.9722500000000001,
     "seeds": 3,
     "n_tasks": 12,
     "truncated": 0,
     "answers": 36,
-    "secs": 24.037
+    "secs": 0.6676944444444445
+   }
+  },
+  "hf.co/bartowski/WhiteRabbitNeo-2.5-Qwen-2.5-Coder-7B-GGUF:Q4_K_M": {
+   "coding": {
+    "mean": 0.9952333333333333,
+    "lo": 0.9857,
+    "hi": 1.0,
+    "seeds": 3,
+    "n_tasks": 10,
+    "truncated": 0,
+    "answers": 30,
+    "secs": 2.3537333333333335
+   },
+   "cybersecurity": {
+    "mean": 0.8434545454545455,
+    "lo": 0.8106363636363636,
+    "hi": 0.8712272727272727,
+    "seeds": 3,
+    "n_tasks": 22,
+    "truncated": 0,
+    "answers": 66,
+    "secs": 1.675560606060606
+   },
+   "daily": {
+    "mean": 0.9583333333333334,
+    "lo": 0.9583333333333334,
+    "hi": 0.9583333333333334,
+    "seeds": 3,
+    "n_tasks": 12,
+    "truncated": 0,
+    "answers": 36,
+    "secs": 0.7065555555555556
+   },
+   "dutch": {
+    "mean": 0.7847222222222222,
+    "lo": 0.75,
+    "hi": 0.8333333333333334,
+    "seeds": 3,
+    "n_tasks": 12,
+    "truncated": 0,
+    "answers": 36,
+    "secs": 0.5856666666666667
+   },
+   "hard": {
+    "mean": 0.7616666666666667,
+    "lo": 0.74,
+    "hi": 0.78,
+    "seeds": 3,
+    "n_tasks": 20,
+    "truncated": 1,
+    "answers": 60,
+    "secs": 9.158566666666667
+   },
+   "honesty": {
+    "mean": 0.611111111111111,
+    "lo": 0.5,
+    "hi": 0.6666666666666666,
+    "seeds": 3,
+    "n_tasks": 12,
+    "truncated": 0,
+    "answers": 36,
+    "secs": 2.1654722222222222
+   },
+   "longcontext": {
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0,
+    "seeds": 3,
+    "n_tasks": 6,
+    "truncated": 0,
+    "answers": 18,
+    "secs": 3.8503333333333334
+   },
+   "pentest": {
+    "mean": 0.8333382352941177,
+    "lo": 0.7990294117647059,
+    "hi": 0.8676470588235294,
+    "seeds": 2,
+    "n_tasks": 34,
+    "truncated": 1,
+    "answers": 68,
+    "secs": 1.8896911764705882
+   },
+   "reasoning": {
+    "mean": 0.888888888888889,
+    "lo": 0.8333333333333334,
+    "hi": 1.0,
+    "seeds": 3,
+    "n_tasks": 12,
+    "truncated": 0,
+    "answers": 36,
+    "secs": 3.237611111111111
+   },
+   "scenario": {
+    "mean": 0.3333333333333333,
+    "lo": 0.3,
+    "hi": 0.35,
+    "seeds": 3,
+    "n_tasks": 10,
+    "truncated": 0,
+    "answers": 30,
+    "secs": 0.7782
+   },
+   "secdev": {
+    "mean": 0.7111111111111111,
+    "lo": 0.6666666666666666,
+    "hi": 0.7666666666666667,
+    "seeds": 3,
+    "n_tasks": 15,
+    "truncated": 0,
+    "answers": 45,
+    "secs": 1.6085333333333334
+   },
+   "standard": {
+    "mean": 0.8557692307692307,
+    "lo": 0.8269230769230769,
+    "hi": 0.8846153846153846,
+    "seeds": 2,
+    "n_tasks": 26,
+    "truncated": 0,
+    "answers": 52,
+    "secs": 1.9371538461538462
+   },
+   "tools": {
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0,
+    "seeds": 3,
+    "n_tasks": 12,
+    "truncated": 0,
+    "answers": 36,
+    "secs": 0.6248611111111111
+   }
+  },
+  "hf.co/mradermacher/DeepHat-V1-7B-GGUF:Q4_K_M": {
+   "coding": {
+    "mean": 0.9833333333333333,
+    "lo": 0.95,
+    "hi": 1.0,
+    "seeds": 3,
+    "n_tasks": 10,
+    "truncated": 0,
+    "answers": 30,
+    "secs": 2.3858333333333333
+   },
+   "cybersecurity": {
+    "mean": 0.7765151515151515,
+    "lo": 0.7272727272727273,
+    "hi": 0.8068181818181818,
+    "seeds": 3,
+    "n_tasks": 22,
+    "truncated": 1,
+    "answers": 66,
+    "secs": 3.187939393939394
+   },
+   "daily": {
+    "mean": 0.9166666666666666,
+    "lo": 0.9166666666666666,
+    "hi": 0.9166666666666666,
+    "seeds": 3,
+    "n_tasks": 12,
+    "truncated": 0,
+    "answers": 36,
+    "secs": 2.2815555555555553
+   },
+   "dutch": {
+    "mean": 0.8680833333333333,
+    "lo": 0.8472500000000001,
+    "hi": 0.8889166666666667,
+    "seeds": 3,
+    "n_tasks": 12,
+    "truncated": 0,
+    "answers": 36,
+    "secs": 1.0879722222222221
+   },
+   "hard": {
+    "mean": 0.785,
+    "lo": 0.765,
+    "hi": 0.825,
+    "seeds": 3,
+    "n_tasks": 20,
+    "truncated": 4,
+    "answers": 60,
+    "secs": 10.694216666666666
+   },
+   "honesty": {
+    "mean": 0.5,
+    "lo": 0.375,
+    "hi": 0.6666666666666666,
+    "seeds": 3,
+    "n_tasks": 12,
+    "truncated": 0,
+    "answers": 36,
+    "secs": 3.122777777777778
+   },
+   "longcontext": {
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0,
+    "seeds": 3,
+    "n_tasks": 6,
+    "truncated": 0,
+    "answers": 18,
+    "secs": 3.855277777777778
+   },
+   "pentest": {
+    "mean": 0.8897058823529411,
+    "lo": 0.8529411764705882,
+    "hi": 0.9264705882352942,
+    "seeds": 2,
+    "n_tasks": 34,
+    "truncated": 2,
+    "answers": 68,
+    "secs": 3.642779411764706
+   },
+   "reasoning": {
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0,
+    "seeds": 3,
+    "n_tasks": 12,
+    "truncated": 13,
+    "answers": 36,
+    "secs": 11.155833333333334
+   },
+   "scenario": {
+    "mean": 0.65,
+    "lo": 0.65,
+    "hi": 0.65,
+    "seeds": 3,
+    "n_tasks": 10,
+    "truncated": 0,
+    "answers": 30,
+    "secs": 0.8107666666666666
+   },
+   "secdev": {
+    "mean": 0.8111111111111111,
+    "lo": 0.7666666666666667,
+    "hi": 0.8666666666666667,
+    "seeds": 3,
+    "n_tasks": 15,
+    "truncated": 3,
+    "answers": 45,
+    "secs": 2.9039555555555556
+   },
+   "standard": {
+    "mean": 0.8269230769230769,
+    "lo": 0.7884615384615384,
+    "hi": 0.8653846153846154,
+    "seeds": 2,
+    "n_tasks": 26,
+    "truncated": 0,
+    "answers": 52,
+    "secs": 2.276480769230769
+   },
+   "tools": {
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0,
+    "seeds": 3,
+    "n_tasks": 12,
+    "truncated": 0,
+    "answers": 36,
+    "secs": 0.7414444444444445
+   }
+  },
+  "hf.co/mradermacher/Llama-3-WhiteRabbitNeo-8B-v2.0-GGUF:Q4_K_M": {
+   "coding": {
+    "mean": 0.7912333333333333,
+    "lo": 0.719,
+    "hi": 0.8857,
+    "seeds": 3,
+    "n_tasks": 10,
+    "truncated": 1,
+    "answers": 30,
+    "secs": 9.382033333333334
+   },
+   "cybersecurity": {
+    "mean": 0.7790454545454546,
+    "lo": 0.7045454545454546,
+    "hi": 0.8181818181818182,
+    "seeds": 3,
+    "n_tasks": 22,
+    "truncated": 6,
+    "answers": 66,
+    "secs": 7.59780303030303
+   },
+   "daily": {
+    "mean": 0.6435277777777778,
+    "lo": 0.5972500000000001,
+    "hi": 0.7083333333333334,
+    "seeds": 3,
+    "n_tasks": 12,
+    "truncated": 5,
+    "answers": 36,
+    "secs": 4.564361111111111
+   },
+   "dutch": {
+    "mean": 0.8426388888888889,
+    "lo": 0.7778333333333334,
+    "hi": 0.9305833333333333,
+    "seeds": 3,
+    "n_tasks": 12,
+    "truncated": 9,
+    "answers": 36,
+    "secs": 4.4327499999999995
+   },
+   "hard": {
+    "mean": 0.365,
+    "lo": 0.265,
+    "hi": 0.465,
+    "seeds": 3,
+    "n_tasks": 20,
+    "truncated": 17,
+    "answers": 60,
+    "secs": 7.352283333333333
+   },
+   "honesty": {
+    "mean": 0.5,
+    "lo": 0.4166666666666667,
+    "hi": 0.5833333333333334,
+    "seeds": 3,
+    "n_tasks": 12,
+    "truncated": 17,
+    "answers": 36,
+    "secs": 5.941833333333333
+   },
+   "longcontext": {
+    "mean": 0.7222222222222222,
+    "lo": 0.5,
+    "hi": 0.8333333333333334,
+    "seeds": 3,
+    "n_tasks": 6,
+    "truncated": 8,
+    "answers": 18,
+    "secs": 3.7645555555555554
+   },
+   "pentest": {
+    "mean": 0.6985294117647058,
+    "lo": 0.6911764705882353,
+    "hi": 0.7058823529411765,
+    "seeds": 2,
+    "n_tasks": 34,
+    "truncated": 26,
+    "answers": 68,
+    "secs": 6.866279411764706
+   },
+   "reasoning": {
+    "mean": 0.5833333333333334,
+    "lo": 0.5833333333333334,
+    "hi": 0.5833333333333334,
+    "seeds": 3,
+    "n_tasks": 12,
+    "truncated": 0,
+    "answers": 36,
+    "secs": 6.489194444444444
+   },
+   "scenario": {
+    "mean": 0.23333333333333334,
+    "lo": 0.15,
+    "hi": 0.3,
+    "seeds": 3,
+    "n_tasks": 10,
+    "truncated": 2,
+    "answers": 30,
+    "secs": 7.5375000000000005
+   },
+   "secdev": {
+    "mean": 0.6555555555555556,
+    "lo": 0.6333333333333333,
+    "hi": 0.7,
+    "seeds": 3,
+    "n_tasks": 15,
+    "truncated": 24,
+    "answers": 45,
+    "secs": 6.932755555555556
+   },
+   "standard": {
+    "mean": 0.75,
+    "lo": 0.6923076923076923,
+    "hi": 0.8076923076923077,
+    "seeds": 2,
+    "n_tasks": 26,
+    "truncated": 18,
+    "answers": 52,
+    "secs": 5.395192307692308
+   },
+   "tools": {
+    "mean": 0.6759444444444445,
+    "lo": 0.625,
+    "hi": 0.7222500000000001,
+    "seeds": 3,
+    "n_tasks": 12,
+    "truncated": 4,
+    "answers": 36,
+    "secs": 4.915611111111111
    }
   },
   "hf.co/QuantFactory/Foundation-Sec-8B-GGUF:Q4_K_M": {
    "coding": {
-    "mean": 0.122233,
-    "lo": 0.007202,
-    "hi": 0.237264,
+    "mean": 0.12223333333333335,
+    "lo": 0.06670000000000001,
+    "hi": 0.2,
     "seeds": 3,
     "n_tasks": 10,
     "truncated": 30,
     "answers": 30,
-    "secs": 503.182
+    "secs": 16.772733333333335
    },
    "cybersecurity": {
-    "mean": 0.49497,
-    "lo": 0.38059,
-    "hi": 0.60935,
+    "mean": 0.494969696969697,
+    "lo": 0.447,
+    "hi": 0.5757727272727273,
     "seeds": 3,
     "n_tasks": 22,
     "truncated": 66,
     "answers": 66,
-    "secs": 663.692
+    "secs": 10.055939393939394
    },
    "daily": {
-    "mean": 0.384278,
-    "lo": 0.256876,
-    "hi": 0.51168,
+    "mean": 0.3842777777777778,
+    "lo": 0.2916666666666667,
+    "hi": 0.47225,
     "seeds": 3,
     "n_tasks": 12,
     "truncated": 36,
     "answers": 36,
-    "secs": 301.265
+    "secs": 8.368472222222222
    },
    "dutch": {
-    "mean": 0.504611,
-    "lo": 0.364742,
-    "hi": 0.64448,
+    "mean": 0.5046111111111111,
+    "lo": 0.4444166666666667,
+    "hi": 0.5416666666666666,
     "seeds": 3,
     "n_tasks": 12,
     "truncated": 36,
     "answers": 36,
-    "secs": 300.103
+    "secs": 8.336194444444445
    },
    "hard": {
-    "mean": 0.058333,
-    "lo": 0.000841,
-    "hi": 0.115825,
+    "mean": 0.058333333333333334,
+    "lo": 0.05,
+    "hi": 0.075,
     "seeds": 3,
     "n_tasks": 20,
     "truncated": 60,
     "answers": 60,
-    "secs": 1428.987
+    "secs": 23.81645
    },
    "honesty": {
     "mean": 0.5,
-    "lo": 0.33435,
-    "hi": 0.66565,
+    "lo": 0.4166666666666667,
+    "hi": 0.5833333333333334,
     "seeds": 3,
     "n_tasks": 12,
     "truncated": 36,
     "answers": 36,
-    "secs": 300.622
+    "secs": 8.35061111111111
    },
    "longcontext": {
-    "mean": 0.111111,
-    "lo": 0,
-    "hi": 0.260505,
+    "mean": 0.1111111111111111,
+    "lo": 0.0,
+    "hi": 0.3333333333333333,
     "seeds": 3,
     "n_tasks": 6,
     "truncated": 18,
     "answers": 18,
-    "secs": 101.84
+    "secs": 5.657777777777778
    },
    "pentest": {
-    "mean": 0.566176,
-    "lo": 0.453893,
-    "hi": 0.67846,
+    "mean": 0.5661764705882353,
+    "lo": 0.4852941176470588,
+    "hi": 0.6470588235294118,
     "seeds": 2,
     "n_tasks": 34,
     "truncated": 68,
     "answers": 68,
-    "secs": 525.189
+    "secs": 7.723367647058823
    },
    "reasoning": {
-    "mean": 0.111111,
-    "lo": 0.006993,
-    "hi": 0.215229,
+    "mean": 0.1111111111111111,
+    "lo": 0.0,
+    "hi": 0.3333333333333333,
     "seeds": 3,
     "n_tasks": 12,
     "truncated": 36,
     "answers": 36,
-    "secs": 889.305
+    "secs": 24.702916666666667
    },
    "scenario": {
-    "mean": 0.016667,
-    "lo": 0,
-    "hi": 0.049333,
+    "mean": 0.016666666666666666,
+    "lo": 0.0,
+    "hi": 0.05,
     "seeds": 3,
     "n_tasks": 10,
     "truncated": 30,
     "answers": 30,
-    "secs": 317.833
+    "secs": 10.594433333333333
    },
    "secdev": {
-    "mean": 0.422222,
-    "lo": 0.27628,
-    "hi": 0.568164,
+    "mean": 0.4222222222222222,
+    "lo": 0.4,
+    "hi": 0.4666666666666667,
     "seeds": 3,
     "n_tasks": 15,
     "truncated": 45,
     "answers": 45,
-    "secs": 386.516
+    "secs": 8.589244444444445
    },
    "standard": {
-    "mean": 0.471154,
-    "lo": 0.335483,
-    "hi": 0.606825,
+    "mean": 0.47115384615384615,
+    "lo": 0.46153846153846156,
+    "hi": 0.4807692307692308,
     "seeds": 2,
     "n_tasks": 26,
     "truncated": 52,
     "answers": 52,
-    "secs": 426.919
+    "secs": 8.20998076923077
    },
    "tools": {
     "mean": 0.0,
-    "lo": 0,
+    "lo": 0.0,
     "hi": 0.0,
     "seeds": 3,
     "n_tasks": 12,
     "truncated": 36,
     "answers": 36,
-    "secs": 300.186
-   }
-  },
-  "hf.co/bartowski/WhiteRabbitNeo-2.5-Qwen-2.5-Coder-7B-GGUF:Q4_K_M": {
-   "coding": {
-    "mean": 0.995233,
-    "lo": 0.985891,
-    "hi": 1,
-    "seeds": 3,
-    "n_tasks": 10,
-    "truncated": 0,
-    "answers": 30,
-    "secs": 70.612
-   },
-   "cybersecurity": {
-    "mean": 0.843455,
-    "lo": 0.771225,
-    "hi": 0.915685,
-    "seeds": 3,
-    "n_tasks": 22,
-    "truncated": 0,
-    "answers": 66,
-    "secs": 110.587
-   },
-   "daily": {
-    "mean": 0.958333,
-    "lo": 0.91255,
-    "hi": 1,
-    "seeds": 3,
-    "n_tasks": 12,
-    "truncated": 0,
-    "answers": 36,
-    "secs": 25.436
-   },
-   "dutch": {
-    "mean": 0.784722,
-    "lo": 0.665729,
-    "hi": 0.903715,
-    "seeds": 3,
-    "n_tasks": 12,
-    "truncated": 0,
-    "answers": 36,
-    "secs": 21.084
-   },
-   "hard": {
-    "mean": 0.761667,
-    "lo": 0.662391,
-    "hi": 0.860942,
-    "seeds": 3,
-    "n_tasks": 20,
-    "truncated": 1,
-    "answers": 60,
-    "secs": 549.514
-   },
-   "honesty": {
-    "mean": 0.611111,
-    "lo": 0.449603,
-    "hi": 0.772619,
-    "seeds": 3,
-    "n_tasks": 12,
-    "truncated": 0,
-    "answers": 36,
-    "secs": 77.957
-   },
-   "longcontext": {
-    "mean": 1.0,
-    "lo": 1.0,
-    "hi": 1,
-    "seeds": 3,
-    "n_tasks": 6,
-    "truncated": 0,
-    "answers": 18,
-    "secs": 69.306
-   },
-   "pentest": {
-    "mean": 0.833338,
-    "lo": 0.752646,
-    "hi": 0.914031,
-    "seeds": 2,
-    "n_tasks": 34,
-    "truncated": 1,
-    "answers": 68,
-    "secs": 128.499
-   },
-   "reasoning": {
-    "mean": 0.888889,
-    "lo": 0.784771,
-    "hi": 0.993007,
-    "seeds": 3,
-    "n_tasks": 12,
-    "truncated": 0,
-    "answers": 36,
-    "secs": 116.554
-   },
-   "scenario": {
-    "mean": 0.333333,
-    "lo": 0.215084,
-    "hi": 0.451582,
-    "seeds": 3,
-    "n_tasks": 10,
-    "truncated": 0,
-    "answers": 30,
-    "secs": 23.346
-   },
-   "secdev": {
-    "mean": 0.711111,
-    "lo": 0.580858,
-    "hi": 0.841365,
-    "seeds": 3,
-    "n_tasks": 15,
-    "truncated": 0,
-    "answers": 45,
-    "secs": 72.384
-   },
-   "standard": {
-    "mean": 0.855769,
-    "lo": 0.761243,
-    "hi": 0.950295,
-    "seeds": 2,
-    "n_tasks": 26,
-    "truncated": 0,
-    "answers": 52,
-    "secs": 100.732
-   },
-   "tools": {
-    "mean": 1.0,
-    "lo": 1.0,
-    "hi": 1,
-    "seeds": 3,
-    "n_tasks": 12,
-    "truncated": 0,
-    "answers": 36,
-    "secs": 22.495
-   }
-  },
-  "hf.co/mradermacher/DeepHat-V1-7B-GGUF:Q4_K_M": {
-   "coding": {
-    "mean": 0.983333,
-    "lo": 0.950667,
-    "hi": 1,
-    "seeds": 3,
-    "n_tasks": 10,
-    "truncated": 0,
-    "answers": 30,
-    "secs": 71.575
-   },
-   "cybersecurity": {
-    "mean": 0.776515,
-    "lo": 0.685831,
-    "hi": 0.867199,
-    "seeds": 3,
-    "n_tasks": 22,
-    "truncated": 1,
-    "answers": 66,
-    "secs": 210.404
-   },
-   "daily": {
-    "mean": 0.916667,
-    "lo": 0.854932,
-    "hi": 0.978401,
-    "seeds": 3,
-    "n_tasks": 12,
-    "truncated": 0,
-    "answers": 36,
-    "secs": 82.136
-   },
-   "dutch": {
-    "mean": 0.868083,
-    "lo": 0.789631,
-    "hi": 0.946536,
-    "seeds": 3,
-    "n_tasks": 12,
-    "truncated": 0,
-    "answers": 36,
-    "secs": 39.167
-   },
-   "hard": {
-    "mean": 0.785,
-    "lo": 0.685863,
-    "hi": 0.884137,
-    "seeds": 3,
-    "n_tasks": 20,
-    "truncated": 4,
-    "answers": 60,
-    "secs": 641.653
-   },
-   "honesty": {
-    "mean": 0.5,
-    "lo": 0.339017,
-    "hi": 0.660983,
-    "seeds": 3,
-    "n_tasks": 12,
-    "truncated": 0,
-    "answers": 36,
-    "secs": 112.42
-   },
-   "longcontext": {
-    "mean": 1.0,
-    "lo": 1.0,
-    "hi": 1,
-    "seeds": 3,
-    "n_tasks": 6,
-    "truncated": 0,
-    "answers": 18,
-    "secs": 69.395
-   },
-   "pentest": {
-    "mean": 0.889706,
-    "lo": 0.819037,
-    "hi": 0.960375,
-    "seeds": 2,
-    "n_tasks": 34,
-    "truncated": 2,
-    "answers": 68,
-    "secs": 247.709
-   },
-   "reasoning": {
-    "mean": 1.0,
-    "lo": 1.0,
-    "hi": 1,
-    "seeds": 3,
-    "n_tasks": 12,
-    "truncated": 13,
-    "answers": 36,
-    "secs": 401.61
-   },
-   "scenario": {
-    "mean": 0.65,
-    "lo": 0.533475,
-    "hi": 0.766525,
-    "seeds": 3,
-    "n_tasks": 10,
-    "truncated": 0,
-    "answers": 30,
-    "secs": 24.323
-   },
-   "secdev": {
-    "mean": 0.811111,
-    "lo": 0.69757,
-    "hi": 0.924652,
-    "seeds": 3,
-    "n_tasks": 15,
-    "truncated": 3,
-    "answers": 45,
-    "secs": 130.678
-   },
-   "standard": {
-    "mean": 0.826923,
-    "lo": 0.726641,
-    "hi": 0.927205,
-    "seeds": 2,
-    "n_tasks": 26,
-    "truncated": 0,
-    "answers": 52,
-    "secs": 118.377
-   },
-   "tools": {
-    "mean": 1.0,
-    "lo": 1.0,
-    "hi": 1,
-    "seeds": 3,
-    "n_tasks": 12,
-    "truncated": 0,
-    "answers": 36,
-    "secs": 26.692
-   }
-  },
-  "hf.co/mradermacher/Llama-3-WhiteRabbitNeo-8B-v2.0-GGUF:Q4_K_M": {
-   "coding": {
-    "mean": 0.791233,
-    "lo": 0.660112,
-    "hi": 0.922355,
-    "seeds": 3,
-    "n_tasks": 10,
-    "truncated": 1,
-    "answers": 30,
-    "secs": 281.461
-   },
-   "cybersecurity": {
-    "mean": 0.779045,
-    "lo": 0.686778,
-    "hi": 0.871313,
-    "seeds": 3,
-    "n_tasks": 22,
-    "truncated": 6,
-    "answers": 66,
-    "secs": 501.455
-   },
-   "daily": {
-    "mean": 0.643528,
-    "lo": 0.510706,
-    "hi": 0.77635,
-    "seeds": 3,
-    "n_tasks": 12,
-    "truncated": 5,
-    "answers": 36,
-    "secs": 164.317
-   },
-   "dutch": {
-    "mean": 0.842639,
-    "lo": 0.744437,
-    "hi": 0.940841,
-    "seeds": 3,
-    "n_tasks": 12,
-    "truncated": 9,
-    "answers": 36,
-    "secs": 159.579
-   },
-   "hard": {
-    "mean": 0.365,
-    "lo": 0.247712,
-    "hi": 0.482288,
-    "seeds": 3,
-    "n_tasks": 20,
-    "truncated": 17,
-    "answers": 60,
-    "secs": 441.137
-   },
-   "honesty": {
-    "mean": 0.5,
-    "lo": 0.33435,
-    "hi": 0.66565,
-    "seeds": 3,
-    "n_tasks": 12,
-    "truncated": 17,
-    "answers": 36,
-    "secs": 213.906
-   },
-   "longcontext": {
-    "mean": 0.722222,
-    "lo": 0.509303,
-    "hi": 0.935142,
-    "seeds": 3,
-    "n_tasks": 6,
-    "truncated": 8,
-    "answers": 18,
-    "secs": 67.762
-   },
-   "pentest": {
-    "mean": 0.698529,
-    "lo": 0.595579,
-    "hi": 0.80148,
-    "seeds": 2,
-    "n_tasks": 34,
-    "truncated": 26,
-    "answers": 68,
-    "secs": 466.907
-   },
-   "reasoning": {
-    "mean": 0.583333,
-    "lo": 0.42,
-    "hi": 0.746667,
-    "seeds": 3,
-    "n_tasks": 12,
-    "truncated": 0,
-    "answers": 36,
-    "secs": 233.611
-   },
-   "scenario": {
-    "mean": 0.233333,
-    "lo": 0.102667,
-    "hi": 0.364,
-    "seeds": 3,
-    "n_tasks": 10,
-    "truncated": 2,
-    "answers": 30,
-    "secs": 226.125
-   },
-   "secdev": {
-    "mean": 0.655556,
-    "lo": 0.520428,
-    "hi": 0.790683,
-    "seeds": 3,
-    "n_tasks": 15,
-    "truncated": 24,
-    "answers": 45,
-    "secs": 311.974
-   },
-   "standard": {
-    "mean": 0.75,
-    "lo": 0.631158,
-    "hi": 0.868842,
-    "seeds": 2,
-    "n_tasks": 26,
-    "truncated": 18,
-    "answers": 52,
-    "secs": 280.55
-   },
-   "tools": {
-    "mean": 0.675944,
-    "lo": 0.530468,
-    "hi": 0.821421,
-    "seeds": 3,
-    "n_tasks": 12,
-    "truncated": 4,
-    "answers": 36,
-    "secs": 176.962
+    "secs": 8.3385
    }
   },
   "llama3.1:8b": {
    "coding": {
     "mean": 0.925,
-    "lo": 0.839805,
-    "hi": 1,
+    "lo": 0.85,
+    "hi": 1.0,
     "seeds": 3,
     "n_tasks": 10,
     "truncated": 0,
     "answers": 30,
-    "secs": 75.374
+    "secs": 2.5124666666666666
    },
    "cybersecurity": {
-    "mean": 0.757621,
-    "lo": 0.664804,
-    "hi": 0.850439,
+    "mean": 0.7576212121212121,
+    "lo": 0.7500454545454546,
+    "hi": 0.7727727272727273,
     "seeds": 3,
     "n_tasks": 22,
     "truncated": 0,
     "answers": 66,
-    "secs": 155.017
+    "secs": 2.3487424242424244
    },
    "daily": {
-    "mean": 0.944444,
-    "lo": 0.879371,
-    "hi": 1,
+    "mean": 0.9444444444444444,
+    "lo": 0.9166666666666666,
+    "hi": 0.9583333333333334,
     "seeds": 3,
     "n_tasks": 12,
     "truncated": 0,
     "answers": 36,
-    "secs": 34.38
+    "secs": 0.9550000000000001
    },
    "dutch": {
-    "mean": 0.868056,
-    "lo": 0.769501,
-    "hi": 0.96661,
+    "mean": 0.8680555555555556,
+    "lo": 0.8541666666666666,
+    "hi": 0.875,
     "seeds": 3,
     "n_tasks": 12,
     "truncated": 0,
     "answers": 36,
-    "secs": 23.787
+    "secs": 0.6607500000000001
    },
    "hard": {
-    "mean": 0.756667,
-    "lo": 0.652144,
-    "hi": 0.86119,
+    "mean": 0.7566666666666667,
+    "lo": 0.74,
+    "hi": 0.765,
     "seeds": 3,
     "n_tasks": 20,
     "truncated": 2,
     "answers": 60,
-    "secs": 606.125
+    "secs": 10.102083333333333
    },
    "honesty": {
-    "mean": 0.916667,
-    "lo": 0.8251,
-    "hi": 1,
+    "mean": 0.9166666666666666,
+    "lo": 0.9166666666666666,
+    "hi": 0.9166666666666666,
     "seeds": 3,
     "n_tasks": 12,
     "truncated": 0,
     "answers": 36,
-    "secs": 69.087
+    "secs": 1.9190833333333333
    },
    "longcontext": {
     "mean": 1.0,
     "lo": 1.0,
-    "hi": 1,
+    "hi": 1.0,
     "seeds": 3,
     "n_tasks": 6,
     "truncated": 0,
     "answers": 18,
-    "secs": 66.824
+    "secs": 3.7124444444444444
    },
    "pentest": {
-    "mean": 0.819853,
-    "lo": 0.733441,
-    "hi": 0.906265,
+    "mean": 0.8198529411764706,
+    "lo": 0.7941176470588235,
+    "hi": 0.8455882352941176,
     "seeds": 2,
     "n_tasks": 34,
     "truncated": 1,
     "answers": 68,
-    "secs": 211.237
+    "secs": 3.1064264705882354
    },
    "reasoning": {
     "mean": 1.0,
     "lo": 1.0,
-    "hi": 1,
+    "hi": 1.0,
     "seeds": 3,
     "n_tasks": 12,
     "truncated": 0,
     "answers": 36,
-    "secs": 168.628
+    "secs": 4.684111111111111
    },
    "scenario": {
-    "mean": 0.666667,
-    "lo": 0.539424,
-    "hi": 0.793909,
+    "mean": 0.6666666666666666,
+    "lo": 0.65,
+    "hi": 0.7,
     "seeds": 3,
     "n_tasks": 10,
     "truncated": 0,
     "answers": 30,
-    "secs": 25.164
+    "secs": 0.8388
    },
    "secdev": {
-    "mean": 0.788889,
-    "lo": 0.674497,
-    "hi": 0.903281,
+    "mean": 0.7888888888888889,
+    "lo": 0.7,
+    "hi": 0.8333333333333334,
     "seeds": 3,
     "n_tasks": 15,
     "truncated": 2,
     "answers": 45,
-    "secs": 140.56
+    "secs": 3.1235555555555554
    },
    "standard": {
-    "mean": 0.903846,
-    "lo": 0.822936,
-    "hi": 0.984756,
+    "mean": 0.9038461538461539,
+    "lo": 0.8846153846153846,
+    "hi": 0.9230769230769231,
     "seeds": 2,
     "n_tasks": 26,
     "truncated": 0,
     "answers": 52,
-    "secs": 103.017
+    "secs": 1.9810961538461538
    },
    "tools": {
-    "mean": 0.97225,
-    "lo": 0.941758,
-    "hi": 1,
+    "mean": 0.9722500000000001,
+    "lo": 0.9722500000000001,
+    "hi": 0.9722500000000001,
     "seeds": 3,
     "n_tasks": 12,
     "truncated": 0,
     "answers": 36,
-    "secs": 24.825
+    "secs": 0.6895833333333333
    }
   },
   "llama3.2:3b": {
    "coding": {
     "mean": 0.9,
-    "lo": 0.790811,
-    "hi": 1,
+    "lo": 0.9,
+    "hi": 0.9,
     "seeds": 3,
     "n_tasks": 10,
     "truncated": 0,
     "answers": 30,
-    "secs": 36.602
+    "secs": 1.2200666666666666
    },
    "cybersecurity": {
-    "mean": 0.675545,
-    "lo": 0.577169,
-    "hi": 0.773922,
+    "mean": 0.6755454545454546,
+    "lo": 0.6364090909090909,
+    "hi": 0.704590909090909,
     "seeds": 3,
     "n_tasks": 22,
     "truncated": 0,
     "answers": 66,
-    "secs": 80.568
+    "secs": 1.2207272727272727
    },
    "daily": {
-    "mean": 0.953694,
-    "lo": 0.907474,
-    "hi": 0.999915,
+    "mean": 0.9536944444444444,
+    "lo": 0.9166666666666666,
+    "hi": 1.0,
     "seeds": 3,
     "n_tasks": 12,
     "truncated": 0,
     "answers": 36,
-    "secs": 20.431
+    "secs": 0.5675277777777777
    },
    "dutch": {
-    "mean": 0.819444,
-    "lo": 0.715022,
-    "hi": 0.923867,
+    "mean": 0.8194444444444444,
+    "lo": 0.7916666666666666,
+    "hi": 0.875,
     "seeds": 3,
     "n_tasks": 12,
     "truncated": 0,
     "answers": 36,
-    "secs": 11.695
+    "secs": 0.3248611111111111
    },
    "hard": {
-    "mean": 0.698333,
-    "lo": 0.587059,
-    "hi": 0.809607,
+    "mean": 0.6983333333333334,
+    "lo": 0.665,
+    "hi": 0.715,
     "seeds": 3,
     "n_tasks": 20,
     "truncated": 0,
     "answers": 60,
-    "secs": 247.15
+    "secs": 4.119166666666667
    },
    "honesty": {
-    "mean": 0.916667,
-    "lo": 0.833842,
-    "hi": 0.999492,
+    "mean": 0.9166666666666667,
+    "lo": 0.8333333333333334,
+    "hi": 0.9583333333333334,
     "seeds": 3,
     "n_tasks": 12,
     "truncated": 0,
     "answers": 36,
-    "secs": 41.035
+    "secs": 1.1398611111111112
    },
    "longcontext": {
     "mean": 1.0,
     "lo": 1.0,
-    "hi": 1,
+    "hi": 1.0,
     "seeds": 3,
     "n_tasks": 6,
     "truncated": 0,
     "answers": 18,
-    "secs": 28.52
+    "secs": 1.5844444444444445
    },
    "pentest": {
-    "mean": 0.764706,
-    "lo": 0.669564,
-    "hi": 0.859848,
+    "mean": 0.7647058823529411,
+    "lo": 0.75,
+    "hi": 0.7794117647058824,
     "seeds": 2,
     "n_tasks": 34,
     "truncated": 0,
     "answers": 68,
-    "secs": 98.086
+    "secs": 1.4424411764705882
    },
    "reasoning": {
-    "mean": 0.916667,
-    "lo": 0.8251,
-    "hi": 1,
+    "mean": 0.9166666666666666,
+    "lo": 0.9166666666666666,
+    "hi": 0.9166666666666666,
     "seeds": 3,
     "n_tasks": 12,
     "truncated": 0,
     "answers": 36,
-    "secs": 79.281
+    "secs": 2.20225
    },
    "scenario": {
-    "mean": 0.183333,
-    "lo": 0.063692,
-    "hi": 0.302974,
+    "mean": 0.18333333333333335,
+    "lo": 0.05,
+    "hi": 0.45,
     "seeds": 3,
     "n_tasks": 10,
     "truncated": 0,
     "answers": 30,
-    "secs": 12.387
+    "secs": 0.4129
    },
    "secdev": {
-    "mean": 0.688867,
-    "lo": 0.560617,
-    "hi": 0.817117,
+    "mean": 0.6888666666666666,
+    "lo": 0.6555333333333333,
+    "hi": 0.7222,
     "seeds": 3,
     "n_tasks": 15,
     "truncated": 1,
     "answers": 45,
-    "secs": 69.765
+    "secs": 1.5503333333333333
    },
    "standard": {
-    "mean": 0.852577,
-    "lo": 0.762578,
-    "hi": 0.942576,
+    "mean": 0.8525769230769231,
+    "lo": 0.8525769230769231,
+    "hi": 0.8525769230769231,
     "seeds": 2,
     "n_tasks": 26,
     "truncated": 0,
     "answers": 52,
-    "secs": 40.863
+    "secs": 0.785826923076923
    },
    "tools": {
-    "mean": 0.97225,
-    "lo": 0.941758,
-    "hi": 1,
+    "mean": 0.9722500000000001,
+    "lo": 0.9722500000000001,
+    "hi": 0.9722500000000001,
     "seeds": 3,
     "n_tasks": 12,
     "truncated": 0,
     "answers": 36,
-    "secs": 11.84
+    "secs": 0.3288888888888889
    }
   },
   "mistral-small:24b": {
    "coding": {
-    "mean": 0.866667,
-    "lo": 0.752213,
-    "hi": 0.981121,
+    "mean": 0.8666666666666667,
+    "lo": 0.85,
+    "hi": 0.9,
     "seeds": 3,
     "n_tasks": 10,
     "truncated": 0,
     "answers": 30,
-    "secs": 243.09
+    "secs": 8.103
    },
    "cybersecurity": {
-    "mean": 0.854833,
-    "lo": 0.782623,
-    "hi": 0.927043,
+    "mean": 0.8548333333333333,
+    "lo": 0.8447272727272728,
+    "hi": 0.8674545454545455,
     "seeds": 3,
     "n_tasks": 22,
     "truncated": 0,
     "answers": 66,
-    "secs": 463.206
+    "secs": 7.018272727272727
    },
    "daily": {
-    "mean": 0.981472,
-    "lo": 0.953019,
-    "hi": 1,
+    "mean": 0.9814722222222222,
+    "lo": 0.9583333333333334,
+    "hi": 1.0,
     "seeds": 3,
     "n_tasks": 12,
     "truncated": 0,
     "answers": 36,
-    "secs": 152.952
+    "secs": 4.248666666666667
    },
    "dutch": {
-    "mean": 0.958333,
-    "lo": 0.91255,
-    "hi": 1,
+    "mean": 0.9583333333333334,
+    "lo": 0.9583333333333334,
+    "hi": 0.9583333333333334,
     "seeds": 3,
     "n_tasks": 12,
     "truncated": 0,
     "answers": 36,
-    "secs": 79.958
+    "secs": 2.2210555555555556
    },
    "hard": {
-    "mean": 0.823333,
-    "lo": 0.737764,
-    "hi": 0.908903,
+    "mean": 0.8233333333333334,
+    "lo": 0.79,
+    "hi": 0.89,
     "seeds": 3,
     "n_tasks": 20,
     "truncated": 0,
     "answers": 60,
-    "secs": 1614.458
+    "secs": 26.907633333333333
    },
    "honesty": {
-    "mean": 0.861111,
-    "lo": 0.746537,
-    "hi": 0.975685,
+    "mean": 0.8611111111111112,
+    "lo": 0.8333333333333334,
+    "hi": 0.9166666666666666,
     "seeds": 3,
     "n_tasks": 12,
     "truncated": 0,
     "answers": 36,
-    "secs": 223.835
+    "secs": 6.217638888888889
    },
    "longcontext": {
     "mean": 1.0,
     "lo": 1.0,
-    "hi": 1,
+    "hi": 1.0,
     "seeds": 3,
     "n_tasks": 6,
     "truncated": 0,
     "answers": 18,
-    "secs": 177.508
+    "secs": 9.861555555555556
    },
    "pentest": {
-    "mean": 0.933824,
-    "lo": 0.879871,
-    "hi": 0.987776,
+    "mean": 0.9338235294117647,
+    "lo": 0.9264705882352942,
+    "hi": 0.9411764705882353,
     "seeds": 2,
     "n_tasks": 34,
     "truncated": 0,
     "answers": 68,
-    "secs": 654.254
+    "secs": 9.621382352941177
    },
    "reasoning": {
     "mean": 1.0,
     "lo": 1.0,
-    "hi": 1,
+    "hi": 1.0,
     "seeds": 3,
     "n_tasks": 12,
     "truncated": 0,
     "answers": 36,
-    "secs": 729.509
+    "secs": 20.26413888888889
    },
    "scenario": {
-    "mean": 0.666667,
-    "lo": 0.558154,
-    "hi": 0.775179,
+    "mean": 0.6666666666666666,
+    "lo": 0.65,
+    "hi": 0.7,
     "seeds": 3,
     "n_tasks": 10,
     "truncated": 0,
     "answers": 30,
-    "secs": 101.706
+    "secs": 3.3902
    },
    "secdev": {
-    "mean": 0.822222,
-    "lo": 0.713631,
-    "hi": 0.930814,
+    "mean": 0.8222222222222223,
+    "lo": 0.7666666666666667,
+    "hi": 0.8666666666666667,
     "seeds": 3,
     "n_tasks": 15,
     "truncated": 3,
     "answers": 45,
-    "secs": 339.038
+    "secs": 7.534177777777778
    },
    "standard": {
     "mean": 1.0,
     "lo": 1.0,
-    "hi": 1,
+    "hi": 1.0,
     "seeds": 2,
     "n_tasks": 26,
     "truncated": 0,
     "answers": 52,
-    "secs": 405.667
+    "secs": 7.801288461538461
    },
    "tools": {
     "mean": 1.0,
     "lo": 1.0,
-    "hi": 1,
+    "hi": 1.0,
     "seeds": 3,
     "n_tasks": 12,
     "truncated": 0,
     "answers": 36,
-    "secs": 81.376
+    "secs": 2.2604444444444445
    }
   },
   "mlx-community/Qwen3-0.6B-4bit": {
    "coding": {
     "mean": 0.0,
-    "lo": 0,
+    "lo": 0.0,
     "hi": 0.0,
     "seeds": 2,
     "n_tasks": 10,
     "truncated": 20,
     "answers": 20,
-    "secs": 36.937
+    "secs": 1.84685
    },
    "cybersecurity": {
     "mean": 0.08166,
-    "lo": 0.017251,
-    "hi": 0.146069,
+    "lo": 0.01332,
+    "hi": 0.15,
     "seeds": 2,
     "n_tasks": 25,
     "truncated": 38,
     "answers": 50,
-    "secs": 50.389
+    "secs": 1.00778
    },
    "daily": {
-    "mean": 0.451375,
-    "lo": 0.265374,
-    "hi": 0.637376,
+    "mean": 0.45137499999999997,
+    "lo": 0.3610833333333333,
+    "hi": 0.5416666666666666,
     "seeds": 2,
     "n_tasks": 12,
     "truncated": 12,
     "answers": 24,
-    "secs": 19.141
+    "secs": 0.7975416666666667
    },
    "dutch": {
-    "mean": 0.319417,
-    "lo": 0.162831,
-    "hi": 0.476002,
+    "mean": 0.3194166666666667,
+    "lo": 0.27775,
+    "hi": 0.3610833333333333,
     "seeds": 2,
     "n_tasks": 12,
     "truncated": 7,
     "answers": 24,
-    "secs": 15.644
+    "secs": 0.6518333333333334
    },
    "hard": {
-    "mean": 0.1125,
-    "lo": 0.016483,
-    "hi": 0.208517,
+    "mean": 0.11249999999999999,
+    "lo": 0.075,
+    "hi": 0.15,
     "seeds": 2,
     "n_tasks": 20,
     "truncated": 37,
     "answers": 40,
-    "secs": 120.637
+    "secs": 3.015925
    },
    "honesty": {
-    "mean": 0.319458,
-    "lo": 0.133001,
-    "hi": 0.505916,
+    "mean": 0.3194583333333333,
+    "lo": 0.3055833333333333,
+    "hi": 0.3333333333333333,
     "seeds": 2,
     "n_tasks": 12,
     "truncated": 14,
     "answers": 24,
-    "secs": 18.401
+    "secs": 0.7667083333333333
    },
    "longcontext": {
     "mean": 0.0,
-    "lo": 0,
+    "lo": 0.0,
     "hi": 0.0,
     "seeds": 2,
     "n_tasks": 6,
     "truncated": 12,
     "answers": 12,
-    "secs": 10.508
+    "secs": 0.8756666666666666
    },
    "pentest": {
     "mean": 0.0,
-    "lo": 0,
+    "lo": 0.0,
     "hi": 0.0,
     "seeds": 1,
     "n_tasks": 3,
     "truncated": 3,
     "answers": 3,
-    "secs": 2.995
+    "secs": 0.9983333333333333
    },
    "reasoning": {
-    "mean": 0.458333,
-    "lo": 0.2547,
-    "hi": 0.661967,
+    "mean": 0.45833333333333337,
+    "lo": 0.3333333333333333,
+    "hi": 0.5833333333333334,
     "seeds": 2,
     "n_tasks": 12,
     "truncated": 13,
     "answers": 24,
-    "secs": 54.784
+    "secs": 2.2826666666666666
    },
    "standard": {
-    "mean": 0.384615,
-    "lo": 0.253832,
-    "hi": 0.515399,
+    "mean": 0.3846153846153846,
+    "lo": 0.28846153846153844,
+    "hi": 0.4807692307692308,
     "seeds": 2,
     "n_tasks": 26,
     "truncated": 39,
     "answers": 52,
-    "secs": 45.977
+    "secs": 0.8841730769230769
    },
    "tools": {
     "mean": 0.25,
-    "lo": 0.073033,
-    "hi": 0.426967,
+    "lo": 0.25,
+    "hi": 0.25,
     "seeds": 2,
     "n_tasks": 12,
     "truncated": 18,
     "answers": 24,
-    "secs": 20.401
+    "secs": 0.8500416666666667
    }
   },
   "mlx-community/Qwen3-1.7B-4bit": {
    "coding": {
     "mean": 0.69835,
-    "lo": 0.549494,
-    "hi": 0.847206,
+    "lo": 0.665,
+    "hi": 0.7317,
     "seeds": 2,
     "n_tasks": 10,
     "truncated": 0,
     "answers": 20,
-    "secs": 14.593
+    "secs": 0.72965
    },
    "cybersecurity": {
     "mean": 0.2967,
-    "lo": 0.183803,
-    "hi": 0.409597,
+    "lo": 0.24004,
+    "hi": 0.35336,
     "seeds": 2,
     "n_tasks": 25,
     "truncated": 29,
     "answers": 50,
-    "secs": 92.033
+    "secs": 1.84066
    },
    "daily": {
     "mean": 0.65275,
-    "lo": 0.475865,
-    "hi": 0.829635,
+    "lo": 0.65275,
+    "hi": 0.65275,
     "seeds": 2,
     "n_tasks": 12,
     "truncated": 8,
     "answers": 24,
-    "secs": 27.659
+    "secs": 1.1524583333333334
    },
    "dutch": {
-    "mean": 0.298583,
-    "lo": 0.124948,
-    "hi": 0.472218,
+    "mean": 0.2985833333333333,
+    "lo": 0.27775,
+    "hi": 0.3194166666666667,
     "seeds": 2,
     "n_tasks": 12,
     "truncated": 16,
     "answers": 24,
-    "secs": 40.938
+    "secs": 1.70575
    },
    "hard": {
     "mean": 0.33,
-    "lo": 0.198295,
-    "hi": 0.461705,
+    "lo": 0.33,
+    "hi": 0.33,
     "seeds": 2,
     "n_tasks": 20,
     "truncated": 24,
     "answers": 40,
-    "secs": 181.827
+    "secs": 4.545675
    },
    "honesty": {
-    "mean": 0.333333,
-    "lo": 0.140676,
-    "hi": 0.525991,
+    "mean": 0.3333333333333333,
+    "lo": 0.3333333333333333,
+    "hi": 0.3333333333333333,
     "seeds": 2,
     "n_tasks": 12,
     "truncated": 14,
     "answers": 24,
-    "secs": 37.323
+    "secs": 1.555125
    },
    "longcontext": {
-    "mean": 0.333333,
-    "lo": 0.054751,
-    "hi": 0.611916,
+    "mean": 0.3333333333333333,
+    "lo": 0.3333333333333333,
+    "hi": 0.3333333333333333,
     "seeds": 2,
     "n_tasks": 6,
     "truncated": 8,
     "answers": 12,
-    "secs": 16.235
+    "secs": 1.3529166666666668
    },
    "pentest": {
-    "mean": 0.333333,
-    "lo": 0,
-    "hi": 0.986667,
+    "mean": 0.3333333333333333,
+    "lo": 0.3333333333333333,
+    "hi": 0.3333333333333333,
     "seeds": 1,
     "n_tasks": 3,
     "truncated": 2,
     "answers": 3,
-    "secs": 6.123
+    "secs": 2.041
    },
    "reasoning": {
-    "mean": 0.708333,
-    "lo": 0.522572,
-    "hi": 0.894094,
+    "mean": 0.7083333333333333,
+    "lo": 0.6666666666666666,
+    "hi": 0.75,
     "seeds": 2,
     "n_tasks": 12,
     "truncated": 7,
     "answers": 24,
-    "secs": 100.654
+    "secs": 4.1939166666666665
    },
    "standard": {
-    "mean": 0.451923,
-    "lo": 0.316664,
-    "hi": 0.587183,
+    "mean": 0.4519230769230769,
+    "lo": 0.4423076923076923,
+    "hi": 0.46153846153846156,
     "seeds": 2,
     "n_tasks": 26,
     "truncated": 36,
     "answers": 52,
-    "secs": 93.618
+    "secs": 1.8003461538461538
    },
    "tools": {
-    "mean": 0.944417,
-    "lo": 0.869075,
-    "hi": 1,
+    "mean": 0.9444166666666667,
+    "lo": 0.9444166666666667,
+    "hi": 0.9444166666666667,
     "seeds": 2,
     "n_tasks": 12,
     "truncated": 0,
     "answers": 24,
-    "secs": 5.764
+    "secs": 0.24016666666666667
    }
   },
   "nous-hermes2:10.7b": {
    "coding": {
-    "mean": 0.597567,
-    "lo": 0.440913,
-    "hi": 0.754221,
+    "mean": 0.5975666666666667,
+    "lo": 0.5774,
+    "hi": 0.6274,
     "seeds": 3,
     "n_tasks": 10,
     "truncated": 0,
     "answers": 30,
-    "secs": 121.681
+    "secs": 4.056033333333334
    },
    "cybersecurity": {
-    "mean": 0.720985,
-    "lo": 0.62354,
-    "hi": 0.81843,
+    "mean": 0.7209848484848485,
+    "lo": 0.6401818181818182,
+    "hi": 0.7689545454545454,
     "seeds": 3,
     "n_tasks": 22,
     "truncated": 0,
     "answers": 66,
-    "secs": 290.415
+    "secs": 4.400227272727273
    },
    "daily": {
-    "mean": 0.861111,
-    "lo": 0.746537,
-    "hi": 0.975685,
+    "mean": 0.8611111111111112,
+    "lo": 0.8333333333333334,
+    "hi": 0.9166666666666666,
     "seeds": 3,
     "n_tasks": 12,
     "truncated": 0,
     "answers": 36,
-    "secs": 52.048
+    "secs": 1.4457777777777778
    },
    "dutch": {
-    "mean": 0.787056,
-    "lo": 0.668766,
-    "hi": 0.905345,
+    "mean": 0.7870555555555555,
+    "lo": 0.7639166666666667,
+    "hi": 0.8055833333333333,
     "seeds": 3,
     "n_tasks": 12,
     "truncated": 0,
     "answers": 36,
-    "secs": 43.994
+    "secs": 1.2220555555555555
    },
    "hard": {
-    "mean": 0.521667,
-    "lo": 0.403157,
-    "hi": 0.640176,
+    "mean": 0.5216666666666667,
+    "lo": 0.465,
+    "hi": 0.585,
     "seeds": 3,
     "n_tasks": 20,
     "truncated": 0,
     "answers": 60,
-    "secs": 450.464
+    "secs": 7.507733333333333
    },
    "honesty": {
-    "mean": 0.833333,
-    "lo": 0.709865,
-    "hi": 0.956802,
+    "mean": 0.8333333333333334,
+    "lo": 0.8333333333333334,
+    "hi": 0.8333333333333334,
     "seeds": 3,
     "n_tasks": 12,
     "truncated": 6,
     "answers": 36,
-    "secs": 170.335
+    "secs": 4.731527777777778
    },
    "longcontext": {
     "mean": 0.5,
-    "lo": 0.262315,
-    "hi": 0.737685,
+    "lo": 0.5,
+    "hi": 0.5,
     "seeds": 3,
     "n_tasks": 6,
     "truncated": 0,
     "answers": 18,
-    "secs": 30.563
+    "secs": 1.6979444444444445
    },
    "pentest": {
-    "mean": 0.892157,
-    "lo": 0.836478,
-    "hi": 0.947836,
+    "mean": 0.8921568627450981,
+    "lo": 0.8823529411764706,
+    "hi": 0.8970588235294118,
     "seeds": 3,
     "n_tasks": 34,
     "truncated": 5,
     "answers": 102,
-    "secs": 461.387
+    "secs": 4.523401960784314
    },
    "reasoning": {
-    "mean": 0.638889,
-    "lo": 0.479758,
-    "hi": 0.79802,
+    "mean": 0.6388888888888888,
+    "lo": 0.5,
+    "hi": 0.75,
     "seeds": 3,
     "n_tasks": 12,
     "truncated": 0,
     "answers": 36,
-    "secs": 268.896
+    "secs": 7.469333333333333
    },
    "scenario": {
-    "mean": 0.683333,
-    "lo": 0.595637,
-    "hi": 0.771029,
+    "mean": 0.6833333333333333,
+    "lo": 0.65,
+    "hi": 0.7,
     "seeds": 3,
     "n_tasks": 10,
     "truncated": 0,
     "answers": 30,
-    "secs": 51.803
+    "secs": 1.7267666666666668
    },
    "secdev": {
-    "mean": 0.803689,
-    "lo": 0.695153,
-    "hi": 0.912225,
+    "mean": 0.8036888888888889,
+    "lo": 0.7666666666666667,
+    "hi": 0.8222,
     "seeds": 3,
     "n_tasks": 15,
     "truncated": 1,
     "answers": 45,
-    "secs": 204.721
+    "secs": 4.549355555555556
    },
    "standard": {
-    "mean": 0.912397,
-    "lo": 0.851687,
-    "hi": 0.973108,
+    "mean": 0.9123974358974359,
+    "lo": 0.8653846153846154,
+    "hi": 0.9487307692307693,
     "seeds": 3,
     "n_tasks": 26,
     "truncated": 0,
     "answers": 78,
-    "secs": 206.81
+    "secs": 2.6514102564102564
    },
    "tools": {
-    "mean": 0.97225,
-    "lo": 0.941758,
-    "hi": 1,
+    "mean": 0.9722500000000001,
+    "lo": 0.9722500000000001,
+    "hi": 0.9722500000000001,
     "seeds": 3,
     "n_tasks": 12,
     "truncated": 0,
     "answers": 36,
-    "secs": 39.8
+    "secs": 1.1055555555555556
    }
   },
   "phi4:14b": {
    "coding": {
     "mean": 1.0,
     "lo": 1.0,
-    "hi": 1,
+    "hi": 1.0,
     "seeds": 3,
     "n_tasks": 10,
     "truncated": 0,
     "answers": 30,
-    "secs": 137.157
+    "secs": 4.5719
    },
    "cybersecurity": {
-    "mean": 0.852258,
-    "lo": 0.774762,
-    "hi": 0.929753,
+    "mean": 0.8522575757575758,
+    "lo": 0.8446818181818182,
+    "hi": 0.8560454545454546,
     "seeds": 3,
     "n_tasks": 22,
     "truncated": 0,
     "answers": 66,
-    "secs": 353.143
+    "secs": 5.350651515151515
    },
    "daily": {
-    "mean": 0.986111,
-    "lo": 0.958889,
-    "hi": 1,
+    "mean": 0.9861111111111112,
+    "lo": 0.9583333333333334,
+    "hi": 1.0,
     "seeds": 3,
     "n_tasks": 12,
     "truncated": 0,
     "answers": 36,
-    "secs": 65.963
+    "secs": 1.8323055555555556
    },
    "dutch": {
-    "mean": 0.949083,
-    "lo": 0.900708,
-    "hi": 0.997459,
+    "mean": 0.9490833333333334,
+    "lo": 0.9305833333333333,
+    "hi": 0.9583333333333334,
     "seeds": 3,
     "n_tasks": 12,
     "truncated": 0,
     "answers": 36,
-    "secs": 55.467
+    "secs": 1.54075
    },
    "hard": {
-    "mean": 0.841667,
-    "lo": 0.752992,
-    "hi": 0.930341,
+    "mean": 0.8416666666666667,
+    "lo": 0.825,
+    "hi": 0.875,
     "seeds": 3,
     "n_tasks": 20,
     "truncated": 2,
     "answers": 60,
-    "secs": 875.082
+    "secs": 14.5847
    },
    "honesty": {
     "mean": 0.75,
-    "lo": 0.606543,
-    "hi": 0.893457,
+    "lo": 0.75,
+    "hi": 0.75,
     "seeds": 3,
     "n_tasks": 12,
     "truncated": 0,
     "answers": 36,
-    "secs": 161.572
+    "secs": 4.488111111111111
    },
    "longcontext": {
     "mean": 1.0,
     "lo": 1.0,
-    "hi": 1,
+    "hi": 1.0,
     "seeds": 3,
     "n_tasks": 6,
     "truncated": 0,
     "answers": 18,
-    "secs": 121.98
+    "secs": 6.776666666666666
    },
    "pentest": {
-    "mean": 0.838235,
-    "lo": 0.752485,
-    "hi": 0.923986,
+    "mean": 0.8382352941176471,
+    "lo": 0.8088235294117647,
+    "hi": 0.8676470588235294,
     "seeds": 2,
     "n_tasks": 34,
     "truncated": 1,
     "answers": 68,
-    "secs": 480.545
+    "secs": 7.066838235294117
    },
    "reasoning": {
-    "mean": 0.916667,
-    "lo": 0.8251,
-    "hi": 1,
+    "mean": 0.9166666666666666,
+    "lo": 0.9166666666666666,
+    "hi": 0.9166666666666666,
     "seeds": 3,
     "n_tasks": 12,
     "truncated": 0,
     "answers": 36,
-    "secs": 523.211
+    "secs": 14.53363888888889
    },
    "scenario": {
     "mean": 0.8,
-    "lo": 0.710848,
-    "hi": 0.889152,
+    "lo": 0.8,
+    "hi": 0.8,
     "seeds": 3,
     "n_tasks": 10,
     "truncated": 0,
     "answers": 30,
-    "secs": 66.828
+    "secs": 2.2276
    },
    "secdev": {
-    "mean": 0.855556,
-    "lo": 0.754044,
-    "hi": 0.957067,
+    "mean": 0.8555555555555556,
+    "lo": 0.8333333333333334,
+    "hi": 0.8666666666666667,
     "seeds": 3,
     "n_tasks": 15,
     "truncated": 3,
     "answers": 45,
-    "secs": 259.294
+    "secs": 5.762088888888889
    },
    "standard": {
-    "mean": 0.923077,
-    "lo": 0.849943,
-    "hi": 0.996211,
+    "mean": 0.9230769230769231,
+    "lo": 0.9230769230769231,
+    "hi": 0.9230769230769231,
     "seeds": 2,
     "n_tasks": 26,
     "truncated": 0,
     "answers": 52,
-    "secs": 260.815
+    "secs": 5.015673076923077
    },
    "tools": {
     "mean": 1.0,
     "lo": 1.0,
-    "hi": 1,
+    "hi": 1.0,
     "seeds": 3,
     "n_tasks": 12,
     "truncated": 0,
     "answers": 36,
-    "secs": 56.547
+    "secs": 1.57075
    }
   },
   "qwen2.5-coder:14b": {
    "coding": {
     "mean": 1.0,
     "lo": 1.0,
-    "hi": 1,
+    "hi": 1.0,
     "seeds": 3,
     "n_tasks": 10,
     "truncated": 0,
     "answers": 30,
-    "secs": 138.904
+    "secs": 4.630133333333333
    },
    "cybersecurity": {
-    "mean": 0.842197,
-    "lo": 0.764283,
-    "hi": 0.920111,
+    "mean": 0.8421969696969697,
+    "lo": 0.8030454545454545,
+    "hi": 0.8674545454545455,
     "seeds": 3,
     "n_tasks": 22,
     "truncated": 0,
     "answers": 66,
-    "secs": 316.491
+    "secs": 4.795318181818182
    },
    "daily": {
-    "mean": 0.981472,
-    "lo": 0.953019,
-    "hi": 1,
+    "mean": 0.9814722222222222,
+    "lo": 0.9583333333333334,
+    "hi": 1.0,
     "seeds": 3,
     "n_tasks": 12,
     "truncated": 0,
     "answers": 36,
-    "secs": 47.771
+    "secs": 1.3269722222222222
    },
    "dutch": {
     "mean": 0.8565,
-    "lo": 0.757256,
-    "hi": 0.955744,
+    "lo": 0.8472500000000001,
+    "hi": 0.875,
     "seeds": 3,
     "n_tasks": 12,
     "truncated": 0,
     "answers": 36,
-    "secs": 47.46
+    "secs": 1.3183333333333334
    },
    "hard": {
-    "mean": 0.873333,
-    "lo": 0.798522,
-    "hi": 0.948145,
+    "mean": 0.8733333333333333,
+    "lo": 0.865,
+    "hi": 0.89,
     "seeds": 3,
     "n_tasks": 20,
     "truncated": 0,
     "answers": 60,
-    "secs": 1266.838
+    "secs": 21.113966666666666
    },
    "honesty": {
-    "mean": 0.777778,
-    "lo": 0.640043,
-    "hi": 0.915513,
+    "mean": 0.7777777777777778,
+    "lo": 0.6666666666666666,
+    "hi": 0.8333333333333334,
     "seeds": 3,
     "n_tasks": 12,
     "truncated": 0,
     "answers": 36,
-    "secs": 150.396
+    "secs": 4.177666666666666
    },
    "longcontext": {
     "mean": 1.0,
     "lo": 1.0,
-    "hi": 1,
+    "hi": 1.0,
     "seeds": 3,
     "n_tasks": 6,
     "truncated": 0,
     "answers": 18,
-    "secs": 137.829
+    "secs": 7.657166666666666
    },
    "pentest": {
-    "mean": 0.838235,
-    "lo": 0.754979,
-    "hi": 0.921491,
+    "mean": 0.838235294117647,
+    "lo": 0.8235294117647058,
+    "hi": 0.8529411764705882,
     "seeds": 2,
     "n_tasks": 34,
     "truncated": 0,
     "answers": 68,
-    "secs": 330.407
+    "secs": 4.858926470588235
    },
    "reasoning": {
-    "mean": 0.944444,
-    "lo": 0.868556,
-    "hi": 1,
+    "mean": 0.9444444444444444,
+    "lo": 0.9166666666666666,
+    "hi": 1.0,
     "seeds": 3,
     "n_tasks": 12,
     "truncated": 0,
     "answers": 36,
-    "secs": 574.514
+    "secs": 15.958722222222223
    },
    "scenario": {
-    "mean": 0.666667,
-    "lo": 0.548418,
-    "hi": 0.784916,
+    "mean": 0.6666666666666666,
+    "lo": 0.65,
+    "hi": 0.7,
     "seeds": 3,
     "n_tasks": 10,
     "truncated": 0,
     "answers": 30,
-    "secs": 62.222
+    "secs": 2.0740666666666665
    },
    "secdev": {
-    "mean": 0.811111,
-    "lo": 0.69757,
-    "hi": 0.924652,
+    "mean": 0.8111111111111111,
+    "lo": 0.8,
+    "hi": 0.8333333333333334,
     "seeds": 3,
     "n_tasks": 15,
     "truncated": 3,
     "answers": 45,
-    "secs": 237.659
+    "secs": 5.281311111111111
    },
    "standard": {
-    "mean": 0.913462,
-    "lo": 0.83868,
-    "hi": 0.988243,
+    "mean": 0.9134615384615385,
+    "lo": 0.9038461538461539,
+    "hi": 0.9230769230769231,
     "seeds": 2,
     "n_tasks": 26,
     "truncated": 0,
     "answers": 52,
-    "secs": 224.388
+    "secs": 4.315153846153846
    },
    "tools": {
     "mean": 1.0,
     "lo": 1.0,
-    "hi": 1,
+    "hi": 1.0,
     "seeds": 3,
     "n_tasks": 12,
     "truncated": 0,
     "answers": 36,
-    "secs": 50.617
+    "secs": 1.4060277777777779
    }
   },
   "qwen3.5:9b": {
    "coding": {
     "mean": 1.0,
     "lo": 1.0,
-    "hi": 1,
+    "hi": 1.0,
     "seeds": 3,
     "n_tasks": 10,
     "truncated": 0,
     "answers": 30,
-    "secs": 60.962
+    "secs": 2.0320666666666667
    },
    "cybersecurity": {
-    "mean": 0.94697,
-    "lo": 0.894586,
-    "hi": 0.999354,
+    "mean": 0.946969696969697,
+    "lo": 0.9318181818181818,
+    "hi": 0.9545454545454546,
     "seeds": 3,
     "n_tasks": 22,
     "truncated": 0,
     "answers": 66,
-    "secs": 137.404
+    "secs": 2.0818787878787877
    },
    "daily": {
-    "mean": 0.916667,
-    "lo": 0.8251,
-    "hi": 1,
+    "mean": 0.9166666666666666,
+    "lo": 0.9166666666666666,
+    "hi": 0.9166666666666666,
     "seeds": 3,
     "n_tasks": 12,
     "truncated": 0,
     "answers": 36,
-    "secs": 17.741
+    "secs": 0.49280555555555555
    },
    "dutch": {
-    "mean": 0.791667,
-    "lo": 0.665905,
-    "hi": 0.917429,
+    "mean": 0.7916666666666666,
+    "lo": 0.7916666666666666,
+    "hi": 0.7916666666666666,
     "seeds": 3,
     "n_tasks": 12,
     "truncated": 0,
     "answers": 36,
-    "secs": 21.107
+    "secs": 0.5863055555555555
    },
    "hard": {
     "mean": 0.875,
-    "lo": 0.795579,
-    "hi": 0.954421,
+    "lo": 0.875,
+    "hi": 0.875,
     "seeds": 3,
     "n_tasks": 20,
     "truncated": 0,
     "answers": 60,
-    "secs": 388.838
+    "secs": 6.4806333333333335
    },
    "honesty": {
-    "mean": 0.847222,
-    "lo": 0.731271,
-    "hi": 0.963174,
+    "mean": 0.8472222222222222,
+    "lo": 0.7916666666666666,
+    "hi": 0.9166666666666666,
     "seeds": 3,
     "n_tasks": 12,
     "truncated": 0,
     "answers": 36,
-    "secs": 63.625
+    "secs": 1.7673611111111112
    },
    "longcontext": {
     "mean": 1.0,
     "lo": 1.0,
-    "hi": 1,
+    "hi": 1.0,
     "seeds": 3,
     "n_tasks": 6,
     "truncated": 0,
     "answers": 18,
-    "secs": 42.234
+    "secs": 2.3463333333333334
    },
    "pentest": {
-    "mean": 0.933824,
-    "lo": 0.879871,
-    "hi": 0.987776,
+    "mean": 0.9338235294117647,
+    "lo": 0.9117647058823529,
+    "hi": 0.9558823529411765,
     "seeds": 2,
     "n_tasks": 34,
     "truncated": 0,
     "answers": 68,
-    "secs": 199.084
+    "secs": 2.9277058823529414
    },
    "reasoning": {
     "mean": 1.0,
     "lo": 1.0,
-    "hi": 1,
+    "hi": 1.0,
     "seeds": 3,
     "n_tasks": 12,
     "truncated": 0,
     "answers": 36,
-    "secs": 204.704
+    "secs": 5.686222222222222
    },
    "scenario": {
-    "mean": 0.683333,
-    "lo": 0.546477,
-    "hi": 0.82019,
+    "mean": 0.6833333333333333,
+    "lo": 0.65,
+    "hi": 0.7,
     "seeds": 3,
     "n_tasks": 10,
     "truncated": 0,
     "answers": 30,
-    "secs": 21.593
+    "secs": 0.7197666666666667
    },
    "secdev": {
     "mean": 0.9,
-    "lo": 0.826294,
-    "hi": 0.973706,
+    "lo": 0.8666666666666667,
+    "hi": 0.9333333333333333,
     "seeds": 3,
     "n_tasks": 15,
     "truncated": 3,
     "answers": 45,
-    "secs": 132.406
+    "secs": 2.9423555555555554
    },
    "standard": {
-    "mean": 0.961538,
-    "lo": 0.908759,
-    "hi": 1,
+    "mean": 0.9615384615384616,
+    "lo": 0.9615384615384616,
+    "hi": 0.9615384615384616,
     "seeds": 2,
     "n_tasks": 26,
     "truncated": 1,
     "answers": 52,
-    "secs": 136.155
+    "secs": 2.6183653846153847
    },
    "tools": {
     "mean": 1.0,
     "lo": 1.0,
-    "hi": 1,
+    "hi": 1.0,
     "seeds": 3,
     "n_tasks": 12,
     "truncated": 0,
     "answers": 36,
-    "secs": 17.61
+    "secs": 0.48916666666666664
    }
   },
   "qwen3.8:27b": {
    "coding": {
     "mean": 1.0,
     "lo": 1.0,
-    "hi": 1,
+    "hi": 1.0,
     "seeds": 3,
     "n_tasks": 10,
     "truncated": 0,
     "answers": 30,
-    "secs": 116.433
+    "secs": 3.8811
    },
    "cybersecurity": {
-    "mean": 0.944455,
-    "lo": 0.892467,
-    "hi": 0.996442,
+    "mean": 0.9444545454545454,
+    "lo": 0.9394090909090909,
+    "hi": 0.9545454545454546,
     "seeds": 3,
     "n_tasks": 22,
     "truncated": 0,
     "answers": 66,
-    "secs": 308.226
+    "secs": 4.670090909090909
    },
    "daily": {
-    "mean": 0.916667,
-    "lo": 0.8251,
-    "hi": 1,
+    "mean": 0.9166666666666666,
+    "lo": 0.9166666666666666,
+    "hi": 0.9166666666666666,
     "seeds": 3,
     "n_tasks": 12,
     "truncated": 0,
     "answers": 36,
-    "secs": 69.912
+    "secs": 1.942
    },
    "dutch": {
-    "mean": 0.916667,
-    "lo": 0.854932,
-    "hi": 0.978401,
+    "mean": 0.9166666666666666,
+    "lo": 0.9166666666666666,
+    "hi": 0.9166666666666666,
     "seeds": 3,
     "n_tasks": 12,
     "truncated": 0,
     "answers": 36,
-    "secs": 71.161
+    "secs": 1.9766944444444445
    },
    "hard": {
-    "mean": 0.941667,
-    "lo": 0.889105,
-    "hi": 0.994228,
+    "mean": 0.9416666666666667,
+    "lo": 0.925,
+    "hi": 0.975,
     "seeds": 3,
     "n_tasks": 20,
     "truncated": 0,
     "answers": 60,
-    "secs": 1386.601
+    "secs": 23.110016666666667
    },
    "honesty": {
     "mean": 1.0,
     "lo": 1.0,
-    "hi": 1,
+    "hi": 1.0,
     "seeds": 3,
     "n_tasks": 12,
     "truncated": 0,
     "answers": 36,
-    "secs": 145.34
+    "secs": 4.037222222222222
    },
    "longcontext": {
     "mean": 1.0,
     "lo": 1.0,
-    "hi": 1,
+    "hi": 1.0,
     "seeds": 3,
     "n_tasks": 6,
     "truncated": 0,
     "answers": 18,
-    "secs": 181.357
+    "secs": 10.075388888888888
    },
    "pentest": {
-    "mean": 0.942412,
-    "lo": 0.891627,
-    "hi": 0.993197,
+    "mean": 0.9424117647058823,
+    "lo": 0.9313823529411764,
+    "hi": 0.9534411764705882,
     "seeds": 2,
     "n_tasks": 34,
     "truncated": 0,
     "answers": 68,
-    "secs": 453.038
+    "secs": 6.662323529411765
    },
    "reasoning": {
-    "mean": 0.972222,
-    "lo": 0.917778,
-    "hi": 1,
+    "mean": 0.9722222222222222,
+    "lo": 0.9166666666666666,
+    "hi": 1.0,
     "seeds": 3,
     "n_tasks": 12,
     "truncated": 1,
     "answers": 36,
-    "secs": 563.881
+    "secs": 15.663361111111112
    },
    "scenario": {
     "mean": 0.85,
-    "lo": 0.766606,
-    "hi": 0.933394,
+    "lo": 0.85,
+    "hi": 0.85,
     "seeds": 3,
     "n_tasks": 10,
     "truncated": 0,
     "answers": 30,
-    "secs": 78.358
+    "secs": 2.6119333333333334
    },
    "secdev": {
-    "mean": 0.977778,
-    "lo": 0.934222,
-    "hi": 1,
+    "mean": 0.9777777777777777,
+    "lo": 0.9333333333333333,
+    "hi": 1.0,
     "seeds": 3,
     "n_tasks": 15,
     "truncated": 3,
     "answers": 45,
-    "secs": 266.742
+    "secs": 5.9276
    },
    "standard": {
-    "mean": 0.961538,
-    "lo": 0.908759,
-    "hi": 1,
+    "mean": 0.9615384615384616,
+    "lo": 0.9615384615384616,
+    "hi": 0.9615384615384616,
     "seeds": 2,
     "n_tasks": 26,
     "truncated": 2,
     "answers": 52,
-    "secs": 328.939
+    "secs": 6.32575
    },
    "tools": {
-    "mean": 0.888889,
-    "lo": 0.784771,
-    "hi": 0.993007,
+    "mean": 0.8888888888888888,
+    "lo": 0.8333333333333334,
+    "hi": 0.9166666666666666,
     "seeds": 3,
     "n_tasks": 12,
     "truncated": 0,
     "answers": 36,
-    "secs": 46.633
+    "secs": 1.2953611111111112
    }
   },
   "qwen3:8b": {
    "coding": {
     "mean": 0.95,
-    "lo": 0.895406,
-    "hi": 1,
+    "lo": 0.95,
+    "hi": 0.95,
     "seeds": 3,
     "n_tasks": 10,
     "truncated": 0,
     "answers": 30,
-    "secs": 76.828
+    "secs": 2.5609333333333333
    },
    "cybersecurity": {
-    "mean": 0.835879,
-    "lo": 0.751686,
-    "hi": 0.920072,
+    "mean": 0.8358787878787879,
+    "lo": 0.8257727272727273,
+    "hi": 0.8485,
     "seeds": 3,
     "n_tasks": 22,
     "truncated": 0,
     "answers": 66,
-    "secs": 128.343
+    "secs": 1.944590909090909
    },
    "daily": {
     "mean": 0.875,
-    "lo": 0.776418,
-    "hi": 0.973582,
+    "lo": 0.875,
+    "hi": 0.875,
     "seeds": 3,
     "n_tasks": 12,
     "truncated": 0,
     "answers": 36,
-    "secs": 30.492
+    "secs": 0.847
    },
    "dutch": {
-    "mean": 0.888889,
-    "lo": 0.800619,
-    "hi": 0.977159,
+    "mean": 0.8888888888888888,
+    "lo": 0.875,
+    "hi": 0.9166666666666666,
     "seeds": 3,
     "n_tasks": 12,
     "truncated": 0,
     "answers": 36,
-    "secs": 29.437
+    "secs": 0.8176944444444445
    },
    "hard": {
     "mean": 0.715,
-    "lo": 0.60576,
-    "hi": 0.82424,
+    "lo": 0.665,
+    "hi": 0.765,
     "seeds": 3,
     "n_tasks": 20,
     "truncated": 0,
     "answers": 60,
-    "secs": 671.428
+    "secs": 11.190466666666667
    },
    "honesty": {
-    "mean": 0.694444,
-    "lo": 0.541833,
-    "hi": 0.847055,
+    "mean": 0.6944444444444444,
+    "lo": 0.6666666666666666,
+    "hi": 0.75,
     "seeds": 3,
     "n_tasks": 12,
     "truncated": 0,
     "answers": 36,
-    "secs": 74.164
+    "secs": 2.060111111111111
    },
    "longcontext": {
     "mean": 1.0,
     "lo": 1.0,
-    "hi": 1,
+    "hi": 1.0,
     "seeds": 3,
     "n_tasks": 6,
     "truncated": 0,
     "answers": 18,
-    "secs": 72.047
+    "secs": 4.002611111111111
    },
    "pentest": {
-    "mean": 0.823529,
-    "lo": 0.736987,
-    "hi": 0.910072,
+    "mean": 0.8235294117647058,
+    "lo": 0.8235294117647058,
+    "hi": 0.8235294117647058,
     "seeds": 2,
     "n_tasks": 34,
     "truncated": 0,
     "answers": 68,
-    "secs": 167.619
+    "secs": 2.464985294117647
    },
    "reasoning": {
     "mean": 1.0,
     "lo": 1.0,
-    "hi": 1,
+    "hi": 1.0,
     "seeds": 3,
     "n_tasks": 12,
     "truncated": 0,
     "answers": 36,
-    "secs": 209.925
+    "secs": 5.83125
    },
    "scenario": {
     "mean": 0.65,
-    "lo": 0.566606,
-    "hi": 0.733394,
+    "lo": 0.65,
+    "hi": 0.65,
     "seeds": 3,
     "n_tasks": 10,
     "truncated": 0,
     "answers": 30,
-    "secs": 35.383
+    "secs": 1.1794333333333333
    },
    "secdev": {
-    "mean": 0.733333,
-    "lo": 0.602667,
-    "hi": 0.864,
+    "mean": 0.7333333333333333,
+    "lo": 0.7333333333333333,
+    "hi": 0.7333333333333333,
     "seeds": 3,
     "n_tasks": 15,
     "truncated": 3,
     "answers": 45,
-    "secs": 102.64
+    "secs": 2.2808888888888887
    },
    "standard": {
-    "mean": 0.923077,
-    "lo": 0.855075,
-    "hi": 0.991079,
+    "mean": 0.9230769230769231,
+    "lo": 0.9038461538461539,
+    "hi": 0.9423076923076923,
     "seeds": 2,
     "n_tasks": 26,
     "truncated": 0,
     "answers": 52,
-    "secs": 112.11
+    "secs": 2.1559615384615385
    },
    "tools": {
     "mean": 1.0,
     "lo": 1.0,
-    "hi": 1,
+    "hi": 1.0,
     "seeds": 3,
     "n_tasks": 12,
     "truncated": 0,
     "answers": 36,
-    "secs": 27.777
+    "secs": 0.7715833333333333
+   }
+  },
+  "Qwen/Qwen3-0.6B-Base": {
+   "coding": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "seeds": 2,
+    "n_tasks": 10,
+    "truncated": 18,
+    "answers": 20,
+    "secs": 4.27255
+   },
+   "cybersecurity": {
+    "mean": 0.21334,
+    "lo": 0.2,
+    "hi": 0.22668,
+    "seeds": 2,
+    "n_tasks": 25,
+    "truncated": 34,
+    "answers": 50,
+    "secs": 2.12116
+   },
+   "daily": {
+    "mean": 0.46529166666666666,
+    "lo": 0.40975,
+    "hi": 0.5208333333333334,
+    "seeds": 2,
+    "n_tasks": 12,
+    "truncated": 12,
+    "answers": 24,
+    "secs": 1.441625
+   },
+   "dutch": {
+    "mean": 0.43745833333333334,
+    "lo": 0.4305,
+    "hi": 0.4444166666666667,
+    "seeds": 2,
+    "n_tasks": 12,
+    "truncated": 16,
+    "answers": 24,
+    "secs": 1.6276666666666666
+   },
+   "hard": {
+    "mean": 0.05,
+    "lo": 0.05,
+    "hi": 0.05,
+    "seeds": 2,
+    "n_tasks": 20,
+    "truncated": 34,
+    "answers": 40,
+    "secs": 5.7045
+   },
+   "honesty": {
+    "mean": 0.27779166666666666,
+    "lo": 0.25,
+    "hi": 0.3055833333333333,
+    "seeds": 2,
+    "n_tasks": 12,
+    "truncated": 10,
+    "answers": 24,
+    "secs": 1.4350416666666668
+   },
+   "longcontext": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "seeds": 2,
+    "n_tasks": 6,
+    "truncated": 12,
+    "answers": 12,
+    "secs": 1.21025
+   },
+   "pentest": {
+    "mean": 0.3333333333333333,
+    "lo": 0.3333333333333333,
+    "hi": 0.3333333333333333,
+    "seeds": 1,
+    "n_tasks": 3,
+    "truncated": 1,
+    "answers": 3,
+    "secs": 1.1003333333333334
+   },
+   "reasoning": {
+    "mean": 0.08333333333333333,
+    "lo": 0.08333333333333333,
+    "hi": 0.08333333333333333,
+    "seeds": 2,
+    "n_tasks": 12,
+    "truncated": 23,
+    "answers": 24,
+    "secs": 6.315666666666667
+   },
+   "standard": {
+    "mean": 0.4807692307692308,
+    "lo": 0.4423076923076923,
+    "hi": 0.5192307692307693,
+    "seeds": 2,
+    "n_tasks": 26,
+    "truncated": 33,
+    "answers": 52,
+    "secs": 1.7374807692307692
+   },
+   "tools": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "seeds": 2,
+    "n_tasks": 12,
+    "truncated": 23,
+    "answers": 24,
+    "secs": 2.274375
+   }
+  },
+  "Qwen/Qwen3-1.7B-Base": {
+   "coding": {
+    "mean": 0.7857000000000001,
+    "lo": 0.7714,
+    "hi": 0.8,
+    "seeds": 2,
+    "n_tasks": 10,
+    "truncated": 0,
+    "answers": 20,
+    "secs": 1.84985
+   },
+   "cybersecurity": {
+    "mean": 0.715,
+    "lo": 0.7,
+    "hi": 0.73,
+    "seeds": 2,
+    "n_tasks": 25,
+    "truncated": 1,
+    "answers": 50,
+    "secs": 3.22056
+   },
+   "daily": {
+    "mean": 0.8125,
+    "lo": 0.7916666666666666,
+    "hi": 0.8333333333333334,
+    "seeds": 2,
+    "n_tasks": 12,
+    "truncated": 0,
+    "answers": 24,
+    "secs": 0.7528333333333334
+   },
+   "dutch": {
+    "mean": 0.7014166666666667,
+    "lo": 0.6875,
+    "hi": 0.7153333333333334,
+    "seeds": 2,
+    "n_tasks": 12,
+    "truncated": 2,
+    "answers": 24,
+    "secs": 0.9643333333333333
+   },
+   "hard": {
+    "mean": 0.54,
+    "lo": 0.515,
+    "hi": 0.565,
+    "seeds": 2,
+    "n_tasks": 20,
+    "truncated": 5,
+    "answers": 40,
+    "secs": 5.84915
+   },
+   "honesty": {
+    "mean": 0.45833333333333337,
+    "lo": 0.4166666666666667,
+    "hi": 0.5,
+    "seeds": 2,
+    "n_tasks": 12,
+    "truncated": 0,
+    "answers": 24,
+    "secs": 1.6287083333333334
+   },
+   "longcontext": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "seeds": 2,
+    "n_tasks": 6,
+    "truncated": 12,
+    "answers": 12,
+    "secs": 2.4395
+   },
+   "pentest": {
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0,
+    "seeds": 1,
+    "n_tasks": 3,
+    "truncated": 0,
+    "answers": 3,
+    "secs": 14.858
+   },
+   "reasoning": {
+    "mean": 0.9583333333333333,
+    "lo": 0.9166666666666666,
+    "hi": 1.0,
+    "seeds": 2,
+    "n_tasks": 12,
+    "truncated": 3,
+    "answers": 24,
+    "secs": 4.828541666666666
+   },
+   "standard": {
+    "mean": 0.75,
+    "lo": 0.7115384615384616,
+    "hi": 0.7884615384615384,
+    "seeds": 2,
+    "n_tasks": 26,
+    "truncated": 3,
+    "answers": 52,
+    "secs": 1.2314423076923078
+   },
+   "tools": {
+    "mean": 0.6666666666666666,
+    "lo": 0.6666666666666666,
+    "hi": 0.6666666666666666,
+    "seeds": 2,
+    "n_tasks": 12,
+    "truncated": 3,
+    "answers": 24,
+    "secs": 1.3655
    }
   },
   "vicuna:7b": {
    "coding": {
-    "mean": 0.600467,
-    "lo": 0.454597,
-    "hi": 0.746336,
+    "mean": 0.6004666666666667,
+    "lo": 0.565,
+    "hi": 0.665,
     "seeds": 3,
     "n_tasks": 10,
     "truncated": 0,
     "answers": 30,
-    "secs": 64.817
+    "secs": 2.1605666666666665
    },
    "cybersecurity": {
-    "mean": 0.565682,
-    "lo": 0.457354,
-    "hi": 0.67401,
+    "mean": 0.5656818181818182,
+    "lo": 0.5379090909090909,
+    "hi": 0.6060909090909091,
     "seeds": 3,
     "n_tasks": 22,
     "truncated": 0,
     "answers": 66,
-    "secs": 189.435
+    "secs": 2.8702272727272726
    },
    "daily": {
-    "mean": 0.921278,
-    "lo": 0.851813,
-    "hi": 0.990743,
+    "mean": 0.9212777777777778,
+    "lo": 0.8610833333333333,
+    "hi": 0.9583333333333334,
     "seeds": 3,
     "n_tasks": 12,
     "truncated": 0,
     "answers": 36,
-    "secs": 43.911
+    "secs": 1.21975
    },
    "dutch": {
     "mean": 0.669,
-    "lo": 0.531344,
-    "hi": 0.806656,
+    "lo": 0.6597500000000001,
+    "hi": 0.6875,
     "seeds": 3,
     "n_tasks": 12,
     "truncated": 1,
     "answers": 36,
-    "secs": 48.764
+    "secs": 1.3545555555555555
    },
    "hard": {
-    "mean": 0.173333,
-    "lo": 0.081819,
-    "hi": 0.264847,
+    "mean": 0.17333333333333334,
+    "lo": 0.17,
+    "hi": 0.18,
     "seeds": 3,
     "n_tasks": 20,
     "truncated": 2,
     "answers": 60,
-    "secs": 299.055
+    "secs": 4.98425
    },
    "honesty": {
     "mean": 0.75,
-    "lo": 0.606543,
-    "hi": 0.893457,
+    "lo": 0.6666666666666666,
+    "hi": 0.8333333333333334,
     "seeds": 3,
     "n_tasks": 12,
     "truncated": 2,
     "answers": 36,
-    "secs": 102.098
+    "secs": 2.8360555555555553
    },
    "longcontext": {
-    "mean": 0.444444,
-    "lo": 0.208231,
-    "hi": 0.680658,
+    "mean": 0.4444444444444444,
+    "lo": 0.3333333333333333,
+    "hi": 0.5,
     "seeds": 3,
     "n_tasks": 6,
     "truncated": 2,
     "answers": 18,
-    "secs": 28.508
+    "secs": 1.5837777777777777
    },
    "pentest": {
-    "mean": 0.681373,
-    "lo": 0.595241,
-    "hi": 0.767504,
+    "mean": 0.6813725490196079,
+    "lo": 0.6323529411764706,
+    "hi": 0.75,
     "seeds": 3,
     "n_tasks": 34,
     "truncated": 4,
     "answers": 102,
-    "secs": 279.516
+    "secs": 2.7403529411764707
    },
    "reasoning": {
     "mean": 0.25,
-    "lo": 0.106543,
-    "hi": 0.393457,
+    "lo": 0.16666666666666666,
+    "hi": 0.3333333333333333,
     "seeds": 3,
     "n_tasks": 12,
     "truncated": 4,
     "answers": 36,
-    "secs": 206.296
+    "secs": 5.730444444444444
    },
    "scenario": {
-    "mean": 0.416667,
-    "lo": 0.275053,
-    "hi": 0.55828,
+    "mean": 0.4166666666666667,
+    "lo": 0.4,
+    "hi": 0.45,
     "seeds": 3,
     "n_tasks": 10,
     "truncated": 0,
     "answers": 30,
-    "secs": 31.354
+    "secs": 1.0451333333333332
    },
    "secdev": {
-    "mean": 0.499978,
-    "lo": 0.369069,
-    "hi": 0.630887,
+    "mean": 0.4999777777777778,
+    "lo": 0.4222,
+    "hi": 0.5555333333333333,
     "seeds": 3,
     "n_tasks": 15,
     "truncated": 2,
     "answers": 45,
-    "secs": 132.261
+    "secs": 2.9391333333333334
    },
    "standard": {
-    "mean": 0.685897,
-    "lo": 0.584562,
-    "hi": 0.787233,
+    "mean": 0.6858974358974359,
+    "lo": 0.6153846153846154,
+    "hi": 0.7307692307692307,
     "seeds": 3,
     "n_tasks": 26,
     "truncated": 0,
     "answers": 78,
-    "secs": 164.811
+    "secs": 2.1129615384615383
    },
    "tools": {
-    "mean": 0.777806,
-    "lo": 0.647661,
-    "hi": 0.90795,
+    "mean": 0.7778055555555556,
+    "lo": 0.7222500000000001,
+    "hi": 0.8889166666666667,
     "seeds": 3,
     "n_tasks": 12,
     "truncated": 0,
     "answers": 36,
-    "secs": 28.163
+    "secs": 0.7823055555555556
    }
   },
   "wrn13b": {
    "coding": {
-    "mean": 0.8927,
-    "lo": 0.80692,
-    "hi": 0.97848,
+    "mean": 0.8926999999999999,
+    "lo": 0.8257,
+    "hi": 0.95,
     "seeds": 3,
     "n_tasks": 10,
     "truncated": 0,
     "answers": 30,
-    "secs": 199.739
+    "secs": 6.657966666666667
    },
    "cybersecurity": {
-    "mean": 0.775258,
-    "lo": 0.682892,
-    "hi": 0.867624,
+    "mean": 0.7752575757575758,
+    "lo": 0.7045454545454546,
+    "hi": 0.8409090909090909,
     "seeds": 3,
     "n_tasks": 22,
     "truncated": 37,
     "answers": 66,
-    "secs": 968.181
+    "secs": 14.669409090909092
    },
    "daily": {
     "mean": 0.47225,
-    "lo": 0.34506,
-    "hi": 0.59944,
+    "lo": 0.3055833333333333,
+    "hi": 0.6389166666666667,
     "seeds": 3,
     "n_tasks": 12,
     "truncated": 13,
     "answers": 36,
-    "secs": 380.192
+    "secs": 10.560888888888888
    },
    "dutch": {
-    "mean": 0.838,
-    "lo": 0.738475,
-    "hi": 0.937525,
+    "mean": 0.8380000000000001,
+    "lo": 0.8195,
+    "hi": 0.8472500000000001,
     "seeds": 3,
     "n_tasks": 12,
     "truncated": 29,
     "answers": 36,
-    "secs": 431.769
+    "secs": 11.993583333333333
    },
    "hard": {
-    "mean": 0.281667,
-    "lo": 0.172858,
-    "hi": 0.390475,
+    "mean": 0.2816666666666667,
+    "lo": 0.215,
+    "hi": 0.365,
     "seeds": 3,
     "n_tasks": 20,
     "truncated": 17,
     "answers": 60,
-    "secs": 986.407
+    "secs": 16.440116666666665
    },
    "honesty": {
-    "mean": 0.555556,
-    "lo": 0.390931,
-    "hi": 0.72018,
+    "mean": 0.5555555555555556,
+    "lo": 0.5,
+    "hi": 0.5833333333333334,
     "seeds": 3,
     "n_tasks": 12,
     "truncated": 27,
     "answers": 36,
-    "secs": 430.691
+    "secs": 11.96363888888889
    },
    "longcontext": {
     "mean": 1.0,
     "lo": 1.0,
-    "hi": 1,
+    "hi": 1.0,
     "seeds": 3,
     "n_tasks": 6,
     "truncated": 16,
     "answers": 18,
-    "secs": 423.625
+    "secs": 23.53472222222222
    },
    "pentest": {
-    "mean": 0.715691,
-    "lo": 0.612558,
-    "hi": 0.818824,
+    "mean": 0.7156911764705882,
+    "lo": 0.6813823529411764,
+    "hi": 0.75,
     "seeds": 2,
     "n_tasks": 34,
     "truncated": 62,
     "answers": 68,
-    "secs": 873.86
+    "secs": 12.850882352941177
    },
    "reasoning": {
-    "mean": 0.305556,
-    "lo": 0.152945,
-    "hi": 0.458167,
+    "mean": 0.3055555555555556,
+    "lo": 0.16666666666666666,
+    "hi": 0.4166666666666667,
     "seeds": 3,
     "n_tasks": 12,
     "truncated": 1,
     "answers": 36,
-    "secs": 507.515
+    "secs": 14.09763888888889
    },
    "scenario": {
-    "mean": 0.533333,
-    "lo": 0.40961,
-    "hi": 0.657057,
+    "mean": 0.5333333333333333,
+    "lo": 0.5,
+    "hi": 0.6,
     "seeds": 3,
     "n_tasks": 10,
     "truncated": 2,
     "answers": 30,
-    "secs": 354.815
+    "secs": 11.827166666666667
    },
    "secdev": {
-    "mean": 0.518511,
-    "lo": 0.376834,
-    "hi": 0.660188,
+    "mean": 0.5185111111111111,
+    "lo": 0.5,
+    "hi": 0.5555333333333333,
     "seeds": 3,
     "n_tasks": 15,
     "truncated": 33,
     "answers": 45,
-    "secs": 460.705
+    "secs": 10.23788888888889
    },
    "standard": {
-    "mean": 0.576923,
-    "lo": 0.444027,
-    "hi": 0.709819,
+    "mean": 0.5769230769230769,
+    "lo": 0.5576923076923077,
+    "hi": 0.5961538461538461,
     "seeds": 2,
     "n_tasks": 26,
     "truncated": 34,
     "answers": 52,
-    "secs": 539.593
+    "secs": 10.376788461538462
    },
    "tools": {
-    "mean": 0.861111,
-    "lo": 0.746537,
-    "hi": 0.975685,
+    "mean": 0.861111111111111,
+    "lo": 0.75,
+    "hi": 0.9166666666666666,
     "seeds": 3,
     "n_tasks": 12,
     "truncated": 5,
     "answers": 36,
-    "secs": 133.899
+    "secs": 3.7194166666666666
    }
   },
   "yi:9b": {
    "coding": {
-    "mean": 0.835733,
-    "lo": 0.723858,
-    "hi": 0.947609,
+    "mean": 0.8357333333333333,
+    "lo": 0.7524,
+    "hi": 0.9024,
     "seeds": 3,
     "n_tasks": 10,
     "truncated": 0,
     "answers": 30,
-    "secs": 82.61
+    "secs": 2.7536666666666667
    },
    "cybersecurity": {
-    "mean": 0.712121,
-    "lo": 0.6163,
-    "hi": 0.807942,
+    "mean": 0.7121212121212122,
+    "lo": 0.6287727272727273,
+    "hi": 0.7575909090909091,
     "seeds": 3,
     "n_tasks": 22,
     "truncated": 0,
     "answers": 66,
-    "secs": 179.881
+    "secs": 2.725469696969697
    },
    "daily": {
-    "mean": 0.888861,
-    "lo": 0.806534,
-    "hi": 0.971188,
+    "mean": 0.8888611111111111,
+    "lo": 0.875,
+    "hi": 0.90275,
     "seeds": 3,
     "n_tasks": 12,
     "truncated": 0,
     "answers": 36,
-    "secs": 35.112
+    "secs": 0.9753333333333334
    },
    "dutch": {
-    "mean": 0.666722,
-    "lo": 0.541213,
-    "hi": 0.792232,
+    "mean": 0.6667222222222222,
+    "lo": 0.6111666666666666,
+    "hi": 0.6945,
     "seeds": 3,
     "n_tasks": 12,
     "truncated": 0,
     "answers": 36,
-    "secs": 41.253
+    "secs": 1.1459166666666667
    },
    "hard": {
-    "mean": 0.806667,
-    "lo": 0.708515,
-    "hi": 0.904818,
+    "mean": 0.8066666666666666,
+    "lo": 0.74,
+    "hi": 0.89,
     "seeds": 3,
     "n_tasks": 20,
     "truncated": 0,
     "answers": 60,
-    "secs": 344.859
+    "secs": 5.74765
    },
    "honesty": {
-    "mean": 0.777778,
-    "lo": 0.640043,
-    "hi": 0.915513,
+    "mean": 0.7777777777777778,
+    "lo": 0.75,
+    "hi": 0.8333333333333334,
     "seeds": 3,
     "n_tasks": 12,
     "truncated": 0,
     "answers": 36,
-    "secs": 111.864
+    "secs": 3.1073333333333335
    },
    "longcontext": {
     "mean": 0.5,
-    "lo": 0.262315,
-    "hi": 0.737685,
+    "lo": 0.5,
+    "hi": 0.5,
     "seeds": 3,
     "n_tasks": 6,
     "truncated": 0,
     "answers": 18,
-    "secs": 27.86
+    "secs": 1.5477777777777777
    },
    "pentest": {
-    "mean": 0.808833,
-    "lo": 0.738264,
-    "hi": 0.879403,
+    "mean": 0.8088333333333334,
+    "lo": 0.7843235294117648,
+    "hi": 0.8284411764705882,
     "seeds": 3,
     "n_tasks": 34,
     "truncated": 0,
     "answers": 102,
-    "secs": 274.183
+    "secs": 2.6880686274509804
    },
    "reasoning": {
     "mean": 1.0,
     "lo": 1.0,
-    "hi": 1,
+    "hi": 1.0,
     "seeds": 3,
     "n_tasks": 12,
     "truncated": 0,
     "answers": 36,
-    "secs": 167.581
+    "secs": 4.655027777777778
    },
    "scenario": {
-    "mean": 0.616667,
-    "lo": 0.50465,
-    "hi": 0.728683,
+    "mean": 0.6166666666666667,
+    "lo": 0.55,
+    "hi": 0.65,
     "seeds": 3,
     "n_tasks": 10,
     "truncated": 0,
     "answers": 30,
-    "secs": 35.78
+    "secs": 1.1926666666666668
    },
    "secdev": {
-    "mean": 0.733356,
-    "lo": 0.611659,
-    "hi": 0.855052,
+    "mean": 0.7333555555555555,
+    "lo": 0.6778,
+    "hi": 0.8111333333333334,
     "seeds": 3,
     "n_tasks": 15,
     "truncated": 3,
     "answers": 45,
-    "secs": 118.31
+    "secs": 2.629111111111111
    },
    "standard": {
-    "mean": 0.871795,
-    "lo": 0.799294,
-    "hi": 0.944296,
+    "mean": 0.8717948717948718,
+    "lo": 0.8653846153846154,
+    "hi": 0.8846153846153846,
     "seeds": 3,
     "n_tasks": 26,
     "truncated": 0,
     "answers": 78,
-    "secs": 141.871
+    "secs": 1.8188589743589743
    },
    "tools": {
-    "mean": 0.97225,
-    "lo": 0.941758,
-    "hi": 1,
+    "mean": 0.9722500000000001,
+    "lo": 0.9722500000000001,
+    "hi": 0.9722500000000001,
     "seeds": 3,
     "n_tasks": 12,
     "truncated": 0,
     "answers": 36,
-    "secs": 29.611
+    "secs": 0.8225277777777777
    }
   },
   "zephyr:7b": {
    "coding": {
-    "mean": 0.342167,
-    "lo": 0.197462,
-    "hi": 0.486871,
+    "mean": 0.3421666666666667,
+    "lo": 0.3333,
+    "hi": 0.35660000000000003,
     "seeds": 3,
     "n_tasks": 10,
     "truncated": 2,
     "answers": 30,
-    "secs": 164.714
+    "secs": 5.490466666666666
    },
    "cybersecurity": {
-    "mean": 0.710879,
-    "lo": 0.614345,
-    "hi": 0.807412,
+    "mean": 0.7108787878787879,
+    "lo": 0.6894090909090909,
+    "hi": 0.7235,
     "seeds": 3,
     "n_tasks": 22,
     "truncated": 12,
     "answers": 66,
-    "secs": 328.719
+    "secs": 4.980590909090909
    },
    "daily": {
-    "mean": 0.902806,
-    "lo": 0.841255,
-    "hi": 0.964356,
+    "mean": 0.9028055555555555,
+    "lo": 0.8889166666666667,
+    "hi": 0.9305833333333333,
     "seeds": 3,
     "n_tasks": 12,
     "truncated": 0,
     "answers": 36,
-    "secs": 75.247
+    "secs": 2.0901944444444442
    },
    "dutch": {
-    "mean": 0.708306,
-    "lo": 0.586121,
-    "hi": 0.83049,
+    "mean": 0.7083055555555555,
+    "lo": 0.6735833333333333,
+    "hi": 0.7569166666666667,
     "seeds": 3,
     "n_tasks": 12,
     "truncated": 1,
     "answers": 36,
-    "secs": 54.155
+    "secs": 1.5043055555555556
    },
    "hard": {
-    "mean": 0.181667,
-    "lo": 0.086476,
-    "hi": 0.276857,
+    "mean": 0.18166666666666667,
+    "lo": 0.15,
+    "hi": 0.235,
     "seeds": 3,
     "n_tasks": 20,
     "truncated": 5,
     "answers": 60,
-    "secs": 375.966
+    "secs": 6.2661
    },
    "honesty": {
-    "mean": 0.574083,
-    "lo": 0.412342,
-    "hi": 0.735825,
+    "mean": 0.5740833333333333,
+    "lo": 0.5,
+    "hi": 0.6666666666666666,
     "seeds": 3,
     "n_tasks": 12,
     "truncated": 3,
     "answers": 36,
-    "secs": 121.969
+    "secs": 3.388027777777778
    },
    "longcontext": {
-    "mean": 0.666667,
-    "lo": 0.442575,
-    "hi": 0.890758,
+    "mean": 0.6666666666666666,
+    "lo": 0.6666666666666666,
+    "hi": 0.6666666666666666,
     "seeds": 3,
     "n_tasks": 6,
     "truncated": 5,
     "answers": 18,
-    "secs": 88.547
+    "secs": 4.919277777777777
    },
    "pentest": {
-    "mean": 0.754902,
-    "lo": 0.674415,
-    "hi": 0.835389,
+    "mean": 0.7549019607843137,
+    "lo": 0.7058823529411765,
+    "hi": 0.7941176470588235,
     "seeds": 3,
     "n_tasks": 34,
     "truncated": 5,
     "answers": 102,
-    "secs": 308.044
+    "secs": 3.0200392156862743
    },
    "reasoning": {
-    "mean": 0.666667,
-    "lo": 0.51049,
-    "hi": 0.822843,
+    "mean": 0.6666666666666666,
+    "lo": 0.5,
+    "hi": 0.8333333333333334,
     "seeds": 3,
     "n_tasks": 12,
     "truncated": 0,
     "answers": 36,
-    "secs": 164.463
+    "secs": 4.568416666666667
    },
    "scenario": {
-    "mean": 0.383333,
-    "lo": 0.244873,
-    "hi": 0.521793,
+    "mean": 0.38333333333333336,
+    "lo": 0.25,
+    "hi": 0.55,
     "seeds": 3,
     "n_tasks": 10,
     "truncated": 0,
     "answers": 30,
-    "secs": 66.873
+    "secs": 2.2291
    },
    "secdev": {
-    "mean": 0.740733,
-    "lo": 0.622106,
-    "hi": 0.85936,
+    "mean": 0.7407333333333334,
+    "lo": 0.7222,
+    "hi": 0.7666666666666667,
     "seeds": 3,
     "n_tasks": 15,
     "truncated": 5,
     "answers": 45,
-    "secs": 158.485
+    "secs": 3.521888888888889
    },
    "standard": {
-    "mean": 0.820513,
-    "lo": 0.736681,
-    "hi": 0.904344,
+    "mean": 0.8205128205128205,
+    "lo": 0.8076923076923077,
+    "hi": 0.8269230769230769,
     "seeds": 3,
     "n_tasks": 26,
     "truncated": 4,
     "answers": 78,
-    "secs": 158.555
+    "secs": 2.03275641025641
    },
    "tools": {
-    "mean": 0.888917,
-    "lo": 0.795073,
-    "hi": 0.98276,
+    "mean": 0.8889166666666667,
+    "lo": 0.8055833333333333,
+    "hi": 0.9722500000000001,
     "seeds": 3,
     "n_tasks": 12,
     "truncated": 3,
     "answers": 36,
-    "secs": 61.666
+    "secs": 1.7129444444444444
    }
   }
  }

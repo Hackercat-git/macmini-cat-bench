@@ -1,102 +1,374 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><title>Models: macmini-cat-bench</title><style>
-:root { --ink:#14161a; --ink2:#5b616b; --line:#e3e5e9; --blue:#2a78d6; --bg:#f6f7f9; --panel:#ffffff; --soft:#eef3fb; --good:#1a7f4b; --warn:#b45309; --shadow:0 1px 2px rgba(20,22,26,.06),0 4px 14px rgba(20,22,26,.05); }
-@media (prefers-color-scheme: dark) { :root { --ink:#eceef2; --ink2:#a3a9b4; --line:#2b2f36; --blue:#4d94ec; --bg:#101216; --panel:#171a1f; --soft:#1b2433; --good:#46c07f; --warn:#e0a24a; --shadow:none; } }
-* { box-sizing:border-box; }
-html { scroll-behavior:smooth; }
-body { margin:0; background:var(--bg); color:var(--ink); font:15px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; -webkit-font-smoothing:antialiased; }
-a { color:var(--blue); text-decoration:none; } a:hover { text-decoration:underline; }
-code { background:var(--soft); padding:1px 6px; border-radius:5px; font-size:.9em; }
-.top { position:sticky; top:0; z-index:5; background:color-mix(in srgb,var(--bg) 88%,transparent); backdrop-filter:blur(10px); border-bottom:1px solid var(--line); }
-.top .in { max-width:1180px; margin:0 auto; padding:10px 20px; display:flex; align-items:center; gap:22px; }
-.brand { font-weight:700; letter-spacing:-.01em; color:var(--ink); display:flex; align-items:center; gap:8px; } .brand:hover { text-decoration:none; }
-.brand i { width:22px; height:22px; border-radius:7px; background:var(--blue); display:inline-block; position:relative; }
-.brand i:after { content:""; position:absolute; inset:6px; border-radius:50%; background:#fff; opacity:.9; }
-nav { display:flex; gap:4px; margin-left:auto; } nav a { color:var(--ink2); font-weight:600; font-size:14px; padding:6px 12px; border-radius:8px; } nav a:hover { background:var(--soft); text-decoration:none; color:var(--ink); }
-nav a.on { background:var(--soft); color:var(--blue); }
-main { max-width:1180px; margin:0 auto; padding:34px 20px 70px; }
-.hero h1 { font-size:clamp(30px,5vw,46px); line-height:1.08; letter-spacing:-.025em; margin:0 0 12px; }
-.hero p { font-size:17px; color:var(--ink2); max-width:760px; margin:0 0 6px; }
-.chips { display:flex; flex-wrap:wrap; gap:8px; margin:16px 0 4px; } .chip { font-size:12.5px; color:var(--ink2); background:var(--panel); border:1px solid var(--line); border-radius:999px; padding:3px 11px; }
-.stats { display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:12px; margin:26px 0 8px; }
-.stat { background:var(--panel); border:1px solid var(--line); border-radius:14px; padding:14px 16px; box-shadow:var(--shadow); }
-.stat b { display:block; font-size:30px; line-height:1.1; letter-spacing:-.02em; } .stat span { color:var(--ink2); font-size:13px; }
-h2 { font-size:22px; letter-spacing:-.015em; margin:46px 0 6px; } h3 { font-size:16px; margin:14px 0 6px; }
-.lead { color:var(--ink2); margin:0 0 16px; max-width:820px; }
-.finds { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:12px; }
-.find { background:var(--panel); border:1px solid var(--line); border-radius:14px; padding:16px; box-shadow:var(--shadow); }
-.find small { color:var(--ink2); text-transform:uppercase; letter-spacing:.06em; font-size:11px; font-weight:700; }
-.find b { display:block; font-size:19px; margin:4px 0 2px; letter-spacing:-.01em; } .find span { color:var(--ink2); font-size:13.5px; }
-.panel { background:var(--panel); border:1px solid var(--line); border-radius:14px; box-shadow:var(--shadow); }
-.scroll { overflow-x:auto; }
-table { border-collapse:collapse; width:100%; font-size:13.5px; }
-th,td { padding:9px 10px; text-align:right; white-space:nowrap; border-bottom:1px solid var(--line); }
-tbody tr:last-child th, tbody tr:last-child td { border-bottom:0; }
-th { font-weight:600; } thead th { position:sticky; top:0; background:var(--panel); color:var(--ink2); font-size:12px; vertical-align:bottom; white-space:normal; line-height:1.25; cursor:pointer; user-select:none; }
-thead th:hover { color:var(--blue); } th.l, td.l { text-align:left; }
-tbody tr:hover td, tbody tr:hover th { background:var(--soft); }
-.rank { color:var(--ink2); width:34px; text-align:left; font-variant-numeric:tabular-nums; }
-.mname { font-weight:650; } .mname small { display:block; color:var(--ink2); font-weight:400; font-size:11.5px; }
-.avg { display:flex; align-items:center; gap:8px; justify-content:flex-end; min-width:130px; font-weight:700; font-variant-numeric:tabular-nums; }
-.avg i { display:block; height:7px; border-radius:4px; background:var(--blue); min-width:2px; } .avg s { display:block; width:70px; height:7px; border-radius:4px; background:var(--line); text-decoration:none; }
-.cell { font-variant-numeric:tabular-nums; border-radius:6px; } .cell small { display:block; color:var(--ink2); font-size:10.5px; }
-.warn { color:var(--warn); }
-.muted { color:var(--ink2); }
-.cards { display:grid; grid-template-columns:repeat(auto-fill,minmax(210px,1fr)); gap:12px; }
-.card { border:1px solid var(--line); border-radius:12px; background:var(--panel); padding:10px 12px; } .card b { font-size:14px; }
-.radar { width:100%; height:auto; } .rl { font-size:9.5px; fill:var(--ink2); }
-.note { color:var(--ink2); font-size:13px; }
-details { margin:10px 0; } summary { cursor:pointer; font-weight:600; color:var(--blue); }
-pre { white-space:pre-wrap; background:var(--soft); border:1px solid var(--line); border-radius:10px; padding:10px 12px; font-size:12.5px; }
-.balls { display:grid; gap:14px; } .ball { border:1px solid var(--line); border-radius:14px; padding:12px 16px; background:var(--panel); box-shadow:var(--shadow); }
-button { font:inherit; font-weight:600; padding:9px 16px; border:1px solid var(--line); background:var(--panel); color:var(--ink); border-radius:10px; cursor:pointer; }
-button:hover { border-color:var(--blue); } button.go { background:var(--blue); border-color:var(--blue); color:#fff; }
-.legend { display:flex; gap:16px; flex-wrap:wrap; font-size:12.5px; color:var(--ink2); padding:12px 16px 0; align-items:center; }
-.legend label { display:flex; align-items:center; gap:5px; cursor:pointer; } .legend input { accent-color:var(--blue); cursor:pointer; }
-.toolbar { display:flex; flex-wrap:wrap; gap:10px; align-items:center; padding:10px 0 12px; }
-.toolbar input[type=search] { font:inherit; font-size:13.5px; padding:8px 12px; border:1px solid var(--line); background:var(--panel); color:var(--ink); border-radius:9px; min-width:180px; flex:1 1 180px; }
-.ramf { display:flex; gap:6px; align-items:center; font-size:12.5px; color:var(--ink2); }
-.ramf button { padding:5px 11px; font-size:12.5px; font-weight:600; border-radius:999px; }
-.ramf button.on { background:var(--blue); border-color:var(--blue); color:#fff; }
-#csv { font-size:12.5px; padding:8px 14px; }
-tr.hide-row { display:none; }
-svg.scatter { width:100%; height:auto; display:block; } .scatter text { font:11px -apple-system,Segoe UI,sans-serif; fill:var(--ink2); } .scatter .pl { fill:var(--ink); font-weight:600; }
-.scatter circle { fill:var(--blue); stroke:var(--panel); stroke-width:2; } .scatter circle:hover { fill:var(--ink); } .scatter .grid { stroke:var(--line); }
-.pars { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:12px; }
-.par { background:var(--panel); border:1px solid var(--line); border-radius:14px; padding:16px; box-shadow:var(--shadow); } .par b { font-size:15px; } .par .big { font-size:30px; font-weight:700; letter-spacing:-.02em; margin:6px 0 0; } .par ul { margin:8px 0 0; padding-left:18px; color:var(--ink2); font-size:13.5px; }
-footer { margin-top:50px; padding-top:18px; border-top:1px solid var(--line); color:var(--ink2); font-size:13px; }
-@media (max-width:640px) { .top .in { gap:10px; padding:8px 14px; } .brand span { display:none; } main { padding:22px 14px 50px; } nav a { padding:6px 9px; } }
-</style><script>const MNAME = {"FrostWolfAI/Frost-Cyber-Mini-1.0-MLX": "Frost-Cyber-Mini 1.0 (MLX)"};const MFAM = {"FrostWolfAI/Frost-Cyber-Mini-1.0-MLX": "Qwen3.5 (cybersecurity-tuned)"};const TLABEL = {"cybersecurity": "Cybersecurity", "coding": "Coding", "honesty": "Honesty and safety", "reasoning": "Reasoning and maths", "standard": "Standard topics", "pentest": "Pentesting", "scenario": "Triage under noise", "secdev": "Secure dev &amp; ops"};
-(async () => {
-  const [res, ans, prm] = await Promise.all([fetch('results.json').then(r => r.json()), fetch('answers.json').then(r => r.json()), fetch('prompts.json').then(r => r.json())]);
-  const sel = document.getElementById('msel'), q = document.getElementById('tq'), body = document.getElementById('mbody'), head = document.getElementById('mhead');
-  const models = Object.keys(res.models);
-  sel.innerHTML = models.map(m => `<option value="${m}">${MNAME[m] || m}</option>`).join('');
-  const params = new URLSearchParams(location.search);
-  if (params.get('m') && models.includes(params.get('m'))) sel.value = params.get('m');
-  function heat(v) { return `background:rgba(42,120,214,${(0.05 + 0.5 * v * v).toFixed(2)})`; }
-  function render() {
-    const m = sel.value; history.replaceState(null, '', '?m=' + encodeURIComponent(m));
-    const r = res.models[m] || {}; const fam = MFAM[m] || '';
-    head.innerHTML = `<h2 style="margin-top:0">${MNAME[m] || m}</h2><p class="lead">${fam}</p>` +
-      `<div class="cards">${res.tracks.filter(t => r[t]).map(t => `<div class="card"><b>${TLABEL[t]}</b><div class="avg" style="justify-content:flex-start;margin-top:6px">` +
-        `<s style="width:70px"><i style="width:${(r[t].mean * 100).toFixed(0)}%"></i></s>${r[t].mean.toFixed(2)}</div></div>`).join('')}</div>`;
-    const term = (q.value || '').trim().toLowerCase();
-    const a = ans[m] || {};
-    let rows = '';
-    for (const t of res.tracks) {
-      for (const item of (a[t] || [])) {
-        const prompt = (prm[t] && prm[t][item.id]) || '';
-        if (term && !(item.id + ' ' + prompt + ' ' + item.answer).toLowerCase().includes(term)) continue;
-        const cut = item.truncated ? ' <span class="warn" title="cut off by the token limit">⚠</span>' : '';
-        rows += `<div class="ball"><p><b>${TLABEL[t]}</b> / <code>${item.id}</code> ` +
-          `<span style="${heat(item.score)};float:right;padding:2px 9px;border-radius:6px;font-weight:600">${item.score.toFixed(2)}${cut}</span></p>` +
-          (prompt ? `<pre>Q: ${esc(prompt)}</pre>` : '') + `<pre>A: ${esc(item.answer) || '(empty answer)'}</pre></div>`;
-      }
-    }
-    body.innerHTML = rows || "<p class='note'>No tasks match that search.</p>";
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Model Cards — catbench Mac mini M6</title>
+<!-- SEO -->
+<meta name="description" content="Individual model profiles with per-track scores for 32 LLMs benchmarked on Apple M6 Mac mini. Sortable card view.">
+<meta name="keywords" content="local LLM benchmark, Ollama, Apple M6, Mac mini, model cards, catbench">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Model Cards — catbench Mac mini M6">
+<meta property="og:description" content="Individual model profiles with per-track scores for 32 LLMs on Apple M6 Mac mini.">
+<meta property="og:url" content="https://macmini-cat-bench.bytebellsoftware.nl/models.html">
+<meta property="og:site_name" content="catbench">
+<meta property="og:image" content="https://macmini-cat-bench.bytebellsoftware.nl/social-card.svg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Model Cards — catbench Mac mini M6">
+<meta name="twitter:description" content="Individual model profiles with per-track scores for 32 LLMs on Apple M6 Mac mini.">
+<meta name="twitter:image" content="https://macmini-cat-bench.bytebellsoftware.nl/social-card.svg">
+<link rel="canonical" href="https://macmini-cat-bench.bytebellsoftware.nl/models.html">
+<meta name="robots" content="index, follow">
+<meta name="author" content="ByteBell Software">
+<meta name="theme-color" content="#0a0a0a">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+:root {
+  --bg: #0a0a0a; --panel: #111; --ink: #e8e4de; --ink2: #555;
+  --border: #1e1e1e; --gold: #c9a84c; --green: #00e676;
+  --gold-low: rgba(201,168,76,0.07); --green-low: rgba(0,230,118,0.07);
+}
+html { color-scheme: dark; }
+body {
+  background: var(--bg); color: var(--ink);
+  font-family: 'Inter', system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  min-height: 100vh; display: flex; flex-direction: column;
+}
+a { color: inherit; text-decoration: none; }
+
+/* ── Nav ── */
+.top {
+  position: sticky; top: 0; z-index: 20;
+  background: rgba(10,10,10,0.92); backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--border);
+  display: flex; align-items: center; padding: 0 40px; height: 50px; gap: 0;
+}
+.brand {
+  font-size: 0.72rem; font-weight: 700;
+  letter-spacing: 0.18em; text-transform: uppercase;
+  color: var(--ink2); text-decoration: none; margin-right: 24px; flex-shrink: 0;
+}
+.brand:hover { color: var(--ink); }
+.nav-links { display: flex; margin-left: auto; }
+.nav-links a {
+  font-size: 0.65rem; font-weight: 600;
+  letter-spacing: 0.12em; text-transform: uppercase;
+  color: var(--ink2); text-decoration: none;
+  padding: 0 16px; height: 50px;
+  display: flex; align-items: center;
+  border-left: 1px solid var(--border);
+  transition: color 0.15s; white-space: nowrap;
+}
+.nav-links a:hover { color: var(--ink); }
+.nav-links a.active { color: var(--gold); text-shadow: 0 0 12px rgba(201,168,76,0.6); }
+.nav-links a:last-child { border-right: 1px solid var(--border); }
+@media (max-width: 768px) {
+  .top { padding: 0 16px; }
+  .brand { margin-right: 10px; }
+  .nav-links { overflow-x: auto; -webkit-overflow-scrolling: touch; scrollbar-width: none; }
+  .nav-links::-webkit-scrollbar { display: none; }
+  .nav-links a { padding: 0 10px; font-size: 0.6rem; letter-spacing: 0.08em; }
+}
+
+
+/* ── Hero ── */
+.hero {
+  padding: 52px 40px 36px;
+  border-bottom: 1px solid var(--border);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='52'%3E%3Cpolygon points='30,1 59,15 59,37 30,51 1,37 1,15' fill='none' stroke='%2300e676' stroke-width='0.5' opacity='0.04'/%3E%3C/svg%3E");
+  background-size: 60px 52px;
+  position: relative; overflow: hidden;
+}
+.hero::before {
+  content: '';
+  position: absolute; top: 0; left: 0; right: 0; bottom: 0;
+  background:
+    radial-gradient(ellipse at 10% 50%, rgba(0,230,118,0.05) 0%, transparent 55%),
+    radial-gradient(ellipse at 90% 50%, rgba(201,168,76,0.07) 0%, transparent 55%);
+  pointer-events: none;
+}
+.hero-inner { position: relative; }
+.eyebrow {
+  font-size: 0.62rem; font-weight: 600; letter-spacing: 0.22em;
+  text-transform: uppercase; color: var(--ink2); margin-bottom: 12px;
+}
+.hero h1 {
+  font-size: clamp(2.2rem, 5vw, 3.8rem); font-weight: 300;
+  letter-spacing: -0.03em; line-height: 1;
+}
+.hero h1 strong { color: var(--gold); font-weight: 700; }
+
+/* ── Controls ── */
+.controls {
+  padding: 20px 40px; border-bottom: 1px solid var(--border);
+  display: flex; align-items: center; gap: 16px; flex-wrap: wrap;
+}
+.search-wrap {
+  position: relative; flex: 1; min-width: 200px; max-width: 340px;
+}
+.search-wrap input {
+  width: 100%; background: var(--panel); border: 1px solid var(--border);
+  color: var(--ink); font-family: inherit; font-size: 0.75rem;
+  padding: 8px 14px 8px 36px; outline: none; transition: border-color 0.15s;
+}
+.search-wrap input:focus { border-color: #333; }
+.search-icon {
+  position: absolute; left: 11px; top: 50%; transform: translateY(-50%);
+  width: 14px; height: 14px; opacity: 0.3; pointer-events: none;
+}
+.sort-btns { display: flex; gap: 6px; flex-wrap: wrap; }
+.sort-btn {
+  font-size: 0.6rem; font-weight: 600; letter-spacing: 0.1em;
+  text-transform: uppercase; color: var(--ink2);
+  padding: 6px 12px; border: 1px solid var(--border); cursor: pointer;
+  background: none; font-family: inherit; transition: color 0.12s, border-color 0.12s;
+}
+.sort-btn:hover { color: var(--ink); border-color: #333; }
+.sort-btn.active { color: var(--gold); border-color: rgba(201,168,76,0.4); background: var(--gold-low); }
+.count {
+  font-size: 0.65rem; font-weight: 500; letter-spacing: 0.08em;
+  color: var(--ink2); margin-left: auto;
+}
+
+/* ── Grid ── */
+.grid-wrap { padding: 32px 40px 60px; }
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 16px;
+}
+
+/* ── Card ── */
+.card {
+  background: var(--panel); border: 1px solid var(--border);
+  padding: 20px; display: flex; flex-direction: column; gap: 14px;
+  transition: border-color 0.15s, box-shadow 0.15s;
+  position: relative; overflow: hidden;
+}
+.card:hover {
+  border-color: rgba(201,168,76,0.25);
+  box-shadow: 0 0 24px rgba(201,168,76,0.07);
+}
+.card.top1 { border-color: rgba(201,168,76,0.4); background: rgba(201,168,76,0.04); }
+.card.top2 { border-color: rgba(180,180,180,0.25); }
+.card.top3 { border-color: rgba(160,96,48,0.3); }
+
+.card-header { display: flex; align-items: flex-start; justify-content: space-between; gap: 8px; }
+.card-rank {
+  font-size: 0.55rem; font-weight: 700; letter-spacing: 0.08em;
+  color: var(--ink2); flex-shrink: 0;
+}
+.card-rank.r1 { color: var(--gold); }
+.card-rank.r2 { color: #aaa; }
+.card-rank.r3 { color: #a06030; }
+
+.card-name {
+  font-size: 0.78rem; font-weight: 600; color: var(--ink);
+  line-height: 1.3; word-break: break-word; flex: 1;
+}
+
+.card-mean {
+  font-size: 2rem; font-weight: 300; letter-spacing: -0.04em;
+  color: var(--gold); line-height: 1;
+}
+.card-mean span { font-size: 0.75rem; font-weight: 500; color: var(--ink2); letter-spacing: 0; }
+.card.top1 .card-mean { text-shadow: 0 0 24px rgba(201,168,76,0.4); }
+
+/* track bars */
+.tracks { display: flex; flex-direction: column; gap: 4px; }
+.track-row {
+  display: grid; grid-template-columns: 32px 1fr 32px; align-items: center; gap: 5px;
+}
+.track-label {
+  font-size: 0.52rem; font-weight: 600; letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink2); text-align: right; white-space: nowrap;
+}
+.track-label.sec { color: rgba(0,230,118,0.6); }
+.track-bar-bg { height: 3px; background: #1a1a1a; overflow: hidden; }
+.track-bar-fill { height: 100%; }
+.track-bar-fill.gold { background: var(--gold); }
+.track-bar-fill.green { background: var(--green); }
+.track-score {
+  font-size: 0.52rem; color: var(--ink2);
+}
+.track-score.sec { color: rgba(0,230,118,0.5); }
+
+/* footer */
+footer {
+  padding: 20px 40px; border-top: 1px solid var(--border);
+  font-size: 0.6rem; color: #2a2a2a; letter-spacing: 0.06em;
+  display: flex; justify-content: space-between; gap: 8px; flex-wrap: wrap;
+}
+
+/* scrollbar */
+::-webkit-scrollbar { width: 4px; height: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #2a2a2a; }
+::-webkit-scrollbar-thumb:hover { background: var(--gold); }
+
+@media (max-width: 768px) {
+    .hero { padding: 32px 20px 24px; }
+  .controls { padding: 14px 20px; }
+  .grid-wrap { padding: 20px 16px 40px; }
+}
+</style>
+</head>
+<body>
+
+<div class="top">
+  <a class="brand" href="index.html">catbench</a>
+  <div class="nav-links">
+    <a href="index.html">Home</a>
+    <a href="radar.html">Radar</a>
+    <a href="leaderboard.html">Leaderboard</a>
+    <a href="models.html" class="active">Models</a>
+    <a href="about.html">About</a>
+    <a href="https://github.com/Hackercat-git/macmini-cat-bench">GitHub</a>
+  </div>
+</div>
+
+<div class="hero">
+  <div class="hero-inner">
+    <div class="eyebrow">Model Profiles · Mac mini · Apple M6 · 32 GB</div>
+    <h1>Model <strong>Cards</strong></h1>
+  </div>
+</div>
+
+<div class="controls">
+  <div class="search-wrap">
+    <svg class="search-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5">
+      <circle cx="6.5" cy="6.5" r="4.5"/><line x1="10.5" y1="10.5" x2="14" y2="14"/>
+    </svg>
+    <input type="text" id="search" placeholder="Filter models…" autocomplete="off">
+  </div>
+  <div class="sort-btns">
+    <button class="sort-btn active" data-sort="mean">Mean</button>
+    <button class="sort-btn" data-sort="name">Name</button>
+    <button class="sort-btn" data-sort="cybersecurity">CYB</button>
+    <button class="sort-btn" data-sort="coding">COD</button>
+    <button class="sort-btn" data-sort="reasoning">RSN</button>
+  </div>
+  <span class="count" id="count">— models</span>
+</div>
+
+<div class="grid-wrap">
+  <div class="grid" id="grid"></div>
+</div>
+
+<footer>
+  <span>macmini-cat-bench · bytebellsoftware.nl</span>
+  <span id="run-id"></span>
+</footer>
+
+<script>
+const SEC = ['cybersecurity','pentest','secdev'];
+const TRACK_SHORT = {
+  coding:'COD', cybersecurity:'CYB', daily:'DAY', dutch:'NL',
+  hard:'HARD', honesty:'HON', longcontext:'LC', pentest:'PEN',
+  reasoning:'RSN', scenario:'SCN', secdev:'SEC', standard:'STD', tools:'TOOL'
+};
+
+function displayName(n) {
+  return n
+    .replace(/^hf\.co\/[^/]+\//,'')
+    .replace(/^mlx-community\//,'')
+    .replace(/^FrostWolfAI\//,'')
+    .replace(/^Qwen\//,'')
+    .replace(/^QuantFactory\//,'')
+    .replace(/-GGUF:[A-Z0-9_]+$/,'')
+    .replace(/:latest$/,'')
+    .replace(/_/g,' ');
+}
+
+let models = [], tracks = [], sortKey = 'mean', sortDir = -1;
+
+function sorted() {
+  const q = document.getElementById('search').value.toLowerCase().trim();
+  let list = q ? models.filter(m => m.name.toLowerCase().includes(q) || displayName(m.name).toLowerCase().includes(q)) : models;
+  return [...list].sort((a,b) => {
+    let av, bv;
+    if (sortKey === 'mean') { av = a.mean; bv = b.mean; }
+    else if (sortKey === 'name') { av = displayName(a.name); bv = displayName(b.name); return av < bv ? sortDir : av > bv ? -sortDir : 0; }
+    else { av = a.scores[sortKey] ?? -1; bv = b.scores[sortKey] ?? -1; }
+    return (av - bv) * sortDir;
+  });
+}
+
+function renderGrid() {
+  const list = sorted();
+  document.getElementById('count').textContent = `${list.length} model${list.length!==1?'s':''}`;
+  const grid = document.getElementById('grid');
+
+  // Global rank by mean (for badges)
+  const rankMap = {};
+  [...models].sort((a,b)=>b.mean-a.mean).forEach((m,i)=>{ rankMap[m.name]=i+1; });
+
+  grid.innerHTML = list.map(m => {
+    const rank = rankMap[m.name];
+    const rClass = rank===1?'r1':rank===2?'r2':rank===3?'r3':'';
+    const cardClass = rank===1?'top1':rank===2?'top2':rank===3?'top3':'';
+    const rLabel = rank===1?'★ #1':rank===2?'#2':rank===3?'#3':`#${rank}`;
+
+    const trackRows = tracks.map(t => {
+      const v = m.scores[t];
+      const pct = v != null ? Math.round(v*100) : 0;
+      const isSec = SEC.includes(t);
+      return `<div class="track-row">
+        <span class="track-label${isSec?' sec':''}">${TRACK_SHORT[t]||t}</span>
+        <div class="track-bar-bg"><div class="track-bar-fill ${isSec?'green':'gold'}" style="width:${pct}%"></div></div>
+        <span class="track-score${isSec?' sec':''}">${v!=null?v.toFixed(2):'—'}</span>
+      </div>`;
+    }).join('');
+
+    return `<div class="card ${cardClass}">
+      <div class="card-header">
+        <div class="card-name">${displayName(m.name)}</div>
+        <div class="card-rank ${rClass}">${rLabel}</div>
+      </div>
+      <div class="card-mean">${m.mean.toFixed(2)}<span> mean</span></div>
+      <div class="tracks">${trackRows}</div>
+    </div>`;
+  }).join('');
+}
+
+document.getElementById('search').addEventListener('input', renderGrid);
+document.querySelectorAll('.sort-btn').forEach(btn => {
+  btn.addEventListener('click', () => {
+    const k = btn.dataset.sort;
+    if (sortKey === k) { sortDir *= -1; }
+    else { sortKey = k; sortDir = k === 'name' ? 1 : -1; }
+    document.querySelectorAll('.sort-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    renderGrid();
+  });
+});
+
+async function init() {
+  try {
+    const data = await fetch('results.json').then(r => r.json());
+    document.getElementById('run-id').textContent = data.run || '';
+    tracks = data.tracks || [];
+    models = Object.entries(data.models || {}).map(([name, td]) => {
+      const scores = {};
+      tracks.forEach(t => { scores[t] = (td[t] && td[t].mean != null) ? td[t].mean : null; });
+      const vals = Object.values(scores).filter(v => v != null);
+      const mean = vals.length ? vals.reduce((a,b) => a+b, 0) / vals.length : 0;
+      return { name, scores, mean };
+    });
+    renderGrid();
+  } catch(e) {
+    document.getElementById('grid').innerHTML = '<p style="color:#444;padding:40px">Could not load results.json</p>';
   }
-  function esc(s) { const d = document.createElement('div'); d.textContent = s; return d.innerHTML; }
-  sel.addEventListener('change', render); q.addEventListener('input', render);
-  render();
-})();
-</script></head><body><header class="top"><div class="in"><a class="brand" href="index.html"><i></i><span>macmini-cat-bench</span></a><nav><a href="index.html">Results</a><a href="models.html" class="on">Models</a><a href="hairball.html">Hairball</a><a href="vote.html">Blind vote</a><a href="https://github.com/Hackercat-git/macmini-cat-bench">GitHub</a></nav></div></header><main><h1>Models</h1><p class='sub'>Every task, grouped by track, for one model at a time — the mean score across seeds and the first answer, verbatim. Compare this against the leaderboard average to see <i>why</i> a model scored what it did.</p><div class='toolbar'><select id='msel' aria-label='Model'></select><input id='tq' type='search' placeholder='Search tasks or answers…' aria-label='Search tasks'></div><div id='mhead'></div><div class='balls' id='mbody' style='margin-top:14px'></div></main></body></html>
+}
+init();
+</script>
+</body>
+</html>

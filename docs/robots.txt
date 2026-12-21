@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /answers.json
+Disallow: /prompts.json
+
+Sitemap: https://macmini-cat-bench.bytebellsoftware.nl/sitemap.xml

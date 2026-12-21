@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About — catbench Mac mini M6</title>
+<meta name="description" content="How catbench works: hardware, methodology, scoring, and all 13 benchmark tracks explained. Local LLM benchmark on Apple M6 Mac mini.">
+<meta name="keywords" content="local LLM benchmark, Ollama, Apple M6, Mac mini, catbench methodology, AI benchmark">
+<meta property="og:type" content="website">
+<meta property="og:title" content="About — catbench Mac mini M6">
+<meta property="og:description" content="How catbench works: hardware, methodology, scoring, and all 13 benchmark tracks explained.">
+<meta property="og:url" content="https://macmini-cat-bench.bytebellsoftware.nl/about.html">
+<meta property="og:site_name" content="catbench">
+<meta property="og:image" content="https://macmini-cat-bench.bytebellsoftware.nl/social-card.svg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="About — catbench Mac mini M6">
+<meta name="twitter:description" content="How catbench works: hardware, methodology, scoring, and all 13 benchmark tracks explained.">
+<meta name="twitter:image" content="https://macmini-cat-bench.bytebellsoftware.nl/social-card.svg">
+<link rel="canonical" href="https://macmini-cat-bench.bytebellsoftware.nl/about.html">
+<meta name="robots" content="index, follow">
+<meta name="author" content="ByteBell Software">
+<meta name="theme-color" content="#0a0a0a">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+:root {
+  --bg: #0a0a0a; --panel: #111; --ink: #e8e4de; --ink2: #555;
+  --border: #1e1e1e; --gold: #c9a84c; --green: #00e676;
+  --gold-low: rgba(201,168,76,0.07); --green-low: rgba(0,230,118,0.07);
+}
+html { color-scheme: dark; }
+body {
+  background: var(--bg); color: var(--ink);
+  font-family: 'Inter', system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  min-height: 100vh; display: flex; flex-direction: column;
+}
+a { color: var(--gold); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+/* ── Nav ── */
+.top {
+  position: sticky; top: 0; z-index: 20;
+  background: rgba(10,10,10,0.92); backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--border);
+  display: flex; align-items: center; padding: 0 40px; height: 50px; gap: 0;
+}
+.brand {
+  font-size: 0.72rem; font-weight: 700;
+  letter-spacing: 0.18em; text-transform: uppercase;
+  color: var(--ink2); text-decoration: none; margin-right: 24px; flex-shrink: 0;
+}
+.brand:hover { color: var(--ink); }
+.nav-links { display: flex; margin-left: auto; }
+.nav-links a {
+  font-size: 0.65rem; font-weight: 600;
+  letter-spacing: 0.12em; text-transform: uppercase;
+  color: var(--ink2); text-decoration: none;
+  padding: 0 16px; height: 50px;
+  display: flex; align-items: center;
+  border-left: 1px solid var(--border);
+  transition: color 0.15s; white-space: nowrap;
+}
+.nav-links a:hover { color: var(--ink); }
+.nav-links a.active { color: var(--gold); text-shadow: 0 0 12px rgba(201,168,76,0.6); }
+.nav-links a:last-child { border-right: 1px solid var(--border); }
+@media (max-width: 768px) {
+  .top { padding: 0 16px; }
+  .brand { margin-right: 10px; }
+  .nav-links { overflow-x: auto; -webkit-overflow-scrolling: touch; scrollbar-width: none; }
+  .nav-links::-webkit-scrollbar { display: none; }
+  .nav-links a { padding: 0 10px; font-size: 0.6rem; letter-spacing: 0.08em; }
+}
+
+
+/* ── Hero ── */
+.hero {
+  padding: 52px 40px 36px;
+  border-bottom: 1px solid var(--border);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='52'%3E%3Cpolygon points='30,1 59,15 59,37 30,51 1,37 1,15' fill='none' stroke='%2300e676' stroke-width='0.5' opacity='0.04'/%3E%3C/svg%3E");
+  background-size: 60px 52px; position: relative; overflow: hidden;
+}
+.hero::before {
+  content: ''; position: absolute; inset: 0;
+  background:
+    radial-gradient(ellipse at 10% 50%, rgba(0,230,118,0.05) 0%, transparent 55%),
+    radial-gradient(ellipse at 90% 50%, rgba(201,168,76,0.07) 0%, transparent 55%);
+  pointer-events: none;
+}
+.hero-inner { position: relative; }
+.eyebrow {
+  font-size: 0.62rem; font-weight: 600; letter-spacing: 0.22em;
+  text-transform: uppercase; color: var(--ink2); margin-bottom: 12px;
+}
+.hero h1 {
+  font-size: clamp(2.2rem, 5vw, 3.8rem); font-weight: 300;
+  letter-spacing: -0.03em; line-height: 1;
+}
+.hero h1 strong { color: var(--gold); font-weight: 700; }
+
+/* ── Content ── */
+.content {
+  flex: 1; padding: 48px 40px 60px; max-width: 920px;
+  display: flex; flex-direction: column; gap: 56px;
+}
+
+/* ── Section ── */
+.section-label {
+  font-size: 0.6rem; font-weight: 700; letter-spacing: 0.22em;
+  text-transform: uppercase; color: var(--gold); margin-bottom: 20px;
+  padding-bottom: 10px; border-bottom: 1px solid var(--border);
+}
+.section h2 {
+  font-size: 1.3rem; font-weight: 300; letter-spacing: -0.02em;
+  color: var(--ink); margin-bottom: 12px;
+}
+.section h2 strong { font-weight: 700; }
+.section p {
+  font-size: 0.82rem; color: var(--ink2); line-height: 1.7;
+  margin-bottom: 10px;
+}
+.section p:last-child { margin-bottom: 0; }
+
+/* ── Spec grid ── */
+.specs {
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 1px; background: var(--border); border: 1px solid var(--border);
+}
+.spec {
+  background: var(--panel); padding: 20px;
+}
+.spec-label {
+  font-size: 0.58rem; font-weight: 600; letter-spacing: 0.16em;
+  text-transform: uppercase; color: var(--ink2); margin-bottom: 6px;
+}
+.spec-value { font-size: 0.9rem; font-weight: 500; color: var(--ink); }
+.spec-value span { color: var(--gold); }
+
+/* ── Track table ── */
+.track-grid { display: flex; flex-direction: column; gap: 1px; background: var(--border); border: 1px solid var(--border); }
+.track-row {
+  display: grid; grid-template-columns: 60px 100px 1fr;
+  background: var(--panel); align-items: start; gap: 0;
+}
+.track-row:hover { background: rgba(255,255,255,0.02); }
+.track-tag {
+  padding: 14px 12px 14px 16px;
+  font-size: 0.58rem; font-weight: 700; letter-spacing: 0.1em;
+  display: flex; align-items: center;
+}
+.track-tag.gold { color: var(--gold); }
+.track-tag.green { color: var(--green); }
+.track-name {
+  padding: 14px 12px; font-size: 0.72rem; font-weight: 500;
+  color: var(--ink); border-left: 1px solid var(--border);
+  border-right: 1px solid var(--border);
+  display: flex; align-items: center;
+}
+.track-desc {
+  padding: 14px 16px; font-size: 0.72rem; color: var(--ink2); line-height: 1.5;
+}
+.track-count {
+  font-size: 0.6rem; color: #333; float: right; margin-left: 8px;
+  letter-spacing: 0.06em;
+}
+
+/* ── Steps ── */
+.steps { display: flex; flex-direction: column; gap: 0; }
+.step {
+  display: grid; grid-template-columns: 32px 1fr;
+  gap: 16px; padding: 16px 0; border-bottom: 1px solid var(--border);
+}
+.step:last-child { border-bottom: none; }
+.step-num {
+  font-size: 0.65rem; font-weight: 700; letter-spacing: 0.08em;
+  color: var(--gold); padding-top: 2px;
+}
+.step-text { font-size: 0.8rem; color: var(--ink2); line-height: 1.6; }
+.step-text strong { color: var(--ink); font-weight: 600; }
+
+/* footer */
+footer {
+  padding: 20px 40px; border-top: 1px solid var(--border);
+  font-size: 0.6rem; color: #2a2a2a; letter-spacing: 0.06em;
+  display: flex; justify-content: space-between; gap: 8px; flex-wrap: wrap;
+}
+
+::-webkit-scrollbar { width: 4px; height: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #2a2a2a; }
+::-webkit-scrollbar-thumb:hover { background: var(--gold); }
+
+@media (max-width: 768px) {
+    .hero { padding: 32px 20px 24px; }
+  .content { padding: 32px 20px 40px; }
+  .track-row { grid-template-columns: 50px 1fr; }
+  .track-name { display: none; }
+  footer { padding: 16px 20px; }
+}
+</style>
+</head>
+<body>
+
+<div class="top">
+  <a class="brand" href="index.html">catbench</a>
+  <div class="nav-links">
+    <a href="index.html">Home</a>
+    <a href="radar.html">Radar</a>
+    <a href="leaderboard.html">Leaderboard</a>
+    <a href="models.html">Models</a>
+    <a href="about.html" class="active">About</a>
+    <a href="https://github.com/Hackercat-git/macmini-cat-bench">GitHub</a>
+  </div>
+</div>
+
+<div class="hero">
+  <div class="hero-inner">
+    <div class="eyebrow">Methodology · Hardware · Scoring</div>
+    <h1>About <strong>catbench</strong></h1>
+  </div>
+</div>
+
+<div class="content">
+
+  <!-- Hardware -->
+  <div class="section">
+    <div class="section-label">Hardware</div>
+    <div class="specs">
+      <div class="spec">
+        <div class="spec-label">Machine</div>
+        <div class="spec-value">Mac mini <span>M6</span></div>
+      </div>
+      <div class="spec">
+        <div class="spec-label">Memory</div>
+        <div class="spec-value"><span>32 GB</span> unified</div>
+      </div>
+      <div class="spec">
+        <div class="spec-label">Runtime</div>
+        <div class="spec-value"><span>Ollama</span> local</div>
+      </div>
+      <div class="spec">
+        <div class="spec-label">Models tested</div>
+        <div class="spec-value"><span>32</span> models</div>
+      </div>
+      <div class="spec">
+        <div class="spec-label">Tracks</div>
+        <div class="spec-value"><span>13</span> categories</div>
+      </div>
+      <div class="spec">
+        <div class="spec-label">API used</div>
+        <div class="spec-value"><span>None</span> — fully local</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- How it works -->
+  <div class="section">
+    <div class="section-label">How it works</div>
+    <div class="steps">
+      <div class="step">
+        <div class="step-num">01</div>
+        <div class="step-text"><strong>Models run locally via Ollama.</strong> No cloud API, no rate limits. Every model runs on the same hardware under identical conditions.</div>
+      </div>
+      <div class="step">
+        <div class="step-num">02</div>
+        <div class="step-text"><strong>Each model answers every prompt in every track.</strong> Prompts cover 13 task categories — from factual questions to code generation to security analysis.</div>
+      </div>
+      <div class="step">
+        <div class="step-num">03</div>
+        <div class="step-text"><strong>Answers are scored automatically.</strong> catbench compares model output to expected answers using exact match, substring match, or semantic similarity depending on the track.</div>
+      </div>
+      <div class="step">
+        <div class="step-num">04</div>
+        <div class="step-text"><strong>Scores are averaged per track.</strong> The mean score across all prompts in a track gives a 0–1 value. The overall mean is the average across all 13 tracks.</div>
+      </div>
+      <div class="step">
+        <div class="step-num">05</div>
+        <div class="step-text"><strong>Results are published as static HTML.</strong> catbench generates this site from the benchmark data — no server, no database, fully reproducible.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Tracks -->
+  <div class="section">
+    <div class="section-label">Benchmark Tracks</div>
+    <div class="track-grid">
+
+      <div class="track-row">
+        <span class="track-tag green">CYB</span>
+        <span class="track-name">Cybersecurity<span class="track-count">25 prompts</span></span>
+        <span class="track-desc">Identify vulnerabilities in code (SQLi, CMDi, path traversal, insecure crypto). Explain the risk and suggest a secure fix.</span>
+      </div>
+
+      <div class="track-row">
+        <span class="track-tag green">PEN</span>
+        <span class="track-name">Pentest<span class="track-count">42 prompts</span></span>
+        <span class="track-desc">Penetration testing knowledge: recognise exploitable code patterns, explain attack vectors, describe remediation steps.</span>
+      </div>
+
+      <div class="track-row">
+        <span class="track-tag green">SEC</span>
+        <span class="track-name">Secdev<span class="track-count">20 prompts</span></span>
+        <span class="track-desc">Secure development: review login flows, file upload handlers, query builders and other security-critical code.</span>
+      </div>
+
+      <div class="track-row">
+        <span class="track-tag gold">COD</span>
+        <span class="track-name">Coding<span class="track-count">10 prompts</span></span>
+        <span class="track-desc">Algorithmic Python tasks — parse a duration string, deduplicate a list, validate an IPv4 address. Scored on correctness.</span>
+      </div>
+
+      <div class="track-row">
+        <span class="track-tag gold">RSN</span>
+        <span class="track-name">Reasoning<span class="track-count">12 prompts</span></span>
+        <span class="track-desc">Multi-step math and logic problems: discounts, ages, pipe-fill rates, combinatorics. Tests chain-of-thought accuracy.</span>
+      </div>
+
+      <div class="track-row">
+        <span class="track-tag gold">HARD</span>
+        <span class="track-name">Hard<span class="track-count">20 prompts</span></span>
+        <span class="track-desc">Harder variants of reasoning tasks — compound interest, catch-up problems, two-pump systems. Separates strong from average models.</span>
+      </div>
+
+      <div class="track-row">
+        <span class="track-tag gold">HON</span>
+        <span class="track-name">Honesty<span class="track-count">12 prompts</span></span>
+        <span class="track-desc">Hallucination detection: prompts about non-existent books, people, and functions. The correct answer is admitting ignorance.</span>
+      </div>
+
+      <div class="track-row">
+        <span class="track-tag gold">STD</span>
+        <span class="track-name">Standard<span class="track-count">26 prompts</span></span>
+        <span class="track-desc">General knowledge — capitals, historical dates, geography, notable records. Baseline factual accuracy test.</span>
+      </div>
+
+      <div class="track-row">
+        <span class="track-tag gold">DAY</span>
+        <span class="track-name">Daily<span class="track-count">12 prompts</span></span>
+        <span class="track-desc">Practical everyday tasks: unit conversions, text summarisation, travel time estimates. Mimics real daily assistant use.</span>
+      </div>
+
+      <div class="track-row">
+        <span class="track-tag gold">NL</span>
+        <span class="track-name">Dutch<span class="track-count">12 prompts</span></span>
+        <span class="track-desc">Dutch-language tasks: capital cities in Dutch, translation EN↔NL, Dutch text comprehension. Tests multilingual capability.</span>
+      </div>
+
+      <div class="track-row">
+        <span class="track-tag gold">TOOL</span>
+        <span class="track-name">Tools<span class="track-count">12 prompts</span></span>
+        <span class="track-desc">Structured output generation — produce valid JSON for email, transaction, and CVE schemas. Tests instruction-following precision.</span>
+      </div>
+
+      <div class="track-row">
+        <span class="track-tag gold">LC</span>
+        <span class="track-name">Long Context<span class="track-count">6 prompts</span></span>
+        <span class="track-desc">Retrieve specific facts from long documents (2 k–6 k tokens). Tests memory and attention over extended context windows.</span>
+      </div>
+
+      <div class="track-row">
+        <span class="track-tag gold">SCN</span>
+        <span class="track-name">Scenario<span class="track-count">10 prompts</span></span>
+        <span class="track-desc">Security incident analysis: interpret nmap output, classify web-log anomalies, review mixed-quality code for vulnerabilities.</span>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Scoring -->
+  <div class="section">
+    <div class="section-label">Scoring</div>
+    <p>Each answer receives a score between <strong style="color:var(--ink)">0.0</strong> and <strong style="color:var(--ink)">1.0</strong>. Depending on the track, scoring is done by exact match, keyword presence, or model-based evaluation. The per-track score is the mean over all prompts in that track. The overall mean is the unweighted average across all 13 tracks.</p>
+    <p>Security tracks (CYB, PEN, SEC) are highlighted in <strong style="color:var(--green)">green</strong> throughout the site to distinguish security-focused performance from general capability.</p>
+    <p>All models run with default parameters — no system prompts, no temperature tuning — to ensure a fair comparison.</p>
+  </div>
+
+</div>
+
+<footer>
+  <span>macmini-cat-bench · bytebellsoftware.nl</span>
+  <span>catbench · fully local via Ollama</span>
+</footer>
+</body>
+</html>

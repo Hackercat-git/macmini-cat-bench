@@ -1,0 +1,393 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Leaderboard — catbench Mac mini M6</title>
+<!-- SEO -->
+<meta name="description" content="Full ranking of 32 local language models by mean score across 13 benchmark tracks on Apple M6 Mac mini. Sortable, filterable.">
+<meta name="keywords" content="local LLM benchmark, Ollama, Apple M6, Mac mini, cybersecurity AI, language model comparison, catbench">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Leaderboard — catbench Mac mini M6">
+<meta property="og:description" content="Full ranking of 32 local language models by mean score across 13 benchmark tracks on Apple M6 Mac mini.">
+<meta property="og:url" content="https://macmini-cat-bench.bytebellsoftware.nl/leaderboard.html">
+<meta property="og:site_name" content="catbench">
+<meta property="og:image" content="https://macmini-cat-bench.bytebellsoftware.nl/social-card.svg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Leaderboard — catbench Mac mini M6">
+<meta name="twitter:description" content="Full ranking of 32 local language models by mean score across 13 benchmark tracks on Apple M6 Mac mini.">
+<meta name="twitter:image" content="https://macmini-cat-bench.bytebellsoftware.nl/social-card.svg">
+<link rel="canonical" href="https://macmini-cat-bench.bytebellsoftware.nl/leaderboard.html">
+<meta name="robots" content="index, follow">
+<meta name="author" content="ByteBell Software">
+<meta name="theme-color" content="#0a0a0a">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+:root {
+  --bg: #0a0a0a; --panel: #111; --ink: #e8e4de; --ink2: #555;
+  --border: #1e1e1e; --gold: #c9a84c; --green: #00e676;
+  --gold-low: rgba(201,168,76,0.07); --green-low: rgba(0,230,118,0.07);
+}
+html { color-scheme: dark; }
+body {
+  background: var(--bg); color: var(--ink);
+  font-family: 'Inter', system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  min-height: 100vh; display: flex; flex-direction: column;
+}
+a { color: inherit; text-decoration: none; }
+
+/* ── Nav ── */
+.top {
+  position: sticky; top: 0; z-index: 20;
+  background: rgba(10,10,10,0.92); backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--border);
+  display: flex; align-items: center; padding: 0 40px; height: 50px; gap: 0;
+}
+.brand {
+  font-size: 0.72rem; font-weight: 700;
+  letter-spacing: 0.18em; text-transform: uppercase;
+  color: var(--ink2); text-decoration: none; margin-right: 24px; flex-shrink: 0;
+}
+.brand:hover { color: var(--ink); }
+.nav-links { display: flex; margin-left: auto; }
+.nav-links a {
+  font-size: 0.65rem; font-weight: 600;
+  letter-spacing: 0.12em; text-transform: uppercase;
+  color: var(--ink2); text-decoration: none;
+  padding: 0 16px; height: 50px;
+  display: flex; align-items: center;
+  border-left: 1px solid var(--border);
+  transition: color 0.15s; white-space: nowrap;
+}
+.nav-links a:hover { color: var(--ink); }
+.nav-links a.active { color: var(--gold); text-shadow: 0 0 12px rgba(201,168,76,0.6); }
+.nav-links a:last-child { border-right: 1px solid var(--border); }
+@media (max-width: 768px) {
+  .top { padding: 0 16px; }
+  .brand { margin-right: 10px; }
+  .nav-links { overflow-x: auto; -webkit-overflow-scrolling: touch; scrollbar-width: none; }
+  .nav-links::-webkit-scrollbar { display: none; }
+  .nav-links a { padding: 0 10px; font-size: 0.6rem; letter-spacing: 0.08em; }
+}
+
+
+/* ── Hero ── */
+.hero {
+  padding: 52px 40px 36px;
+  border-bottom: 1px solid var(--border);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='52'%3E%3Cpolygon points='30,1 59,15 59,37 30,51 1,37 1,15' fill='none' stroke='%2300e676' stroke-width='0.5' opacity='0.04'/%3E%3C/svg%3E");
+  background-size: 60px 52px;
+  position: relative; overflow: hidden;
+}
+.hero::before {
+  content: '';
+  position: absolute; top: 0; left: 0; right: 0; bottom: 0;
+  background:
+    radial-gradient(ellipse at 10% 50%, rgba(0,230,118,0.05) 0%, transparent 55%),
+    radial-gradient(ellipse at 90% 50%, rgba(201,168,76,0.07) 0%, transparent 55%);
+  pointer-events: none;
+}
+.hero-inner { position: relative; max-width: 1400px; }
+.eyebrow {
+  font-size: 0.62rem; font-weight: 600; letter-spacing: 0.22em;
+  text-transform: uppercase; color: var(--ink2); margin-bottom: 12px;
+}
+.hero h1 {
+  font-size: clamp(2.2rem, 5vw, 3.8rem); font-weight: 300;
+  letter-spacing: -0.03em; line-height: 1;
+  color: var(--ink);
+}
+.hero h1 strong { color: var(--gold); font-weight: 700; }
+
+/* ── Controls ── */
+.controls {
+  padding: 16px 40px; border-bottom: 1px solid var(--border);
+  display: flex; align-items: center; gap: 16px; flex-wrap: wrap;
+  position: sticky; top: 50px; z-index: 10;
+  background: rgba(10,10,10,0.96); backdrop-filter: blur(12px);
+}
+.search-wrap {
+  position: relative; flex: 1; min-width: 200px; max-width: 340px;
+}
+.search-wrap input {
+  width: 100%; background: var(--panel); border: 1px solid var(--border);
+  color: var(--ink); font-family: inherit; font-size: 0.75rem;
+  padding: 8px 14px 8px 36px; outline: none; transition: border-color 0.15s;
+}
+.search-wrap input:focus { border-color: #333; }
+.search-icon {
+  position: absolute; left: 11px; top: 50%; transform: translateY(-50%);
+  width: 14px; height: 14px; opacity: 0.3; pointer-events: none;
+}
+.count {
+  font-size: 0.65rem; font-weight: 500; letter-spacing: 0.08em;
+  color: var(--ink2);
+}
+.hint {
+  font-size: 0.6rem; letter-spacing: 0.06em; color: #333;
+  margin-left: auto;
+}
+
+/* ── Table wrap ── */
+.table-scroll {
+  flex: 1; overflow-x: auto;
+  padding: 0 40px 60px;
+}
+table {
+  border-collapse: separate; border-spacing: 0;
+  width: 100%; min-width: 900px; font-size: 0.72rem;
+}
+/* sticky columns */
+.col-rank { position: sticky; left: 0; z-index: 3; min-width: 42px; }
+.col-model { position: sticky; left: 42px; z-index: 3; min-width: 200px; max-width: 260px; }
+thead th.col-rank, thead th.col-model { z-index: 4; }
+
+thead th {
+  background: #0d0d0d; border-bottom: 2px solid var(--border);
+  padding: 12px 10px; font-size: 0.65rem; font-weight: 600;
+  letter-spacing: 0.1em; text-transform: uppercase;
+  color: var(--ink2); text-align: left; cursor: pointer;
+  user-select: none; white-space: nowrap;
+  position: sticky; top: 116px; z-index: 2;
+  transition: color 0.12s;
+}
+thead th:hover { color: var(--ink); }
+thead th.sorted { color: var(--gold); }
+thead th.sorted-green { color: var(--green); }
+.sort-arrow { margin-left: 4px; opacity: 0.5; }
+thead th.sorted .sort-arrow,
+thead th.sorted-green .sort-arrow { opacity: 1; }
+
+tbody tr { transition: background 0.1s; }
+tbody tr:hover td { background: rgba(255,255,255,0.025); }
+tbody tr:hover td.col-rank, tbody tr:hover td.col-model { background: #0f0f0f; }
+tbody tr.row-top td { background: var(--gold-low) !important; }
+
+td {
+  padding: 11px 10px; border-bottom: 1px solid #161616;
+  vertical-align: middle; background: var(--bg);
+  font-variant-numeric: tabular-nums;
+}
+td.col-rank { background: var(--bg); color: var(--ink2); font-size: 0.65rem; text-align: center; padding: 9px 6px; }
+td.col-model { background: var(--bg); font-size: 0.75rem; font-weight: 500; color: var(--ink); padding-right: 16px; }
+td.col-model .model-name {
+  display: block; overflow: hidden; text-overflow: ellipsis;
+  white-space: nowrap; max-width: 240px;
+}
+
+/* mean bar */
+.col-mean { min-width: 110px; }
+.mean-wrap { display: flex; align-items: center; gap: 7px; }
+.mean-bar-bg {
+  flex: 1; height: 3px; background: #1a1a1a; overflow: hidden;
+}
+.mean-bar-fill { height: 100%; background: var(--gold); }
+.mean-num { font-size: 0.7rem; font-weight: 600; color: var(--gold); min-width: 34px; }
+.mean-num.top3 { color: var(--gold); text-shadow: 0 0 10px rgba(201,168,76,0.5); }
+
+/* track cells */
+.cell-score { font-size: 0.72rem; color: #aaa; font-variant-numeric: tabular-nums; }
+.cell-null { color: #2a2a2a; font-size: 0.65rem; }
+
+/* rank badges */
+.rank-badge { font-size: 0.55rem; font-weight: 700; letter-spacing: 0.06em; }
+.rank-1 { color: var(--gold); }
+.rank-2 { color: #aaa; }
+.rank-3 { color: #a06030; }
+
+/* footer */
+footer {
+  padding: 20px 40px; border-top: 1px solid var(--border);
+  font-size: 0.6rem; color: #2a2a2a; letter-spacing: 0.06em;
+  display: flex; justify-content: space-between; gap: 8px; flex-wrap: wrap;
+}
+
+/* scrollbar */
+::-webkit-scrollbar { width: 4px; height: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #2a2a2a; }
+::-webkit-scrollbar-thumb:hover { background: var(--gold); }
+
+/* mobile */
+@media (max-width: 768px) {
+    .hero { padding: 32px 20px 24px; }
+  .controls { padding: 14px 20px; }
+  .table-scroll { padding: 0 0 40px; }
+  .hint { display: none; }
+}
+</style>
+</head>
+<body>
+
+<div class="top">
+  <a class="brand" href="index.html">catbench</a>
+  <div class="nav-links">
+    <a href="index.html">Home</a>
+    <a href="radar.html">Radar</a>
+    <a href="leaderboard.html" class="active">Leaderboard</a>
+    <a href="models.html">Models</a>
+    <a href="about.html">About</a>
+    <a href="https://github.com/Hackercat-git/macmini-cat-bench">GitHub</a>
+  </div>
+</div>
+
+<div class="hero">
+  <div class="hero-inner">
+    <div class="eyebrow">Rankings · Mac mini · Apple M6 · 32 GB</div>
+    <h1>Leader<strong>board</strong></h1>
+  </div>
+</div>
+
+<div class="controls">
+  <div class="search-wrap">
+    <svg class="search-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5">
+      <circle cx="6.5" cy="6.5" r="4.5"/><line x1="10.5" y1="10.5" x2="14" y2="14"/>
+    </svg>
+    <input type="text" id="search" placeholder="Filter models…" autocomplete="off">
+  </div>
+  <span class="count" id="count">— models</span>
+  <span class="hint">Click column to sort</span>
+</div>
+
+<div class="table-scroll">
+  <table id="lb">
+    <thead id="thead"></thead>
+    <tbody id="tbody"></tbody>
+  </table>
+</div>
+
+<footer>
+  <span>macmini-cat-bench · bytebellsoftware.nl</span>
+  <span id="run-id"></span>
+</footer>
+
+<script>
+const SEC = ['cybersecurity','pentest','secdev'];
+const TRACK_SHORT = {
+  coding:'COD', cybersecurity:'CYB', daily:'DAY', dutch:'NL',
+  hard:'HARD', honesty:'HON', longcontext:'LC', pentest:'PEN',
+  reasoning:'RSN', scenario:'SCN', secdev:'SEC', standard:'STD', tools:'TOOL'
+};
+
+function displayName(n) {
+  return n
+    .replace(/^hf\.co\/[^/]+\//,'')
+    .replace(/^mlx-community\//,'')
+    .replace(/^FrostWolfAI\//,'')
+    .replace(/^Qwen\//,'')
+    .replace(/^QuantFactory\//,'')
+    .replace(/-GGUF:[A-Z0-9_]+$/,'')
+    .replace(/:latest$/,'')
+    .replace(/_/g,' ');
+}
+
+function cellBg(track, score) {
+  if (score == null) return 'transparent';
+  const alpha = Math.pow(score, 2) * 0.38;
+  const rgb = SEC.includes(track) ? '0,230,118' : '201,168,76';
+  return `rgba(${rgb},${alpha})`;
+}
+
+function fmt(v) {
+  if (v == null) return '<span class="cell-null">—</span>';
+  return `<span class="cell-score">${v.toFixed(2)}</span>`;
+}
+
+let models = [], tracks = [], sortCol = 'mean', sortDir = -1;
+
+function sorted() {
+  const q = document.getElementById('search').value.toLowerCase().trim();
+  let list = q ? models.filter(m => m.name.toLowerCase().includes(q) || displayName(m.name).toLowerCase().includes(q)) : models;
+  return [...list].sort((a,b) => {
+    const av = sortCol === 'mean' ? a.mean : (a.scores[sortCol] ?? -1);
+    const bv = sortCol === 'mean' ? b.mean : (b.scores[sortCol] ?? -1);
+    return (av - bv) * sortDir;
+  });
+}
+
+function renderHead() {
+  const th = document.getElementById('thead');
+  const isSec = t => SEC.includes(t);
+  const cls = t => t === sortCol ? (isSec(t) ? 'sorted-green' : 'sorted') : '';
+  const arr = t => {
+    if (t !== sortCol) return '';
+    return `<span class="sort-arrow">${sortDir < 0 ? '▼' : '▲'}</span>`;
+  };
+  th.innerHTML = `<tr>
+    <th class="col-rank" data-col="rank">#</th>
+    <th class="col-model" data-col="name">Model</th>
+    <th class="col-mean ${sortCol==='mean'?'sorted':''}" data-col="mean">Mean${sortCol==='mean'?arr('mean'):''}</th>
+    ${tracks.map(t=>`<th class="${cls(t)}" data-col="${t}" title="${t}">${TRACK_SHORT[t]||t}${arr(t)}</th>`).join('')}
+  </tr>`;
+  th.querySelectorAll('th[data-col]').forEach(el => {
+    el.addEventListener('click', () => {
+      const c = el.dataset.col;
+      if (c === 'rank') return;
+      if (sortCol === c) { sortDir *= -1; }
+      else { sortCol = c; sortDir = -1; }
+      renderHead(); renderBody();
+    });
+  });
+}
+
+function renderBody() {
+  const list = sorted();
+  document.getElementById('count').textContent = `${list.length} model${list.length!==1?'s':''}`;
+  const tb = document.getElementById('tbody');
+  tb.innerHTML = list.map((m, i) => {
+    const rank = i + 1;
+    const rBadge = rank === 1 ? `<span class="rank-badge rank-1">★</span>` :
+                   rank === 2 ? `<span class="rank-badge rank-2">2</span>` :
+                   rank === 3 ? `<span class="rank-badge rank-3">3</span>` : rank;
+    const topCls = rank <= 3 ? 'row-top' : '';
+    const pct = Math.round(m.mean * 100);
+    const numCls = rank <= 3 ? 'mean-num top3' : 'mean-num';
+    return `<tr class="${topCls}">
+      <td class="col-rank">${rBadge}</td>
+      <td class="col-model" title="${m.name}"><span class="model-name">${displayName(m.name)}</span></td>
+      <td class="col-mean">
+        <div class="mean-wrap">
+          <div class="mean-bar-bg"><div class="mean-bar-fill" style="width:${pct}%"></div></div>
+          <span class="${numCls}">${m.mean.toFixed(2)}</span>
+        </div>
+      </td>
+      ${tracks.map(t => {
+        const v = m.scores[t];
+        const bg = cellBg(t, v);
+        return `<td style="background:${bg}">${fmt(v)}</td>`;
+      }).join('')}
+    </tr>`;
+  }).join('');
+}
+
+async function init() {
+  try {
+    const data = await fetch('results.json').then(r => r.json());
+    document.getElementById('run-id').textContent = data.run || '';
+    tracks = data.tracks || [];
+    models = Object.entries(data.models || {}).map(([name, td]) => {
+      const scores = {};
+      tracks.forEach(t => { scores[t] = (td[t] && td[t].mean != null) ? td[t].mean : null; });
+      const vals = Object.values(scores).filter(v => v != null);
+      const mean = vals.length ? vals.reduce((a,b) => a+b, 0) / vals.length : 0;
+      return { name, scores, mean };
+    });
+    renderHead();
+    renderBody();
+  } catch(e) {
+    document.getElementById('tbody').innerHTML = '<tr><td colspan="20" style="padding:40px;color:#444;text-align:center">Could not load results.json</td></tr>';
+  }
+}
+
+document.getElementById('search').addEventListener('input', renderBody);
+init();
+</script>
+</body>
+</html>

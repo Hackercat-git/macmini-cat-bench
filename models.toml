@@ -330,3 +330,15 @@ source = "Hugging Face FrostWolfAI/Frost-Cyber-Mini-1.0-MLX, 4-bit MLX quantized
 tier = "small"
 status = "round1"
 notes = "Served via mlx_lm.server (--backend mlx). Cybersecurity-focused Qwen3.5 fine-tune by FrostWolfAI (Zeus)."
+
+[[model]]
+tag = "qwen4-35b-a3b-compact"
+name = "Qwen4-35B-A3B Strata Compact"
+family = "Qwen4 MoE (Strata pack)"
+params_b = 35
+size_gb = 23.0
+source = "Hugging Face strata-engine/Qwen4-35B-A3B-Strata, Compact pack + PLE Q4, served via Strata 0.2.x (--backend mlx, OpenAI API)"
+tier = "large"
+status = "planned"
+predict_min = 3000
+notes = "Thinks before answering (default on). Not loadable in Ollama 0.40.5. Compact = 89% next-token agreement with the original, per the model card."

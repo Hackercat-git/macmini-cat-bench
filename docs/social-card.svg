@@ -1,0 +1,72 @@
+<svg width="1200" height="630" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <pattern id="hex" width="60" height="52" patternUnits="userSpaceOnUse">
+      <polygon points="30,1 59,15 59,37 30,51 1,37 1,15" fill="none" stroke="#00e676" stroke-width="0.6" opacity="0.1"/>
+    </pattern>
+    <radialGradient id="glow-g" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00e676" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#00e676" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow-g2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#c9a84c" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#c9a84c" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="630" fill="#0a0a0a"/>
+  <rect width="1200" height="630" fill="url(#hex)"/>
+
+  <!-- Green glow left -->
+  <ellipse cx="200" cy="315" rx="350" ry="300" fill="url(#glow-g)"/>
+  <!-- Gold glow right -->
+  <ellipse cx="980" cy="315" rx="300" ry="280" fill="url(#glow-g2)"/>
+
+  <!-- Gold vertical accent bar -->
+  <rect x="60" y="60" width="2" height="510" fill="#c9a84c" opacity="0.7"/>
+
+  <!-- Radar circle decoration (right side) -->
+  <circle cx="980" cy="315" r="210" fill="none" stroke="#c9a84c" stroke-width="0.8" opacity="0.08"/>
+  <circle cx="980" cy="315" r="160" fill="none" stroke="#c9a84c" stroke-width="0.8" opacity="0.12"/>
+  <circle cx="980" cy="315" r="110" fill="none" stroke="#c9a84c" stroke-width="0.8" opacity="0.18"/>
+  <circle cx="980" cy="315" r="60"  fill="none" stroke="#c9a84c" stroke-width="1"   opacity="0.28"/>
+
+  <!-- Radar spokes (13 tracks) -->
+  <g stroke="#c9a84c" stroke-width="0.6" opacity="0.15">
+    <line x1="980" y1="105" x2="980" y2="525"/>
+    <line x1="770" y1="315" x2="1190" y2="315"/>
+    <line x1="828" y1="167" x2="1132" y2="463"/>
+    <line x1="828" y1="463" x2="1132" y2="167"/>
+    <line x1="755" y1="230" x2="1205" y2="400"/>
+    <line x1="755" y1="400" x2="1205" y2="230"/>
+    <line x1="870" y1="120" x2="1090" y2="510"/>
+  </g>
+
+  <!-- Radar shape (simulated polygon) -->
+  <polygon points="980,165 1082,215 1120,315 1082,415 980,465 878,415 840,315 878,215"
+    fill="rgba(201,168,76,0.07)" stroke="#c9a84c" stroke-width="1.2" opacity="0.6"/>
+
+  <!-- Dots on vertices -->
+  <circle cx="980" cy="165" r="3" fill="#c9a84c"/>
+  <circle cx="1082" cy="215" r="3" fill="#c9a84c"/>
+  <circle cx="1120" cy="315" r="3" fill="#c9a84c"/>
+  <circle cx="1082" cy="415" r="3" fill="#c9a84c"/>
+  <circle cx="980" cy="465" r="3" fill="#c9a84c"/>
+  <circle cx="878" cy="415" r="3" fill="#00e676"/>
+  <circle cx="840" cy="315" r="3" fill="#00e676"/>
+  <circle cx="878" cy="215" r="3" fill="#00e676"/>
+
+  <!-- Text content -->
+  <text x="88" y="118" font-family="system-ui,sans-serif" font-size="17" font-weight="600" letter-spacing="5" fill="#444444">CATBENCH</text>
+
+  <text x="88" y="258" font-family="system-ui,sans-serif" font-size="80" font-weight="300" fill="#ffffff" letter-spacing="-3">Local LLM</text>
+  <text x="88" y="358" font-family="system-ui,sans-serif" font-size="80" font-weight="700" fill="#c9a84c" letter-spacing="-3">Benchmark</text>
+
+  <text x="88" y="420" font-family="system-ui,sans-serif" font-size="22" fill="#555555" letter-spacing="1.5">Mac mini  ·  Apple M6  ·  32 GB</text>
+
+  <text x="88" y="470" font-family="system-ui,sans-serif" font-size="20" fill="#c9a84c">32 models  ·  13 tracks  ·  fully local via Ollama</text>
+
+  <!-- Bottom rule -->
+  <line x1="88" y1="530" x2="680" y2="530" stroke="#1e1e1e" stroke-width="1"/>
+  <text x="88" y="568" font-family="system-ui,sans-serif" font-size="17" fill="#333333">macmini-cat-bench.bytebellsoftware.nl</text>
+</svg>

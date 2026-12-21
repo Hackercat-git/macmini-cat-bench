@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>404 — catbench</title>
+<meta name="robots" content="noindex">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+:root {
+  --bg: #0a0a0a; --text: #e8e4de; --muted: #555; --border: #1e1e1e;
+  --gold: #c9a84c; --green: #00e676;
+}
+body {
+  background: var(--bg); color: var(--text);
+  font-family: 'Inter', system-ui, sans-serif;
+  min-height: 100vh; display: flex; flex-direction: column;
+  -webkit-font-smoothing: antialiased;
+}
+.top {
+  position: sticky; top: 0; z-index: 20;
+  background: rgba(10,10,10,0.92); backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--border);
+  display: flex; align-items: center; padding: 0 40px; height: 50px;
+}
+.brand {
+  font-size: 0.72rem; font-weight: 700; letter-spacing: 0.18em;
+  text-transform: uppercase; color: var(--muted); text-decoration: none;
+}
+.brand:hover { color: var(--text); }
+main {
+  flex: 1; display: flex; flex-direction: column;
+  align-items: center; justify-content: center;
+  padding: 60px 40px; text-align: center; position: relative; overflow: hidden;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='52'%3E%3Cpolygon points='30,1 59,15 59,37 30,51 1,37 1,15' fill='none' stroke='%2300e676' stroke-width='0.5' opacity='0.06'/%3E%3C/svg%3E");
+  background-size: 60px 52px;
+}
+main::before {
+  content: '';
+  position: absolute; top: 0; left: 0; right: 0; bottom: 0;
+  background: radial-gradient(ellipse at 50% 50%, rgba(0,230,118,0.04) 0%, transparent 60%);
+  pointer-events: none;
+}
+.code {
+  font-size: 7rem; font-weight: 300; color: rgba(255,255,255,0.06);
+  letter-spacing: -0.04em; line-height: 1; position: relative; z-index: 1;
+}
+.code span { color: var(--gold); font-weight: 700;
+  text-shadow: 0 0 40px rgba(201,168,76,0.4); }
+h1 {
+  font-size: 1.1rem; font-weight: 500; color: var(--text);
+  letter-spacing: -0.01em; margin-top: -16px; margin-bottom: 10px;
+  position: relative; z-index: 1;
+}
+p {
+  font-size: 0.82rem; color: var(--muted); margin-bottom: 36px;
+  position: relative; z-index: 1;
+}
+.actions { display: flex; gap: 12px; flex-wrap: wrap; justify-content: center; position: relative; z-index: 1; }
+.btn-primary {
+  display: inline-flex; align-items: center;
+  background: var(--gold); color: #0a0a0a;
+  font-size: 0.68rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase;
+  padding: 12px 22px; text-decoration: none; transition: box-shadow 0.2s;
+}
+.btn-primary:hover { box-shadow: 0 0 32px rgba(201,168,76,0.5); }
+.btn-ghost {
+  display: inline-flex; align-items: center; color: var(--muted);
+  font-size: 0.68rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase;
+  padding: 12px 22px; text-decoration: none; border: 1px solid var(--border);
+  transition: color 0.15s, border-color 0.15s;
+}
+.btn-ghost:hover { color: var(--text); border-color: #333; }
+footer {
+  padding: 20px 40px; border-top: 1px solid var(--border);
+  font-size: 0.62rem; color: #2a2a2a; letter-spacing: 0.06em;
+  display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px;
+}
+</style>
+</head>
+<body>
+<div class="top">
+  <a class="brand" href="index.html">catbench</a>
+</div>
+<main>
+  <div class="code">4<span>0</span>4</div>
+  <h1>Page not found</h1>
+  <p>This benchmark result doesn't exist. Try the homepage or leaderboard.</p>
+  <div class="actions">
+    <a href="index.html" class="btn-primary">Go home →</a>
+    <a href="leaderboard.html" class="btn-ghost">Leaderboard</a>
+    <a href="radar.html" class="btn-ghost">Radar</a>
+  </div>
+</main>
+<footer>
+  <span>macmini-cat-bench · bytebellsoftware.nl</span>
+</footer>
+</body>
+</html>
