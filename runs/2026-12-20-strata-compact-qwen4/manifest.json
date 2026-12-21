@@ -1,0 +1,42 @@
+{
+ "run_id": "strata-compact-full",
+ "date": "2026-12-20",
+ "machine": {
+  "os": "macOS-27.0.1-arm64-arm-64bit",
+  "python": "3.11.17",
+  "catbench": "0.1.0",
+  "chip": "Apple M6",
+  "ram_gb": 32,
+  "macos": "27.0.1",
+  "model": "Mac mini",
+  "identifier": "Mac18,5",
+  "cores": "12 (2 Super, 4 Performance, and 6 Efficiency)"
+ },
+ "ollama": "mlx-lm",
+ "settings": {
+  "seeds": 3,
+  "temperature": 0.2,
+  "tracks": [
+   "cybersecurity",
+   "daily",
+   "coding",
+   "dutch",
+   "tools",
+   "honesty",
+   "reasoning",
+   "longcontext",
+   "hard",
+   "standard",
+   "pentest",
+   "scenario",
+   "secdev"
+  ]
+ },
+ "models": {
+  "qwen4-35b-a3b-compact": {
+   "digest": "",
+   "size_gb": 0.0,
+   "details": {}
+  }
+ }
+}
