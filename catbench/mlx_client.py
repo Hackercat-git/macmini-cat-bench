@@ -10,7 +10,7 @@ import time
 import urllib.error
 import urllib.request
 
-from .ollama import THINK_BLOCK, OllamaError, clean_answer
+from .ollama import OllamaError, clean_answer
 
 
 def normalize_host(host: str = None) -> str:
@@ -85,7 +85,7 @@ class MLXClient:
 
     def version(self) -> str:
         try:
-            d = self._json("/v1/models", method="GET")
+            self._json("/v1/models", method="GET")
             return "mlx-lm"
         except OllamaError:
             return "mlx-lm"
